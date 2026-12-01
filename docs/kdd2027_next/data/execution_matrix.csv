@@ -1,0 +1,15 @@
+stage,priority,work_item,scope,status,admission
+A,0,Parent reuse audit,all historical cohorts,COMPLETE,read-only static audit
+A,0,AnyAttack historical audit,ImageNet-10 and native parity assessment,COMPLETE,static evidence only
+B,0,AnyAttack native parity,non-test COCO development packets,BLOCKED,restore checksum-pinned weights and freeze native task comparison
+B,0,M-Attack-V2,non-test development then frozen ImageNet-10 and CrossVLAD,PARTIAL,recheck old prefix and reference profile; restore weights
+B,0,MPCAttack,non-test development then eligible families,QUEUED,pin component revisions and validate complete native objective
+B,0,AdvDiffVLM,native unrestricted development condition,SEPARATE_TRACK,pin diffusion weights and source; retain native threat model
+B,0,V-Attack,concept-guided development condition,BLOCKED,verify availability and identity of trained enhancement assets
+B,1,IAU-FOA,non-test development if needed,PARTIAL,historical pilot only; resolve license and proxy contracts
+B,1,Chain of Attack,text-assisted transfer condition,SEPARATE_TRACK,verify original reference generation and local evaluation plan
+B,1,CRAFT,CrossVLAD native Florence and transfer caption conditions,QUEUED,keep white-box CTSR separate from transfer ASR
+C,0,Historical tables,ImageNet-10 CrossVLAD MS COCO LLaVA,REUSE,compatible pinned conditions only
+C,1,New validated comparators,ImageNet-10 then CrossVLAD then compatible caption/VQA,BLOCKED,per-method Stage B evidence required
+D,1,Frozen-image global and local probes,question-conditioned exploratory subset,REVIEW_REQUIRED,freeze labels and rubric before corresponding outputs are opened
+D,2,New local-patch attack variant,none until review,REVIEW_REQUIRED,explicit research review before implementation or launch

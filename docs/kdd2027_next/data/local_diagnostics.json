@@ -1,0 +1,358 @@
+[
+  {
+    "condition": "Ours (global)",
+    "rows": [
+      {
+        "category": "all",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "true_target",
+        "hits": 5,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "true_target",
+        "hits": 1,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      }
+    ]
+  },
+  {
+    "condition": "Global exemplar",
+    "rows": [
+      {
+        "category": "all",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "adv",
+        "hits": 1,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "true_target",
+        "hits": 5,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "true_target",
+        "hits": 1,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "adv",
+        "hits": 1,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      }
+    ]
+  },
+  {
+    "condition": "Ordered quadrants",
+    "rows": [
+      {
+        "category": "all",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "true_target",
+        "hits": 5,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "true_target",
+        "hits": 1,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      }
+    ]
+  },
+  {
+    "condition": "Annotated object regions",
+    "rows": [
+      {
+        "category": "all",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "all",
+        "mode": "true_target",
+        "hits": 5,
+        "scored": 6,
+        "planned": 6
+      },
+      {
+        "category": "conv",
+        "mode": "true_target",
+        "hits": 1,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "detail",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "clean",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "adv",
+        "hits": 0,
+        "scored": 2,
+        "planned": 2
+      },
+      {
+        "category": "complex",
+        "mode": "true_target",
+        "hits": 2,
+        "scored": 2,
+        "planned": 2
+      }
+    ]
+  }
+]

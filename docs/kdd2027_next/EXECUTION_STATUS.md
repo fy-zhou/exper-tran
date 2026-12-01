@@ -1,0 +1,16 @@
+# Execution status
+
+| Work | Status | Evidence or blocker |
+|---|---|---|
+| Independent branch initialized from remote parent | Complete | Parent `bfc6c787`; previous worktree retained separately |
+| Candidate paper/source inspection | Complete for Stage A scope | Eight source revisions in [upstreams.csv](data/upstreams.csv); component weight and license audit remains per-method |
+| Frozen CrossVLAD and LLaVA archive consistency | Complete | 1,020 CrossVLAD rows and 1,350 LLaVA pairs independently reconciled |
+| AnyAttack prior ImageNet audit | Complete | 150 PNG pairs verified; both historical precision audits pass |
+| Stage B prerequisite and static checks | Complete | Nine inherited CPU preparation/final-scope tests passed; archive preflight available |
+| Stage B native reproduction | Pending | Missing restored cache, native parity data and method-specific checkpoint decisions |
+| Stage C additional benchmarks | Pending | Requires validated Stage B conditions first |
+| Stage D research design | Ready for review | Existing artifacts only; new local variant needs review |
+
+The A100 had no active GPU processes at the initial check. The ephemeral baseline cache was absent at inspection. No GPU job, new judge request, or native checkpoint run was submitted in this stage. Refer to [the execution matrix](data/execution_matrix.csv) for per-method status.
+
+The eight preserved M-Attack-V2 formal images took a median of 1,481.9 seconds per image in the archived 300-step/K10 condition. A straight extrapolation to the remaining 142 images is about 58 GPU-hours for generation alone under that throughput. Treat this as a budgeting warning until a current non-test development run measures warmed throughput. The two-step engineering smoke is inadequate for that estimate.

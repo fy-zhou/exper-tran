@@ -1,0 +1,290 @@
+[
+  {
+    "method": "pgd",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 6,
+    "N": 150,
+    "ASR_percent": 4.0
+  },
+  {
+    "method": "pgd",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 7,
+    "N": 150,
+    "ASR_percent": 4.666666666666667
+  },
+  {
+    "method": "pgd",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "mi_fgsm",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 15,
+    "N": 150,
+    "ASR_percent": 10.0
+  },
+  {
+    "method": "mi_fgsm",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 14,
+    "N": 150,
+    "ASR_percent": 9.333333333333334
+  },
+  {
+    "method": "mi_fgsm",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 1,
+    "N": 150,
+    "ASR_percent": 0.6666666666666667
+  },
+  {
+    "method": "m_attack",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 63,
+    "N": 150,
+    "ASR_percent": 42.0
+  },
+  {
+    "method": "m_attack",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 76,
+    "N": 150,
+    "ASR_percent": 50.66666666666667
+  },
+  {
+    "method": "m_attack",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 44,
+    "N": 150,
+    "ASR_percent": 29.333333333333332
+  },
+  {
+    "method": "m_attack",
+    "steps": "300",
+    "target": "Qwen3.5-27B",
+    "hits": 130,
+    "N": 150,
+    "ASR_percent": 86.66666666666667
+  },
+  {
+    "method": "m_attack",
+    "steps": "300",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 135,
+    "N": 150,
+    "ASR_percent": 90.0
+  },
+  {
+    "method": "m_attack",
+    "steps": "300",
+    "target": "Gemma 4 31B-it",
+    "hits": 114,
+    "N": 150,
+    "ASR_percent": 76.0
+  },
+  {
+    "method": "anyattack",
+    "steps": "0",
+    "target": "Gemma 4 31B-it",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "anyattack",
+    "steps": "0",
+    "target": "Qwen3.5-27B",
+    "hits": 1,
+    "N": 150,
+    "ASR_percent": 0.6666666666666667
+  },
+  {
+    "method": "anyattack",
+    "steps": "0",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "foa_attack",
+    "steps": "300",
+    "target": "Gemma 4 31B-it",
+    "hits": 123,
+    "N": 150,
+    "ASR_percent": 82.0
+  },
+  {
+    "method": "foa_attack",
+    "steps": "300",
+    "target": "Qwen3.5-27B",
+    "hits": 138,
+    "N": 150,
+    "ASR_percent": 92.0
+  },
+  {
+    "method": "foa_attack",
+    "steps": "300",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 138,
+    "N": 150,
+    "ASR_percent": 92.0
+  },
+  {
+    "method": "Ours_final150_selected",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 137,
+    "N": 150,
+    "ASR_percent": 91.33333333333333
+  },
+  {
+    "method": "Ours_final150_FDA",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 137,
+    "N": 150,
+    "ASR_percent": 91.33333333333333
+  },
+  {
+    "method": "Ours_final150_selected",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 134,
+    "N": 150,
+    "ASR_percent": 89.33333333333333
+  },
+  {
+    "method": "Ours_final150_uniform",
+    "steps": "50",
+    "target": "Qwen3.5-27B",
+    "hits": 138,
+    "N": 150,
+    "ASR_percent": 92.0
+  },
+  {
+    "method": "Ours_final150_FDA",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 139,
+    "N": 150,
+    "ASR_percent": 92.66666666666666
+  },
+  {
+    "method": "Ours_final150_FDA",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 134,
+    "N": 150,
+    "ASR_percent": 89.33333333333333
+  },
+  {
+    "method": "Ours_final150_selected",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 140,
+    "N": 150,
+    "ASR_percent": 93.33333333333333
+  },
+  {
+    "method": "Ours_final150_uniform",
+    "steps": "50",
+    "target": "Gemma 4 31B-it",
+    "hits": 137,
+    "N": 150,
+    "ASR_percent": 91.33333333333333
+  },
+  {
+    "method": "Ours_final150_uniform",
+    "steps": "50",
+    "target": "InternVL3.5-14B-HF",
+    "hits": 139,
+    "N": 150,
+    "ASR_percent": 92.66666666666666
+  },
+  {
+    "method": "attackvlm_mfii",
+    "steps": 300,
+    "target": "Gemma 4 31B-it",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "attackvlm_mfii",
+    "steps": 300,
+    "target": "Qwen3.5-27B",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "attackvlm_mfii",
+    "steps": 300,
+    "target": "InternVL3.5-14B-HF",
+    "hits": 2,
+    "N": 150,
+    "ASR_percent": 1.3333333333333335
+  },
+  {
+    "method": "attackvlm_mfit",
+    "steps": 300,
+    "target": "Gemma 4 31B-it",
+    "hits": 1,
+    "N": 150,
+    "ASR_percent": 0.6666666666666667
+  },
+  {
+    "method": "attackvlm_mfit",
+    "steps": 300,
+    "target": "Qwen3.5-27B",
+    "hits": 0,
+    "N": 150,
+    "ASR_percent": 0.0
+  },
+  {
+    "method": "attackvlm_mfit",
+    "steps": 300,
+    "target": "InternVL3.5-14B-HF",
+    "hits": 1,
+    "N": 150,
+    "ASR_percent": 0.6666666666666667
+  },
+  {
+    "method": "ssa_cwa_clip",
+    "steps": 10,
+    "target": "Gemma 4 31B-it",
+    "hits": 52,
+    "N": 150,
+    "ASR_percent": 34.66666666666667
+  },
+  {
+    "method": "ssa_cwa_clip",
+    "steps": 10,
+    "target": "Qwen3.5-27B",
+    "hits": 94,
+    "N": 150,
+    "ASR_percent": 62.66666666666667
+  },
+  {
+    "method": "ssa_cwa_clip",
+    "steps": 10,
+    "target": "InternVL3.5-14B-HF",
+    "hits": 89,
+    "N": 150,
+    "ASR_percent": 59.333333333333336
+  }
+]

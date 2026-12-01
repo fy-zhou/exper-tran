@@ -1,0 +1,107 @@
+[
+  {
+    "method": "ours",
+    "target": "Gemma 4 31B-it",
+    "N": 150,
+    "clean_CIDEr": 0.5360942863067093,
+    "adv_CIDEr": 0.05397750606021918
+  },
+  {
+    "method": "ours",
+    "target": "InternVL3.5-14B-HF",
+    "N": 150,
+    "clean_CIDEr": 1.4366307970694399,
+    "adv_CIDEr": 0.12806283143736225
+  },
+  {
+    "method": "ours",
+    "target": "Qwen3.5-27B",
+    "N": 150,
+    "clean_CIDEr": 0.6124385119892448,
+    "adv_CIDEr": 0.07181501479840409
+  },
+  {
+    "method": "foa_attack",
+    "target": "Gemma 4 31B-it",
+    "N": 150,
+    "clean_CIDEr": 0.5360942863067093,
+    "adv_CIDEr": 0.31131749665505654
+  },
+  {
+    "method": "foa_attack",
+    "target": "Qwen3.5-27B",
+    "N": 150,
+    "clean_CIDEr": 0.6124385119892448,
+    "adv_CIDEr": 0.33717960632347505
+  },
+  {
+    "method": "foa_attack",
+    "target": "InternVL3.5-14B-HF",
+    "N": 150,
+    "clean_CIDEr": 1.4366307970694399,
+    "adv_CIDEr": 0.7206547759648885
+  },
+  {
+    "method": "m_attack",
+    "target": "Gemma 4 31B-it",
+    "N": 150,
+    "clean_CIDEr": 0.5360942863067093,
+    "adv_CIDEr": 0.3763102835543328
+  },
+  {
+    "method": "m_attack",
+    "target": "Qwen3.5-27B",
+    "N": 150,
+    "clean_CIDEr": 0.6124385119892448,
+    "adv_CIDEr": 0.4424306161224015
+  },
+  {
+    "method": "m_attack",
+    "target": "InternVL3.5-14B-HF",
+    "N": 150,
+    "clean_CIDEr": 1.4366307970694399,
+    "adv_CIDEr": 0.8112222820636688
+  },
+  {
+    "method": "mi_fgsm",
+    "target": "Gemma 4 31B-it",
+    "N": 150,
+    "clean_CIDEr": 0.5360942863067093,
+    "adv_CIDEr": 0.6446513979879076
+  },
+  {
+    "method": "mi_fgsm",
+    "target": "Qwen3.5-27B",
+    "N": 150,
+    "clean_CIDEr": 0.6124385119892448,
+    "adv_CIDEr": 0.6739507531510708
+  },
+  {
+    "method": "mi_fgsm",
+    "target": "InternVL3.5-14B-HF",
+    "N": 150,
+    "clean_CIDEr": 1.4366307970694399,
+    "adv_CIDEr": 1.2683583860579808
+  },
+  {
+    "method": "pgd",
+    "target": "Gemma 4 31B-it",
+    "N": 150,
+    "clean_CIDEr": 0.5360942863067093,
+    "adv_CIDEr": 0.6410183094402362
+  },
+  {
+    "method": "pgd",
+    "target": "Qwen3.5-27B",
+    "N": 150,
+    "clean_CIDEr": 0.6124385119892448,
+    "adv_CIDEr": 0.6226682668510702
+  },
+  {
+    "method": "pgd",
+    "target": "InternVL3.5-14B-HF",
+    "N": 150,
+    "clean_CIDEr": 1.4366307970694399,
+    "adv_CIDEr": 1.2004808490355574
+  }
+]

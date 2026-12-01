@@ -1,0 +1,42 @@
+{
+  "crossvlad": {
+    "conditions": 12,
+    "image_result_rows": 1020
+  },
+  "llava": {
+    "condition_category_rows": 60,
+    "answer_pairs": 1350
+  },
+  "anyattack": {
+    "decoder_sha256": "bed1f25d46b4eaef0c3d4eb39c3853b2241991cc048b3b2fff21b7b8c38e0070",
+    "source_lock": "91b209120c61261a51a45ce217dae7f1daac081d",
+    "clip_weights_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "images_verified": 150,
+    "unchanged_png_hash_pairs": 0,
+    "max_linf_png": 0.06274509803921569,
+    "precision_audits": [
+      "PASS",
+      "PASS"
+    ],
+    "targets": [
+      {
+        "target": "Gemma 4 31B-it",
+        "target_hits": 0,
+        "returned_queries": 150,
+        "valid_untargeted_prediction_changes": 0
+      },
+      {
+        "target": "Qwen3.5-27B",
+        "target_hits": 1,
+        "returned_queries": 150,
+        "valid_untargeted_prediction_changes": 2
+      },
+      {
+        "target": "InternVL3.5-14B-HF",
+        "target_hits": 0,
+        "returned_queries": 150,
+        "valid_untargeted_prediction_changes": 5
+      }
+    ]
+  }
+}

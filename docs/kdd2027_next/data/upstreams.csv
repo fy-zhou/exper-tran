@@ -1,0 +1,9 @@
+method,repository,observed_head
+AdvDiffVLM,https://github.com/gq-max/AdvDiffVLM,b9ea3ed4c58708ed1d1838618fccaa52a6eb57c9
+MPCAttack,https://github.com/LiYuanBoJNU/MPCAttack,7b195a5bcbaeaf1e8534d101199810a2782caad3
+M-Attack-V2,https://github.com/VILA-Lab/M-Attack-V2,8faca6d95e1caa190d676575489ab81bb31e4d03
+V-Attack,https://github.com/Summu77/V-Attack,22a99e186b49b4d6d5f98e8069554a3dd8c5de04
+IAU-FOA,https://github.com/jiaxiaojunQAQ/IAU-FOA,749f349da249bd933ace4d33776ee59249b8d2a3
+Chain of Attack,https://github.com/Shelton1013/Chain_of_Attack,70b78e5f132e720cf44391377766807fc3a8824b
+CRAFT,https://github.com/Gwill-Z/CRAFT,0f457d73b049d62111d39c69d893f2f7d10574b9
+AnyAttack,https://github.com/jiamingzhang94/AnyAttack,91b209120c61261a51a45ce217dae7f1daac081d

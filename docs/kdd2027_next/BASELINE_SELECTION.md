@@ -1,0 +1,9 @@
+# Baseline selection
+
+1. **M-Attack-V2 first for reproduction validation.** The current parent already has a pinned adapter, a two-image smoke and eight partial formal images. Audit the old prefix and provenance before deciding whether it can resume. Its auxiliary references make it a useful direct competitor with a separately disclosed information budget.
+2. **MPCAttack second.** This is a recent CVPR comparator at the same published pixel budget. Use the official visual and language objectives together. The published InternVL proxy violates the full family-disjoint rule for the InternVL target. Keep that native condition out of the primary table or evaluate a separately approved and labeled variant.
+3. **AdvDiffVLM as a separate track.** It is a representative baseline frequently cited in recent comparisons, but the native diffusion condition is unrestricted. A clipped diffusion variant would be a separate method adaptation and needs its own review.
+4. **V-Attack as a fine-grained semantic comparator.** Native inference uses additional source and target concepts, with a different evaluation task and a backbone-specific training component. Validate the released training assets and source-only concept protocol first.
+5. **IAU-FOA and CRAFT as supplemental controls.** IAU-FOA has a historical pilot only. CRAFT is a direct CrossVLAD reference, but Florence-2 native white-box and frozen-image transfer to the three established target families go in different rows. Chain of Attack is a lower-priority transfer comparator with separate text information and judge dependencies.
+
+Keep historical PGD, MI-FGSM, M-Attack, FOA, SSA-CWA, AttackVLM MF-ii/MF-it and AnyAttack, including low scores. SSA-CWA is the CLIP zero-shot classifier adaptation. Registration priority is based on threat-model and implementation compatibility rather than achieved scores.
