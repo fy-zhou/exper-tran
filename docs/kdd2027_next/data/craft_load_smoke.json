@@ -1,0 +1,22 @@
+{
+  "revision": "21a599d414c4d928c9032694c424fb94458e3594",
+  "transformers": "4.46.2",
+  "parameter_counts": {
+    "torch.bfloat16": 776465408
+  },
+  "peak_reserved_bytes": 1954545664,
+  "captions": [
+    {
+      "image_id": 85823,
+      "image_sha256": "59abe2d4c7e4aa74fedee8054002db02fecc51c9d962cb7a01354c0f462f9dbe",
+      "caption": "Three zebras are grazing in a grassy field together. ",
+      "seconds": 0.51585235499806
+    },
+    {
+      "image_id": 548267,
+      "image_sha256": "5d7b99aa59e8bf434b3f57bdca2da11ba4ccca26d81d2ace37846dfc3b25ad44",
+      "caption": "A herd of sheep grazing on top of a lush green field.",
+      "seconds": 0.17446562999975868
+    }
+  ]
+}
