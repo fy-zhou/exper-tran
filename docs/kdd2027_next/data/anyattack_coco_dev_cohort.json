@@ -1,0 +1,157 @@
+{
+  "seed": 20261201,
+  "scope": "independent COCO2017 validation",
+  "annotation_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+  "pairs": [
+    {
+      "source": 85823,
+      "target": 333697,
+      "caption": "Two street signs on the corner of a stone wall."
+    },
+    {
+      "source": 548267,
+      "target": 581317,
+      "caption": "A woman holding a small item in a field."
+    },
+    {
+      "source": 155443,
+      "target": 385190,
+      "caption": "Street art painted on the wall in an asian country. "
+    },
+    {
+      "source": 90003,
+      "target": 198960,
+      "caption": "A group of sheep standing next to each other on a field."
+    },
+    {
+      "source": 146831,
+      "target": 357081,
+      "caption": "A photograph of two cows grazing on a green pasture."
+    },
+    {
+      "source": 121031,
+      "target": 331075,
+      "caption": "a dog that's been playing in the water"
+    },
+    {
+      "source": 100428,
+      "target": 507235,
+      "caption": "well cooked food in a big bowl on a table"
+    },
+    {
+      "source": 38576,
+      "target": 507893,
+      "caption": "The bathroom is white and looks very clean."
+    },
+    {
+      "source": 540502,
+      "target": 430048,
+      "caption": "A business window with an \"ATM INSIDE\" sign,  reflecting a clock tower."
+    },
+    {
+      "source": 564023,
+      "target": 157601,
+      "caption": "Woman sitting at table with beverages consuming sandwich. "
+    },
+    {
+      "source": 50326,
+      "target": 236914,
+      "caption": "Two stuffed animals sit at a table with honey."
+    },
+    {
+      "source": 143998,
+      "target": 560266,
+      "caption": "Two brown bears swimming together in the water."
+    },
+    {
+      "source": 85376,
+      "target": 283038,
+      "caption": "A red stop sign sitting on top of a green planter."
+    },
+    {
+      "source": 193743,
+      "target": 365766,
+      "caption": "A kitchen area with a stove, sink and microwave."
+    },
+    {
+      "source": 579970,
+      "target": 346968,
+      "caption": "Woman with glasses and a police uniform using a mobile phone."
+    },
+    {
+      "source": 536947,
+      "target": 350122,
+      "caption": "A busy bus station with ramp going downstairs."
+    },
+    {
+      "source": 21167,
+      "target": 61658,
+      "caption": "A picture of some food on a plate"
+    },
+    {
+      "source": 499109,
+      "target": 305609,
+      "caption": "a table with many plates of food on top"
+    },
+    {
+      "source": 273712,
+      "target": 222094,
+      "caption": "Road is littered with old cars and some wrecked trucks with a lone red and white stop sign at a grassy lot "
+    },
+    {
+      "source": 507473,
+      "target": 329455,
+      "caption": "A very large pizza on a wooden table ."
+    },
+    {
+      "source": 107339,
+      "target": 264335,
+      "caption": "A bird flying through a blue sky with wide wings."
+    },
+    {
+      "source": 372203,
+      "target": 15440,
+      "caption": "A stop sigh on a post with two buses in the background."
+    },
+    {
+      "source": 395343,
+      "target": 431876,
+      "caption": "The cops in the city are riding horses threw the streets. "
+    },
+    {
+      "source": 57150,
+      "target": 438304,
+      "caption": "An Adidas advertisement depicts a male and a female tennis player on the court."
+    },
+    {
+      "source": 184791,
+      "target": 164637,
+      "caption": "A picture of pink bathroom sink and a mirror."
+    },
+    {
+      "source": 468577,
+      "target": 187745,
+      "caption": "a small yellow Cessna plane flying on a clear day"
+    },
+    {
+      "source": 99810,
+      "target": 579902,
+      "caption": "A person riding a motorcycle down a street."
+    },
+    {
+      "source": 519522,
+      "target": 521259,
+      "caption": "The man is playing Frisbee with the young boy."
+    },
+    {
+      "source": 323151,
+      "target": 111951,
+      "caption": "A couple of white bathroom sinks sitting next to a toilet."
+    },
+    {
+      "source": 361238,
+      "target": 537964,
+      "caption": "A red fire hydrant is sitting in the woods near fallen leaves."
+    }
+  ]
+}

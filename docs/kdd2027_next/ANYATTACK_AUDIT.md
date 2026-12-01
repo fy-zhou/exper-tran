@@ -20,3 +20,16 @@ The read-only check verified all 150 historical image receipts and the hashes of
 - **Transfer limitation:** still possible after parity is established. The one target hit alone does not show an improvement above clean.
 
 Next validation uses a small non-test COCO development set and a predeclared native metric. Verify the two weight hashes after restoring cache, compare the native and canonical spatial inputs, then check that the BF16 adaptation retains native inference behavior under the campaign precision rule. Only after these checks can a task shift be separated from a preprocessing or checkpoint compatibility problem. No final target responses will be used for tuning.
+
+### Fresh development smoke
+
+The exact released checkpoint and CLIP weights were restored, SHA-256 verified and passed BF16 audits. The two-debug-image engineering rerun passed. A separate 30-pair COCO2017 validation cohort excluded archived benchmark and reference IDs. Only the spatial preprocessing route changed. A gallery of 30 target captions was ranked with the same CLIP encoder used for conditioning. This is a bounded same-encoder diagnostic, not the paper's full retrieval protocol or cross-model validation.
+
+| Spatial input | Clean target rank 1 | Adv target rank 1 | True target rank 1 | Paired p, unadjusted |
+|---|---:|---:|---:|---:|
+| Upstream resize and center crop | 3.33% | 16.67% | 93.33% | 0.1094 |
+| Canonical square | 0.00% | 16.67% | 90.00% | 0.0313 |
+
+Neither preprocessing route clears a conservative two-profile corrected gate at 0.05. Both routes reach the same adversarial rank-1 count, so preprocessing alone does not explain the archived low ImageNet result. Warm generation was about 13 ms per image and excludes model loading, input preparation and scoring. Preserve the baseline as archived and require held-out evaluator evidence before any new full evaluation.
+
+[Development cohort](data/anyattack_coco_dev_cohort.json) · [Paired ranks and generation timings](data/anyattack_coco_dev_ranks.json)

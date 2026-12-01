@@ -5,6 +5,7 @@ Parent snapshot: `bfc6c78703eae1825b9be210e0eb33841fef283b`. Historical artifact
 - [Experiment plan](EXPERIMENT_PLAN.md), [execution matrix](data/execution_matrix.csv), [status](EXECUTION_STATUS.md)
 - [Baseline selection](BASELINE_SELECTION.md), [compatibility and original settings](BASELINE_COMPATIBILITY.md), [upstream revisions](data/upstreams.csv)
 - [Dataset protocols](DATASET_PROTOCOL.md), [AnyAttack audit](ANYATTACK_AUDIT.md), [local representation study for review](LOCAL_PATCH_STUDY.md)
+- [Baseline smoke priorities and admission](SMOKE_PRIORITY.md)
 - [Reusable results](RESULTS.md) and [machine-readable evidence](data/)
 
 Run the CPU-only archive check from this worktree:

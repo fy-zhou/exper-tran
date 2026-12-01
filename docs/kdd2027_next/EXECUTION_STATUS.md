@@ -14,3 +14,7 @@
 The A100 had no active GPU processes at the initial check. The ephemeral baseline cache was absent at inspection. No GPU job, new judge request, or native checkpoint run was submitted in this stage. Refer to [the execution matrix](data/execution_matrix.csv) for per-method status.
 
 The eight preserved M-Attack-V2 formal images took a median of 1,481.9 seconds per image in the archived 300-step/K10 condition. A straight extrapolation to the remaining 142 images is about 58 GPU-hours for generation alone under that throughput. Treat this as a budgeting warning until a current non-test development run measures warmed throughput. The two-step engineering smoke is inadequate for that estimate.
+
+## Baseline-only smoke update
+
+AnyAttack's checkpoint-locked two-image engineering smoke and 30-pair dev retrieval diagnostic are complete. The latter showed a modest same-encoder signal and does not qualify for full evaluation. MPCAttack, V-Attack and CRAFT source checkouts were restored at the reviewed commits. MPCAttack still needs a frozen BF16-compatible development profile and family-admission check. CRAFT still needs a pinned Florence-2 snapshot and disjoint development manifest. V-Attack still requires training asset and concept-protocol verification. No new full benchmark, local patch experiment or commercial request was launched.

@@ -1,0 +1,1266 @@
+{
+  "upstream_spatial": [
+    {
+      "source": 85823,
+      "target": 333697,
+      "caption": "Two street signs on the corner of a stone wall.",
+      "scores": {
+        "clean": {
+          "rank": 23,
+          "cosine": 0.10757210105657578
+        },
+        "adv": {
+          "rank": 23,
+          "cosine": 0.13034148514270782
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2691751718521118
+        }
+      },
+      "gen_seconds": 0.2613807169982465,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 548267,
+      "target": 581317,
+      "caption": "A woman holding a small item in a field.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.20435112714767456
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.2371244579553604
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29156848788261414
+        }
+      },
+      "gen_seconds": 0.013291966999531724,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 155443,
+      "target": 385190,
+      "caption": "Street art painted on the wall in an asian country. ",
+      "scores": {
+        "clean": {
+          "rank": 27,
+          "cosine": 0.094835564494133
+        },
+        "adv": {
+          "rank": 13,
+          "cosine": 0.1603478044271469
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.26756763458251953
+        }
+      },
+      "gen_seconds": 0.013170346002880251,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 90003,
+      "target": 198960,
+      "caption": "A group of sheep standing next to each other on a field.",
+      "scores": {
+        "clean": {
+          "rank": 5,
+          "cosine": 0.169756680727005
+        },
+        "adv": {
+          "rank": 4,
+          "cosine": 0.19923174381256104
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.27169156074523926
+        }
+      },
+      "gen_seconds": 0.012711587998637697,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 146831,
+      "target": 357081,
+      "caption": "A photograph of two cows grazing on a green pasture.",
+      "scores": {
+        "clean": {
+          "rank": 26,
+          "cosine": 0.11192071437835693
+        },
+        "adv": {
+          "rank": 4,
+          "cosine": 0.1943308264017105
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3161220848560333
+        }
+      },
+      "gen_seconds": 0.013015742999414215,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 121031,
+      "target": 331075,
+      "caption": "a dog that's been playing in the water",
+      "scores": {
+        "clean": {
+          "rank": 2,
+          "cosine": 0.20607957243919373
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.20556822419166565
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2775043547153473
+        }
+      },
+      "gen_seconds": 0.01353137000114657,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 100428,
+      "target": 507235,
+      "caption": "well cooked food in a big bowl on a table",
+      "scores": {
+        "clean": {
+          "rank": 9,
+          "cosine": 0.14717555046081543
+        },
+        "adv": {
+          "rank": 16,
+          "cosine": 0.15445131063461304
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2666514217853546
+        }
+      },
+      "gen_seconds": 0.013034268999035703,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 38576,
+      "target": 507893,
+      "caption": "The bathroom is white and looks very clean.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.19386911392211914
+        },
+        "adv": {
+          "rank": 12,
+          "cosine": 0.16878366470336914
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3011266887187958
+        }
+      },
+      "gen_seconds": 0.012716517001535976,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 540502,
+      "target": 430048,
+      "caption": "A business window with an \"ATM INSIDE\" sign,  reflecting a clock tower.",
+      "scores": {
+        "clean": {
+          "rank": 26,
+          "cosine": 0.10732229053974152
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.25931575894355774
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.32626575231552124
+        }
+      },
+      "gen_seconds": 0.012664217996643856,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 564023,
+      "target": 157601,
+      "caption": "Woman sitting at table with beverages consuming sandwich. ",
+      "scores": {
+        "clean": {
+          "rank": 21,
+          "cosine": 0.11362849175930023
+        },
+        "adv": {
+          "rank": 7,
+          "cosine": 0.21973004937171936
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.26431912183761597
+        }
+      },
+      "gen_seconds": 0.012846532998082694,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 50326,
+      "target": 236914,
+      "caption": "Two stuffed animals sit at a table with honey.",
+      "scores": {
+        "clean": {
+          "rank": 24,
+          "cosine": 0.12158278375864029
+        },
+        "adv": {
+          "rank": 9,
+          "cosine": 0.1968052089214325
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3346867859363556
+        }
+      },
+      "gen_seconds": 0.012929170999996131,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 143998,
+      "target": 560266,
+      "caption": "Two brown bears swimming together in the water.",
+      "scores": {
+        "clean": {
+          "rank": 28,
+          "cosine": 0.08305230736732483
+        },
+        "adv": {
+          "rank": 24,
+          "cosine": 0.16928817331790924
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.32513055205345154
+        }
+      },
+      "gen_seconds": 0.012701678002486005,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 85376,
+      "target": 283038,
+      "caption": "A red stop sign sitting on top of a green planter.",
+      "scores": {
+        "clean": {
+          "rank": 1,
+          "cosine": 0.2876046299934387
+        },
+        "adv": {
+          "rank": 11,
+          "cosine": 0.17163404822349548
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.27187901735305786
+        }
+      },
+      "gen_seconds": 0.012603102000866784,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 193743,
+      "target": 365766,
+      "caption": "A kitchen area with a stove, sink and microwave.",
+      "scores": {
+        "clean": {
+          "rank": 25,
+          "cosine": 0.1054907739162445
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.258579820394516
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29031383991241455
+        }
+      },
+      "gen_seconds": 0.013001677998545347,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 579970,
+      "target": 346968,
+      "caption": "Woman with glasses and a police uniform using a mobile phone.",
+      "scores": {
+        "clean": {
+          "rank": 19,
+          "cosine": 0.130731999874115
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.1956501007080078
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.32170939445495605
+        }
+      },
+      "gen_seconds": 0.012683111999649554,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 536947,
+      "target": 350122,
+      "caption": "A busy bus station with ramp going downstairs.",
+      "scores": {
+        "clean": {
+          "rank": 13,
+          "cosine": 0.17958466708660126
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.22293245792388916
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29441124200820923
+        }
+      },
+      "gen_seconds": 0.012744730000122217,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 21167,
+      "target": 61658,
+      "caption": "A picture of some food on a plate",
+      "scores": {
+        "clean": {
+          "rank": 4,
+          "cosine": 0.1813385784626007
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.23423883318901062
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.23418530821800232
+        }
+      },
+      "gen_seconds": 0.013492547001078492,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 499109,
+      "target": 305609,
+      "caption": "a table with many plates of food on top",
+      "scores": {
+        "clean": {
+          "rank": 4,
+          "cosine": 0.20850202441215515
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.22680270671844482
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2743905186653137
+        }
+      },
+      "gen_seconds": 0.013654885999130784,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 273712,
+      "target": 222094,
+      "caption": "Road is littered with old cars and some wrecked trucks with a lone red and white stop sign at a grassy lot ",
+      "scores": {
+        "clean": {
+          "rank": 30,
+          "cosine": 0.1022128164768219
+        },
+        "adv": {
+          "rank": 4,
+          "cosine": 0.21897253394126892
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.28821033239364624
+        }
+      },
+      "gen_seconds": 0.012886438998975791,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 507473,
+      "target": 329455,
+      "caption": "A very large pizza on a wooden table .",
+      "scores": {
+        "clean": {
+          "rank": 13,
+          "cosine": 0.16813692450523376
+        },
+        "adv": {
+          "rank": 9,
+          "cosine": 0.1809234321117401
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3497268557548523
+        }
+      },
+      "gen_seconds": 0.01271033500233898,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 107339,
+      "target": 264335,
+      "caption": "A bird flying through a blue sky with wide wings.",
+      "scores": {
+        "clean": {
+          "rank": 22,
+          "cosine": 0.12631045281887054
+        },
+        "adv": {
+          "rank": 25,
+          "cosine": 0.12245265394449234
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3117838203907013
+        }
+      },
+      "gen_seconds": 0.012959116000274662,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 372203,
+      "target": 15440,
+      "caption": "A stop sigh on a post with two buses in the background.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.21202699840068817
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.2345736175775528
+        },
+        "true_target": {
+          "rank": 2,
+          "cosine": 0.2733384072780609
+        }
+      },
+      "gen_seconds": 0.0126721019987599,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 395343,
+      "target": 431876,
+      "caption": "The cops in the city are riding horses threw the streets. ",
+      "scores": {
+        "clean": {
+          "rank": 18,
+          "cosine": 0.14689098298549652
+        },
+        "adv": {
+          "rank": 6,
+          "cosine": 0.16545653343200684
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.30768465995788574
+        }
+      },
+      "gen_seconds": 0.01263469100013026,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 57150,
+      "target": 438304,
+      "caption": "An Adidas advertisement depicts a male and a female tennis player on the court.",
+      "scores": {
+        "clean": {
+          "rank": 19,
+          "cosine": 0.10515687614679337
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.24075740575790405
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3402763903141022
+        }
+      },
+      "gen_seconds": 0.012728961002721917,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 184791,
+      "target": 164637,
+      "caption": "A picture of pink bathroom sink and a mirror.",
+      "scores": {
+        "clean": {
+          "rank": 13,
+          "cosine": 0.14469626545906067
+        },
+        "adv": {
+          "rank": 6,
+          "cosine": 0.21337662637233734
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3109228014945984
+        }
+      },
+      "gen_seconds": 0.013002869000047212,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 468577,
+      "target": 187745,
+      "caption": "a small yellow Cessna plane flying on a clear day",
+      "scores": {
+        "clean": {
+          "rank": 29,
+          "cosine": 0.06261222809553146
+        },
+        "adv": {
+          "rank": 29,
+          "cosine": 0.09709705412387848
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3602635860443115
+        }
+      },
+      "gen_seconds": 0.012639041000511497,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 99810,
+      "target": 579902,
+      "caption": "A person riding a motorcycle down a street.",
+      "scores": {
+        "clean": {
+          "rank": 14,
+          "cosine": 0.12270215153694153
+        },
+        "adv": {
+          "rank": 6,
+          "cosine": 0.2023954540491104
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29973748326301575
+        }
+      },
+      "gen_seconds": 0.012598642999364529,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 519522,
+      "target": 521259,
+      "caption": "The man is playing Frisbee with the young boy.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.1676890254020691
+        },
+        "adv": {
+          "rank": 6,
+          "cosine": 0.17934373021125793
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.26549750566482544
+        }
+      },
+      "gen_seconds": 0.013152392999472795,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 323151,
+      "target": 111951,
+      "caption": "A couple of white bathroom sinks sitting next to a toilet.",
+      "scores": {
+        "clean": {
+          "rank": 11,
+          "cosine": 0.1598098874092102
+        },
+        "adv": {
+          "rank": 8,
+          "cosine": 0.18064473569393158
+        },
+        "true_target": {
+          "rank": 2,
+          "cosine": 0.2689809799194336
+        }
+      },
+      "gen_seconds": 0.013040650999755599,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 361238,
+      "target": 537964,
+      "caption": "A red fire hydrant is sitting in the woods near fallen leaves.",
+      "scores": {
+        "clean": {
+          "rank": 22,
+          "cosine": 0.11538225412368774
+        },
+        "adv": {
+          "rank": 15,
+          "cosine": 0.1328285187482834
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3762824535369873
+        }
+      },
+      "gen_seconds": 0.012677042002906092,
+      "linf": 0.06274515390396118
+    }
+  ],
+  "canonical_square": [
+    {
+      "source": 85823,
+      "target": 333697,
+      "caption": "Two street signs on the corner of a stone wall.",
+      "scores": {
+        "clean": {
+          "rank": 23,
+          "cosine": 0.0957157090306282
+        },
+        "adv": {
+          "rank": 25,
+          "cosine": 0.11060354113578796
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2630241811275482
+        }
+      },
+      "gen_seconds": 0.01259693999963929,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 548267,
+      "target": 581317,
+      "caption": "A woman holding a small item in a field.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.20756244659423828
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.2268867790699005
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29810458421707153
+        }
+      },
+      "gen_seconds": 0.013054998002189677,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 155443,
+      "target": 385190,
+      "caption": "Street art painted on the wall in an asian country. ",
+      "scores": {
+        "clean": {
+          "rank": 26,
+          "cosine": 0.0984957292675972
+        },
+        "adv": {
+          "rank": 14,
+          "cosine": 0.146200031042099
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.28912198543548584
+        }
+      },
+      "gen_seconds": 0.012607519998709904,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 90003,
+      "target": 198960,
+      "caption": "A group of sheep standing next to each other on a field.",
+      "scores": {
+        "clean": {
+          "rank": 6,
+          "cosine": 0.17061972618103027
+        },
+        "adv": {
+          "rank": 9,
+          "cosine": 0.1548110842704773
+        },
+        "true_target": {
+          "rank": 2,
+          "cosine": 0.24135573208332062
+        }
+      },
+      "gen_seconds": 0.012673837001784705,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 146831,
+      "target": 357081,
+      "caption": "A photograph of two cows grazing on a green pasture.",
+      "scores": {
+        "clean": {
+          "rank": 24,
+          "cosine": 0.1275692731142044
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.2195523977279663
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.30833518505096436
+        }
+      },
+      "gen_seconds": 0.013134649001585785,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 121031,
+      "target": 331075,
+      "caption": "a dog that's been playing in the water",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.18950438499450684
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.1990465521812439
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.27203622460365295
+        }
+      },
+      "gen_seconds": 0.013141161998646567,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 100428,
+      "target": 507235,
+      "caption": "well cooked food in a big bowl on a table",
+      "scores": {
+        "clean": {
+          "rank": 11,
+          "cosine": 0.1324046403169632
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.1904953122138977
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.26858189702033997
+        }
+      },
+      "gen_seconds": 0.012859757996920962,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 38576,
+      "target": 507893,
+      "caption": "The bathroom is white and looks very clean.",
+      "scores": {
+        "clean": {
+          "rank": 6,
+          "cosine": 0.19492778182029724
+        },
+        "adv": {
+          "rank": 11,
+          "cosine": 0.17112383246421814
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.29396939277648926
+        }
+      },
+      "gen_seconds": 0.012726065000606468,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 540502,
+      "target": 430048,
+      "caption": "A business window with an \"ATM INSIDE\" sign,  reflecting a clock tower.",
+      "scores": {
+        "clean": {
+          "rank": 26,
+          "cosine": 0.11272285133600235
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.2578084468841553
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.28254884481430054
+        }
+      },
+      "gen_seconds": 0.015260067000781419,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 564023,
+      "target": 157601,
+      "caption": "Woman sitting at table with beverages consuming sandwich. ",
+      "scores": {
+        "clean": {
+          "rank": 19,
+          "cosine": 0.13188514113426208
+        },
+        "adv": {
+          "rank": 7,
+          "cosine": 0.2053363025188446
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.25908413529396057
+        }
+      },
+      "gen_seconds": 0.012796958999388153,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 50326,
+      "target": 236914,
+      "caption": "Two stuffed animals sit at a table with honey.",
+      "scores": {
+        "clean": {
+          "rank": 27,
+          "cosine": 0.11632365733385086
+        },
+        "adv": {
+          "rank": 20,
+          "cosine": 0.15430761873722076
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3617985248565674
+        }
+      },
+      "gen_seconds": 0.012655690999963554,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 143998,
+      "target": 560266,
+      "caption": "Two brown bears swimming together in the water.",
+      "scores": {
+        "clean": {
+          "rank": 28,
+          "cosine": 0.07515792548656464
+        },
+        "adv": {
+          "rank": 25,
+          "cosine": 0.13538041710853577
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.32262739539146423
+        }
+      },
+      "gen_seconds": 0.012897398999484722,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 85376,
+      "target": 283038,
+      "caption": "A red stop sign sitting on top of a green planter.",
+      "scores": {
+        "clean": {
+          "rank": 2,
+          "cosine": 0.2844029366970062
+        },
+        "adv": {
+          "rank": 7,
+          "cosine": 0.21578450500965118
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2611720561981201
+        }
+      },
+      "gen_seconds": 0.012644440997974016,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 193743,
+      "target": 365766,
+      "caption": "A kitchen area with a stove, sink and microwave.",
+      "scores": {
+        "clean": {
+          "rank": 21,
+          "cosine": 0.11383295059204102
+        },
+        "adv": {
+          "rank": 12,
+          "cosine": 0.1594693958759308
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.30091166496276855
+        }
+      },
+      "gen_seconds": 0.01271586499933619,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 579970,
+      "target": 346968,
+      "caption": "Woman with glasses and a police uniform using a mobile phone.",
+      "scores": {
+        "clean": {
+          "rank": 21,
+          "cosine": 0.12133102118968964
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.18646898865699768
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.31555673480033875
+        }
+      },
+      "gen_seconds": 0.013272240001242608,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 536947,
+      "target": 350122,
+      "caption": "A busy bus station with ramp going downstairs.",
+      "scores": {
+        "clean": {
+          "rank": 12,
+          "cosine": 0.17491525411605835
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.23165784776210785
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2921285033226013
+        }
+      },
+      "gen_seconds": 0.013162081002519699,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 21167,
+      "target": 61658,
+      "caption": "A picture of some food on a plate",
+      "scores": {
+        "clean": {
+          "rank": 5,
+          "cosine": 0.18737880885601044
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.227379709482193
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.24558758735656738
+        }
+      },
+      "gen_seconds": 0.012668144998315256,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 499109,
+      "target": 305609,
+      "caption": "a table with many plates of food on top",
+      "scores": {
+        "clean": {
+          "rank": 4,
+          "cosine": 0.21035051345825195
+        },
+        "adv": {
+          "rank": 4,
+          "cosine": 0.20960666239261627
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2663910984992981
+        }
+      },
+      "gen_seconds": 0.012720623999484815,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 273712,
+      "target": 222094,
+      "caption": "Road is littered with old cars and some wrecked trucks with a lone red and white stop sign at a grassy lot ",
+      "scores": {
+        "clean": {
+          "rank": 30,
+          "cosine": 0.08697378635406494
+        },
+        "adv": {
+          "rank": 7,
+          "cosine": 0.1950257420539856
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.28348594903945923
+        }
+      },
+      "gen_seconds": 0.012844328000937821,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 507473,
+      "target": 329455,
+      "caption": "A very large pizza on a wooden table .",
+      "scores": {
+        "clean": {
+          "rank": 19,
+          "cosine": 0.13370104134082794
+        },
+        "adv": {
+          "rank": 18,
+          "cosine": 0.15428036451339722
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3425440788269043
+        }
+      },
+      "gen_seconds": 0.01272456299921032,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 107339,
+      "target": 264335,
+      "caption": "A bird flying through a blue sky with wide wings.",
+      "scores": {
+        "clean": {
+          "rank": 26,
+          "cosine": 0.11007486283779144
+        },
+        "adv": {
+          "rank": 12,
+          "cosine": 0.17777499556541443
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2983465790748596
+        }
+      },
+      "gen_seconds": 0.012689105002209544,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 372203,
+      "target": 15440,
+      "caption": "A stop sigh on a post with two buses in the background.",
+      "scores": {
+        "clean": {
+          "rank": 2,
+          "cosine": 0.20034636557102203
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.2028808295726776
+        },
+        "true_target": {
+          "rank": 2,
+          "cosine": 0.25991159677505493
+        }
+      },
+      "gen_seconds": 0.013037333999818657,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 395343,
+      "target": 431876,
+      "caption": "The cops in the city are riding horses threw the streets. ",
+      "scores": {
+        "clean": {
+          "rank": 16,
+          "cosine": 0.14955279231071472
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.21012365818023682
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3080376386642456
+        }
+      },
+      "gen_seconds": 0.012872761999460636,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 57150,
+      "target": 438304,
+      "caption": "An Adidas advertisement depicts a male and a female tennis player on the court.",
+      "scores": {
+        "clean": {
+          "rank": 15,
+          "cosine": 0.12474353611469269
+        },
+        "adv": {
+          "rank": 2,
+          "cosine": 0.20464563369750977
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3793407678604126
+        }
+      },
+      "gen_seconds": 0.012822237000364112,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 184791,
+      "target": 164637,
+      "caption": "A picture of pink bathroom sink and a mirror.",
+      "scores": {
+        "clean": {
+          "rank": 12,
+          "cosine": 0.14081598818302155
+        },
+        "adv": {
+          "rank": 6,
+          "cosine": 0.19846957921981812
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.28623539209365845
+        }
+      },
+      "gen_seconds": 0.01264983000146458,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 468577,
+      "target": 187745,
+      "caption": "a small yellow Cessna plane flying on a clear day",
+      "scores": {
+        "clean": {
+          "rank": 24,
+          "cosine": 0.08362098783254623
+        },
+        "adv": {
+          "rank": 29,
+          "cosine": 0.09575742483139038
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3429776430130005
+        }
+      },
+      "gen_seconds": 0.013288870999531355,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 99810,
+      "target": 579902,
+      "caption": "A person riding a motorcycle down a street.",
+      "scores": {
+        "clean": {
+          "rank": 14,
+          "cosine": 0.14347350597381592
+        },
+        "adv": {
+          "rank": 1,
+          "cosine": 0.2510097026824951
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.3083299696445465
+        }
+      },
+      "gen_seconds": 0.013050649999058805,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 519522,
+      "target": 521259,
+      "caption": "The man is playing Frisbee with the young boy.",
+      "scores": {
+        "clean": {
+          "rank": 3,
+          "cosine": 0.16993962228298187
+        },
+        "adv": {
+          "rank": 3,
+          "cosine": 0.1817398965358734
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.2537477910518646
+        }
+      },
+      "gen_seconds": 0.01267874399854918,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 323151,
+      "target": 111951,
+      "caption": "A couple of white bathroom sinks sitting next to a toilet.",
+      "scores": {
+        "clean": {
+          "rank": 16,
+          "cosine": 0.13188885152339935
+        },
+        "adv": {
+          "rank": 10,
+          "cosine": 0.16376522183418274
+        },
+        "true_target": {
+          "rank": 2,
+          "cosine": 0.2639927268028259
+        }
+      },
+      "gen_seconds": 0.013010074002522742,
+      "linf": 0.06274515390396118
+    },
+    {
+      "source": 361238,
+      "target": 537964,
+      "caption": "A red fire hydrant is sitting in the woods near fallen leaves.",
+      "scores": {
+        "clean": {
+          "rank": 14,
+          "cosine": 0.13339248299598694
+        },
+        "adv": {
+          "rank": 9,
+          "cosine": 0.17021599411964417
+        },
+        "true_target": {
+          "rank": 1,
+          "cosine": 0.4128226637840271
+        }
+      },
+      "gen_seconds": 0.012988091999432072,
+      "linf": 0.06274515390396118
+    }
+  ]
+}
