@@ -1,0 +1,112 @@
+{
+  "status": "ENGINEERING_QUEUE_FINISHED",
+  "engineering": {
+    "anyattack": {
+      "engineering": "PASS",
+      "effect": "NONQUALIFYING",
+      "scope": "30-pair exploratory same-encoder COCO diagnostic"
+    },
+    "craft": {
+      "engineering": "CLEAN_LOADER_PASS",
+      "effect": "BLOCKED",
+      "reason": "CRAFT generation profile and disjoint development annotations are not validated"
+    },
+    "mpcattack": {
+      "engineering": "BLOCKED",
+      "reason": "Native objective and family-compatible BF16 profile not yet validated"
+    },
+    "v_attack": {
+      "engineering": "BLOCKED",
+      "reason": "Training asset and concept protocol parity unverified"
+    },
+    "iau_foa": {
+      "engineering": "HISTORICAL_PILOT",
+      "reason": "Source terms and proxy contract unresolved"
+    },
+    "chain_of_attack": {
+      "engineering": "BLOCKED",
+      "reason": "Reference-text route and local scorer unvalidated"
+    },
+    "advdiffvlm": {
+      "engineering": "SEPARATE_TRACK",
+      "reason": "Native unrestricted perturbation budget"
+    },
+    "m_attack_v2": {
+      "engineering": "PASS",
+      "scope": "two debug images, two iterations",
+      "exit_code": 0
+    }
+  },
+  "formal": {
+    "imagenet10": {
+      "qualified_count": 0,
+      "qualified": [],
+      "remaining_slots": 6,
+      "next_audited_candidates": [
+        "foa",
+        "m_attack",
+        "ssa_cwa",
+        "m_attack_v2",
+        "mpcattack",
+        "v_attack",
+        "iau_foa",
+        "pgd",
+        "mi_fgsm",
+        "attackvlm"
+      ]
+    },
+    "crossvlad": {
+      "qualified_count": 0,
+      "qualified": [],
+      "remaining_slots": 6,
+      "next_audited_candidates": [
+        "foa",
+        "m_attack",
+        "ssa_cwa",
+        "craft",
+        "mpcattack",
+        "v_attack",
+        "m_attack_v2",
+        "iau_foa",
+        "chain_of_attack",
+        "pgd",
+        "mi_fgsm"
+      ]
+    },
+    "coco_captioning": {
+      "qualified_count": 0,
+      "qualified": [],
+      "remaining_slots": 6,
+      "next_audited_candidates": [
+        "foa",
+        "m_attack",
+        "pgd",
+        "mi_fgsm",
+        "mpcattack",
+        "craft",
+        "v_attack",
+        "m_attack_v2",
+        "iau_foa",
+        "chain_of_attack",
+        "ssa_cwa"
+      ]
+    },
+    "llava_bench_coco": {
+      "qualified_count": 0,
+      "qualified": [],
+      "remaining_slots": 6,
+      "next_audited_candidates": [
+        "foa",
+        "m_attack",
+        "pgd",
+        "mi_fgsm",
+        "mpcattack",
+        "v_attack",
+        "m_attack_v2",
+        "iau_foa",
+        "ssa_cwa"
+      ]
+    }
+  },
+  "updated": 1796120565.2098253
+}
