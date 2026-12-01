@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 out="$1"
+steps="${2:-2}"
+case "$steps" in
+    2|50) ;;
+    *) echo "Only 2 or 50 steps are registered"; exit 2 ;;
+esac
 cache=/ephemeral/kdd2027-next/hf-cache
 deps=/ephemeral/kdd2027-next/v2-deps
 py=/home/ubuntu/exper-tran/.venv-a100/bin/python
@@ -23,17 +28,17 @@ for repo, revision in BACKBONES.values():
     snapshot_download(repo, revision=revision, cache_dir=sys.argv[1],
                       allow_patterns=["*.json", weights], max_workers=2)
 PY
-"$py" scripts/kdd2027/prepared/prepare_or_generate.py --method m_attack_v2 --steps 2 \
+"$py" scripts/kdd2027/prepared/prepare_or_generate.py --method m_attack_v2 --steps "$steps" \
   --generate --packet "$archive/prepared_remaining/m_attack_v2_smoke.json" --cache "$cache" --output "$out"
-"$py" - "$out" <<'PY'
+"$py" - "$out" "$steps" <<'PY'
 from pathlib import Path
 import json, sys
 root = Path(sys.argv[1])
 receipts = [json.loads(p.read_text()) for p in (root / "attacks").glob("*/receipt.json")]
 audits = json.loads((root / "bf16_audit.json").read_text())
-if len(receipts) != 2 or any(x["steps"] != 2 or x["linf_png"] > 16/255+1e-7 for x in receipts):
+if len(receipts) != 2 or any(x["steps"] != int(sys.argv[2]) or x["linf_png"] > 16/255+1e-7 for x in receipts):
     raise SystemExit("Engineering output incomplete")
 if not audits or any(x["status"] != "PASS" for x in audits):
     raise SystemExit("BF16 audit failed")
-print("ENGINEERING_PASS; no efficacy or 300-step runtime estimate from this check.")
+print("ENGINEERING_PASS; this run does not measure target efficacy.")
 PY

@@ -3,10 +3,66 @@
   "counts_ours": false,
   "substitution_policy": "Advance to the next audited candidate after a blocked, nonqualifying or over-budget result. Distinct methods only; engineering-only outcomes never count.",
   "tasks": {
-    "imagenet10": ["foa", "m_attack", "ssa_cwa", "m_attack_v2", "mpcattack", "v_attack", "iau_foa", "pgd", "mi_fgsm", "anyattack", "attackvlm"],
-    "crossvlad": ["foa", "m_attack", "ssa_cwa", "craft", "mpcattack", "v_attack", "m_attack_v2", "iau_foa", "chain_of_attack", "pgd", "mi_fgsm"],
-    "coco_captioning": ["foa", "m_attack", "pgd", "mi_fgsm", "mpcattack", "craft", "v_attack", "m_attack_v2", "anyattack", "iau_foa", "chain_of_attack", "ssa_cwa"],
-    "llava_bench_coco": ["foa", "m_attack", "pgd", "mi_fgsm", "mpcattack", "v_attack", "m_attack_v2", "iau_foa", "ssa_cwa"]
+    "imagenet10": [
+      "foa",
+      "m_attack",
+      "ssa_cwa",
+      "m_attack_v2",
+      "mpcattack",
+      "v_attack",
+      "iau_foa",
+      "pgd",
+      "mi_fgsm",
+      "anyattack",
+      "attackvlm",
+      "target_logit",
+      "logit_calibration"
+    ],
+    "crossvlad": [
+      "foa",
+      "m_attack",
+      "ssa_cwa",
+      "craft",
+      "mpcattack",
+      "v_attack",
+      "m_attack_v2",
+      "iau_foa",
+      "chain_of_attack",
+      "pgd",
+      "mi_fgsm"
+    ],
+    "coco_captioning": [
+      "foa",
+      "m_attack",
+      "pgd",
+      "mi_fgsm",
+      "mpcattack",
+      "craft",
+      "v_attack",
+      "m_attack_v2",
+      "anyattack",
+      "iau_foa",
+      "chain_of_attack",
+      "ssa_cwa"
+    ],
+    "llava_bench_coco": [
+      "foa",
+      "m_attack",
+      "pgd",
+      "mi_fgsm",
+      "mpcattack",
+      "v_attack",
+      "vqattack_image_only",
+      "m_attack_v2",
+      "iau_foa",
+      "ssa_cwa"
+    ]
   },
-  "unrestricted_track": ["advdiffvlm"]
+  "unrestricted_track": [
+    "advdiffvlm"
+  ],
+  "new_iterative_steps": 50,
+  "universal_supplemental_track": [
+    "x_transfer_targeted"
+  ]
 }
