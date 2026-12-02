@@ -5,7 +5,7 @@ cd "$repo"
 out="/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch"
 py="/home/ubuntu/exper-tran/.venv-a100/bin/python"
 tools="$repo/docs/kdd2027_next/tools"
-export PRIMARY_ML_CKA_STRICT_BF16=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True TOKENIZERS_PARALLELISM=false
+export PYTHONDONTWRITEBYTECODE=1 PRIMARY_ML_CKA_STRICT_BF16=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True TOKENIZERS_PARALLELISM=false
 export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=2
 export PYTHONPATH="$repo/src:$repo/scripts/kdd2027/extension:$repo/scripts/kdd2027/prepared"
 base_pythonpath="$PYTHONPATH"
