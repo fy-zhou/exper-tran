@@ -24,3 +24,11 @@ CRAFT loader smoke passed on two clean COCO development images. Florence-2-large
 M-Attack-V2 completed a fresh two-image, two-update engineering run with all four restored CLIP snapshots and BF16 audits. Both frozen outputs satisfy the saved pixel bound. This does not estimate native 300-step runtime, and no new development effectiveness test has yet qualified a baseline. The [last queue snapshot](data/smoke_queue_snapshot.json) distinguishes prerequisites and unfinished efficacy tests.
 
 New iterative profiles now use 50 steps as requested. The M-Attack-V2 50-step two-image timing run is separate from the prior two-update engineering smoke and 300-step historical result. It was launched on the A100 with the pinned assets. Additional primary-source candidates are listed in [Baseline reserves](BASELINE_RESERVES.md); none has passed a new task-level efficacy gate.
+
+## December 2 archive reconciliation and evaluation
+
+The 50-step M-Attack-V2 engineering run validated both frozen PNGs. Generation took 80.92 and 84.21 seconds, and peak CUDA reserved memory was 3.27 GiB. Both images are from the same direction. The target evaluator verifies the original packet, receipts, hashes, precision audit and canonical prompt before scoring the existing pair on the three pinned BF16 targets. Its two-image outputs are engineering evidence.
+
+The large pinned checkpoint cache was empty after the server restarted. Cache restoration runs on the ephemeral drive and the frozen-image evaluator waits for it. The local output directory on the root volume holds the logs, existing images and new evaluation artifacts. The new independent development screens and formal evaluations remain outstanding.
+
+[Archived baseline scores](data/all_baseline_scores.csv) combines the complete formal ImageNet and CrossVLAD scores, LLaVA relative quality decline, and COCO CIDEr. It also includes the separate open-weight semantic ASR for COCO and LLaVA and the historical Co-Attack adaptation. Archived 300-step conditions and 50-step conditions remain individually identifiable. The COCO and LLaVA post-hoc semantic ASR numerators were checked against the archived valid per-case judgments.

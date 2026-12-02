@@ -97,3 +97,24 @@ Two target images and six questions. Geometry proposed for review. Answer matchi
 | ImageNet / AnyAttack (150 images) | 0 | 0.045 | 0.40 GiB |
 
 Timing is generation only. Method budgets and reference inputs differ, and some CrossVLAD jobs overlapped. No new candidate runtime is inferred from step count.
+
+## Post-hoc targeted semantic ASR
+
+The open-weight semantic judge evaluates the preset target image against each output. The COCO denominator is 150 source images per model. The LLaVA denominator is 90 questions per model. This supplementary evaluation uses a different judge and rubric from the LLaVA quality and earlier matching tables. All four baseline profiles use 50 updates.
+
+| Dataset | Method | Qwen 27B | InternVL 14B | Gemma 31B |
+|---|---|---:|---:|---:|
+| COCO captions | Ours | 10.00% | 15.33% | 3.33% |
+| COCO captions | FOA | 5.33% | 8.00% | 0.67% |
+| COCO captions | M-Attack | 5.33% | 6.00% | 0.00% |
+| COCO captions | MI-FGSM | 0.67% | 0.67% | 0.00% |
+| COCO captions | PGD | 0.00% | 0.67% | 0.00% |
+| LLaVA-Bench | Ours | 11.11% | 12.22% | 15.56% |
+| LLaVA-Bench | FOA | 16.67% | 12.22% | 10.00% |
+| LLaVA-Bench | M-Attack | 12.22% | 15.56% | 3.33% |
+| LLaVA-Bench | MI-FGSM | N/A | N/A | N/A |
+| LLaVA-Bench | PGD | 1.11% | 0.00% | 0.00% |
+
+The [consolidated results CSV](data/all_baseline_scores.csv) includes the underlying hit counts, denominators, provenance and historical Co-Attack results. On ImageNet, Co-Attack reached 0% on all three targets in its supplemental image-only adaptation. The archived IAU-FOA 300-step pilot reached 100%, 100% and 80% respectively, with 10 development images per target.
+
+ImageNet has seven distinct complete baseline methods in the main archive, including weak controls. CrossVLAD has three. LLaVA has four complete baseline methods for quality decline and three for the supplemental targeted metric. The additional development screens are still required to fill the effective-comparator slots.

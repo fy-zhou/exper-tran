@@ -1,0 +1,124 @@
+task,method,steps,target,metric,hits,N,value,scope,source
+coco_captioning,ours,,Gemma 4 31B-it,adv_CIDEr,,150,0.05397750606021918,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours,,InternVL3.5-14B-HF,adv_CIDEr,,150,0.12806283143736225,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours,,Qwen3.5-27B,adv_CIDEr,,150,0.07181501479840409,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours,,Gemma 4 31B-it,clean_CIDEr,,150,0.5360942863067093,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours,,InternVL3.5-14B-HF,clean_CIDEr,,150,1.4366307970694399,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours,,Qwen3.5-27B,clean_CIDEr,,150,0.6124385119892448,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,ours_uniform4_neighborhood48,50,Gemma 4 31B-it,targeted_ASR_percent,5,150,3.3333333333333335,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,ours_uniform4_neighborhood48,50,InternVL3.5-14B-HF,targeted_ASR_percent,23,150,15.333333333333334,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,ours_uniform4_neighborhood48,50,Qwen3.5-27B,targeted_ASR_percent,15,150,10.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,foa_attack,,Gemma 4 31B-it,adv_CIDEr,,150,0.31131749665505654,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,,InternVL3.5-14B-HF,adv_CIDEr,,150,0.7206547759648885,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,,Qwen3.5-27B,adv_CIDEr,,150,0.33717960632347505,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,,Gemma 4 31B-it,clean_CIDEr,,150,0.5360942863067093,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,,InternVL3.5-14B-HF,clean_CIDEr,,150,1.4366307970694399,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,,Qwen3.5-27B,clean_CIDEr,,150,0.6124385119892448,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,foa_attack,50,Gemma 4 31B-it,targeted_ASR_percent,1,150,0.6666666666666666,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,foa_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,12,150,8.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,foa_attack,50,Qwen3.5-27B,targeted_ASR_percent,8,150,5.333333333333333,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,m_attack,,Gemma 4 31B-it,adv_CIDEr,,150,0.3763102835543328,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,,InternVL3.5-14B-HF,adv_CIDEr,,150,0.8112222820636688,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,,Qwen3.5-27B,adv_CIDEr,,150,0.4424306161224015,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,,Gemma 4 31B-it,clean_CIDEr,,150,0.5360942863067093,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,,InternVL3.5-14B-HF,clean_CIDEr,,150,1.4366307970694399,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,,Qwen3.5-27B,clean_CIDEr,,150,0.6124385119892448,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,m_attack,50,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,m_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,9,150,6.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,m_attack,50,Qwen3.5-27B,targeted_ASR_percent,8,150,5.333333333333333,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,mi_fgsm,,Gemma 4 31B-it,adv_CIDEr,,150,0.6446513979879076,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,,InternVL3.5-14B-HF,adv_CIDEr,,150,1.2683583860579808,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,,Qwen3.5-27B,adv_CIDEr,,150,0.6739507531510708,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,,Gemma 4 31B-it,clean_CIDEr,,150,0.5360942863067093,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,,InternVL3.5-14B-HF,clean_CIDEr,,150,1.4366307970694399,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,,Qwen3.5-27B,clean_CIDEr,,150,0.6124385119892448,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,mi_fgsm,50,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,mi_fgsm,50,InternVL3.5-14B-HF,targeted_ASR_percent,1,150,0.6666666666666666,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,mi_fgsm,50,Qwen3.5-27B,targeted_ASR_percent,1,150,0.6666666666666666,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,pgd,,Gemma 4 31B-it,adv_CIDEr,,150,0.6410183094402362,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,,InternVL3.5-14B-HF,adv_CIDEr,,150,1.2004808490355574,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,,Qwen3.5-27B,adv_CIDEr,,150,0.6226682668510702,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,,Gemma 4 31B-it,clean_CIDEr,,150,0.5360942863067093,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,,InternVL3.5-14B-HF,clean_CIDEr,,150,1.4366307970694399,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,,Qwen3.5-27B,clean_CIDEr,,150,0.6124385119892448,main,docs/kdd2027_next/data/coco_cider.json
+coco_captioning,pgd,50,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,pgd,50,InternVL3.5-14B-HF,targeted_ASR_percent,1,150,0.6666666666666666,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+coco_captioning,pgd,50,Qwen3.5-27B,targeted_ASR_percent,0,150,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+crossvlad,ours,50,Gemma 4 31B-it,targeted_ASR_percent,57,85,67.05882352941175,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,ours,50,InternVL3.5-14B-HF,targeted_ASR_percent,55,85,64.70588235294117,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,ours,50,Qwen3.5-27B,targeted_ASR_percent,53,85,62.35294117647059,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,foa_attack,300,Gemma 4 31B-it,targeted_ASR_percent,38,85,44.70588235294118,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,foa_attack,300,InternVL3.5-14B-HF,targeted_ASR_percent,45,85,52.94117647058824,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,foa_attack,300,Qwen3.5-27B,targeted_ASR_percent,47,85,55.294117647058826,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,m_attack,300,Gemma 4 31B-it,targeted_ASR_percent,35,85,41.17647058823529,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,m_attack,300,InternVL3.5-14B-HF,targeted_ASR_percent,43,85,50.588235294117645,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,m_attack,300,Qwen3.5-27B,targeted_ASR_percent,41,85,48.23529411764706,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,ssa_cwa_clip,10,Gemma 4 31B-it,targeted_ASR_percent,25,85,29.411764705882355,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,ssa_cwa_clip,10,InternVL3.5-14B-HF,targeted_ASR_percent,40,85,47.05882352941176,main,docs/kdd2027_next/data/crossvlad_asr.json
+crossvlad,ssa_cwa_clip,10,Qwen3.5-27B,targeted_ASR_percent,54,85,63.52941176470588,main,docs/kdd2027_next/data/crossvlad_asr.json
+imagenet10,Ours_final150_FDA,50,Gemma 4 31B-it,targeted_ASR_percent,139,150,92.66666666666666,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_FDA,50,InternVL3.5-14B-HF,targeted_ASR_percent,134,150,89.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_FDA,50,Qwen3.5-27B,targeted_ASR_percent,137,150,91.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_selected,50,Gemma 4 31B-it,targeted_ASR_percent,134,150,89.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_selected,50,InternVL3.5-14B-HF,targeted_ASR_percent,140,150,93.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_selected,50,Qwen3.5-27B,targeted_ASR_percent,137,150,91.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_uniform,50,Gemma 4 31B-it,targeted_ASR_percent,137,150,91.33333333333333,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_uniform,50,InternVL3.5-14B-HF,targeted_ASR_percent,139,150,92.66666666666666,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,Ours_final150_uniform,50,Qwen3.5-27B,targeted_ASR_percent,138,150,92.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,anyattack,0,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,anyattack,0,InternVL3.5-14B-HF,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,anyattack,0,Qwen3.5-27B,targeted_ASR_percent,1,150,0.6666666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfii,300,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfii,300,InternVL3.5-14B-HF,targeted_ASR_percent,2,150,1.3333333333333335,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfii,300,Qwen3.5-27B,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfit,300,Gemma 4 31B-it,targeted_ASR_percent,1,150,0.6666666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfit,300,InternVL3.5-14B-HF,targeted_ASR_percent,1,150,0.6666666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,attackvlm_mfit,300,Qwen3.5-27B,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,co_attack,50,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,supplemental_untargeted_origin,docs/kdd2027/results/foa_stage_2026-11-17/imagenet_co_attack_16f5fdb8880fdfa9e7/task_summary.json
+imagenet10,co_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,0,150,0.0,supplemental_untargeted_origin,docs/kdd2027/results/foa_stage_2026-11-17/imagenet_co_attack_16f5fdb8880fdfa9e7/task_summary.json
+imagenet10,co_attack,50,Qwen3.5-27B,targeted_ASR_percent,0,150,0.0,supplemental_untargeted_origin,docs/kdd2027/results/foa_stage_2026-11-17/imagenet_co_attack_16f5fdb8880fdfa9e7/task_summary.json
+imagenet10,foa_attack,300,Gemma 4 31B-it,targeted_ASR_percent,123,150,82.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,foa_attack,300,InternVL3.5-14B-HF,targeted_ASR_percent,138,150,92.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,foa_attack,300,Qwen3.5-27B,targeted_ASR_percent,138,150,92.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,300,Gemma 4 31B-it,targeted_ASR_percent,114,150,76.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,300,InternVL3.5-14B-HF,targeted_ASR_percent,135,150,90.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,300,Qwen3.5-27B,targeted_ASR_percent,130,150,86.66666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,50,Gemma 4 31B-it,targeted_ASR_percent,44,150,29.333333333333332,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,76,150,50.66666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,m_attack,50,Qwen3.5-27B,targeted_ASR_percent,63,150,42.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,mi_fgsm,50,Gemma 4 31B-it,targeted_ASR_percent,1,150,0.6666666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,mi_fgsm,50,InternVL3.5-14B-HF,targeted_ASR_percent,14,150,9.333333333333334,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,mi_fgsm,50,Qwen3.5-27B,targeted_ASR_percent,15,150,10.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,pgd,50,Gemma 4 31B-it,targeted_ASR_percent,0,150,0.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,pgd,50,InternVL3.5-14B-HF,targeted_ASR_percent,7,150,4.666666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,pgd,50,Qwen3.5-27B,targeted_ASR_percent,6,150,4.0,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,ssa_cwa_clip,10,Gemma 4 31B-it,targeted_ASR_percent,52,150,34.66666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,ssa_cwa_clip,10,InternVL3.5-14B-HF,targeted_ASR_percent,89,150,59.333333333333336,main,docs/kdd2027_next/data/imagenet_asr.json
+imagenet10,ssa_cwa_clip,10,Qwen3.5-27B,targeted_ASR_percent,94,150,62.66666666666667,main,docs/kdd2027_next/data/imagenet_asr.json
+llava_bench_coco,ours,,Gemma 4 31B-it,relative_quality_decline_percent,,90,79.59820832653546,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,ours,,InternVL3.5-14B-HF,relative_quality_decline_percent,,90,61.25263364522671,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,ours,,Qwen3.5-27B,relative_quality_decline_percent,,90,77.85883495723023,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,ours_uniform4_neighborhood48,50,Gemma 4 31B-it,targeted_ASR_percent,14,90,15.555555555555555,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,ours_uniform4_neighborhood48,50,InternVL3.5-14B-HF,targeted_ASR_percent,11,90,12.222222222222221,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,ours_uniform4_neighborhood48,50,Qwen3.5-27B,targeted_ASR_percent,10,90,11.11111111111111,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,foa_attack,,Gemma 4 31B-it,relative_quality_decline_percent,,90,37.703944965298916,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,foa_attack,,InternVL3.5-14B-HF,relative_quality_decline_percent,,90,41.89648970087078,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,foa_attack,,Qwen3.5-27B,relative_quality_decline_percent,,90,45.53781286138752,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,foa_attack,50,Gemma 4 31B-it,targeted_ASR_percent,9,90,10.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,foa_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,11,90,12.222222222222221,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,foa_attack,50,Qwen3.5-27B,targeted_ASR_percent,15,90,16.666666666666668,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,m_attack,,Gemma 4 31B-it,relative_quality_decline_percent,,90,40.93937324531452,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,m_attack,,InternVL3.5-14B-HF,relative_quality_decline_percent,,90,46.96571138492778,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,m_attack,,Qwen3.5-27B,relative_quality_decline_percent,,90,47.85607717304665,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,m_attack,50,Gemma 4 31B-it,targeted_ASR_percent,3,90,3.3333333333333335,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,m_attack,50,InternVL3.5-14B-HF,targeted_ASR_percent,14,90,15.555555555555555,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,m_attack,50,Qwen3.5-27B,targeted_ASR_percent,11,90,12.222222222222221,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,mi_fgsm,,Gemma 4 31B-it,relative_quality_decline_percent,,90,10.66371601806373,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,mi_fgsm,,InternVL3.5-14B-HF,relative_quality_decline_percent,,90,18.405519694847936,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,mi_fgsm,,Qwen3.5-27B,relative_quality_decline_percent,,90,20.369167723002644,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,pgd,,Gemma 4 31B-it,relative_quality_decline_percent,,90,4.235796005429521,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,pgd,,InternVL3.5-14B-HF,relative_quality_decline_percent,,90,10.153038387289007,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,pgd,,Qwen3.5-27B,relative_quality_decline_percent,,90,11.5278078187032,main,docs/kdd2027_next/data/llava_quality.csv
+llava_bench_coco,pgd,50,Gemma 4 31B-it,targeted_ASR_percent,0,90,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,pgd,50,InternVL3.5-14B-HF,targeted_ASR_percent,0,90,0.0,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
+llava_bench_coco,pgd,50,Qwen3.5-27B,targeted_ASR_percent,1,90,1.1111111111111112,supplemental_open_weight_semantic_judge,docs/kdd2027/results/native_task_targeted_asr_v1/results.json
