@@ -10,6 +10,7 @@ cache=/ephemeral/kdd2027-next/hf-cache
 deps=/ephemeral/kdd2027-next/v2-deps
 py=/home/ubuntu/exper-tran/.venv-a100/bin/python
 archive=/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction
+packet="${3:-$archive/prepared_remaining/m_attack_v2_smoke.json}"
 mkdir -p "$out" "$deps"
 uv pip install --target "$deps" 'omegaconf==2.3.0' 'einops==0.8.1'
 export PYTHONPATH="$PWD/src:$PWD/scripts/kdd2027/prepared:$deps"
@@ -29,14 +30,15 @@ for repo, revision in BACKBONES.values():
                       allow_patterns=["*.json", weights], max_workers=2)
 PY
 "$py" scripts/kdd2027/prepared/prepare_or_generate.py --method m_attack_v2 --steps "$steps" \
-  --generate --packet "$archive/prepared_remaining/m_attack_v2_smoke.json" --cache "$cache" --output "$out"
-"$py" - "$out" "$steps" <<'PY'
+  --generate --packet "$packet" --cache "$cache" --output "$out"
+"$py" - "$out" "$steps" "$packet" <<'PY'
 from pathlib import Path
 import json, sys
 root = Path(sys.argv[1])
 receipts = [json.loads(p.read_text()) for p in (root / "attacks").glob("*/receipt.json")]
 audits = json.loads((root / "bf16_audit.json").read_text())
-if len(receipts) != 2 or any(x["steps"] != int(sys.argv[2]) or x["linf_png"] > 16/255+1e-7 for x in receipts):
+expected_ids = {x["image_id"] for x in json.loads(Path(sys.argv[3]).read_text())["images"]}
+if {x["image_id"] for x in receipts} != expected_ids or len(receipts) != len(expected_ids) or any(x["steps"] != int(sys.argv[2]) or x["linf_png"] > 16/255+1e-7 for x in receipts):
     raise SystemExit("Engineering output incomplete")
 if not audits or any(x["status"] != "PASS" for x in audits):
     raise SystemExit("BF16 audit failed")
