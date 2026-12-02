@@ -13,13 +13,13 @@ craft_compat="/ephemeral/kdd2027-next/craft-compat"
 export HF_MODULES_CACHE=/ephemeral/kdd2027-next/hf-modules
 
 run_craft() {
-    PYTHONPATH="$craft_compat:$base_pythonpath" "$py" "$tools/craft_crossvlad_smoke.py" --mode cpu-engineering || return $?
+    PYTHONPATH="$craft_compat:$base_pythonpath" "$py" "$tools/craft_crossvlad_smoke.py" --mode check || return $?
     PYTHONPATH="$craft_compat:$base_pythonpath" "$py" "$tools/craft_crossvlad_smoke.py" --mode gpu-smoke || return $?
     "$py" "$tools/evaluate_craft_crossvlad.py"
 }
 
 run_apgd() {
-    "$py" "$tools/apgd_llava_smoke.py" --mode cpu-engineering || return $?
+    "$py" "$tools/apgd_llava_smoke.py" --mode check || return $?
     "$py" "$tools/apgd_llava_smoke.py" --mode gpu-smoke || return $?
     "$py" "$tools/evaluate_apgd_llava.py"
 }
