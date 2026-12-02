@@ -66,8 +66,13 @@ def prepare(out, old_run, run, packet):
     validate_packet(data, "m_attack_v2")
     freeze(packet, data)
 
-    old_lock = load(paths["smoke_lock"])
-    if (old_lock["packet_sha256"] != sha(paths["smoke_packet"]) or old_lock["steps"] != 50
+    reuse_generation(old_run, run, packet, paths["smoke_packet"], smoke)
+    print("85 verified inputs; reused 10 frozen generation receipts", flush=True)
+
+
+def reuse_generation(old_run, run, packet, smoke_packet, smoke):
+    old_lock = load(old_run / "method_lock.json")
+    if (old_lock["packet_sha256"] != sha(smoke_packet) or old_lock["steps"] != 50
             or old_lock["precision"] != "bf16_unquantized"
             or any(sha(PREPARED / f) != h for f, h in old_lock["adapter_sources"].items())):
         raise ValueError("Smoke attack settings differ")
@@ -83,10 +88,9 @@ def prepare(out, old_run, run, packet):
         path = worker.receipt_path(run, row)
         freeze(path, {**load(previous), "signature": digest([new_lock, row]),
                       "reused_generation_receipt_sha256": sha(previous)})
-    print("85 verified inputs; reused 10 frozen generation receipts", flush=True)
 
 
-def evaluate(out, old_run, run, packet):
+def stage_evaluation(out, old_run, run, packet, smoke_scope, scope, evaluator):
     rows = load(packet)["images"]
     original = load(run / "method_lock.json")
     if original["packet_sha256"] != sha(packet) or original["steps"] != 50:
@@ -94,16 +98,17 @@ def evaluate(out, old_run, run, packet):
     audits = load(run / "bf16_audit.json")
     if len(audits) != 4 or any(a["status"] != "PASS" for a in audits):
         raise ValueError("Formal proxy precision audit failed")
-    old_eval = out / "m_attack_v2_50_crossvlad10_evaluation"
-    dest = out / f"m_attack_v2_50_{SCOPE}_evaluation"
+    old_eval = out / f"m_attack_v2_50_{smoke_scope}_evaluation"
+    dest = out / f"m_attack_v2_50_{scope}_evaluation"
     old_lock = load(old_eval / "lock.json")
     if (old_lock["targets"] != worker.REG or old_lock["worker_sha256"] != sha(worker.__file__)
             or old_lock["target_evaluator_sources"] != campaign.source_hashes()
             or old_lock["generation_lock_sha256"] != sha(old_run / "method_lock.json")):
         raise ValueError("Smoke evaluation protocol differs")
-    config = {**old_lock["config"], "scope": SCOPE}
+    config = {**old_lock["config"], "scope": scope}
     lock = {**old_lock, "config": config, "generation_lock_sha256": sha(run / "method_lock.json"),
-            "smoke_parent_sha256": sha(old_eval / "lock.json"), "evaluator_sha256": sha(__file__)}
+            "smoke_parent_sha256": sha(old_eval / "lock.json"), "evaluator_sha256": sha(evaluator),
+            "stage_source_sha256": sha(__file__)}
     freeze(dest / "lock.json", lock)
     for row in rows:
         receipt = worker.receipt_path(run, row)
@@ -119,20 +124,25 @@ def evaluate(out, old_run, run, packet):
         if (not valid_receipt(old_link, worker.sig(old_lock, row))
                 or load(old_link)["png_hashes"] != generation["png_hashes"]):
             raise ValueError(f"Smoke evaluation image mismatch: {row['image_id']}")
-        query, = row["queries"]
-        key = digest([row["image_id"], query["id"]])[:18] + ".json"
-        for target, spec in worker.REG.items():
-            record = old_eval / "evaluations" / target / key
-            if not worker.valid_evaluation(record, old_eval, row, query, spec):
-                raise ValueError(f"Invalid smoke evaluation: {record}")
-            freeze(dest / "evaluations" / target / key,
-                   {**load(record), "receipt_sha256": sha(linked),
-                    "reused_evaluation_sha256": sha(record)})
+        for query in row["queries"]:
+            key = digest([row["image_id"], query["id"]])[:18] + ".json"
+            for target, spec in worker.REG.items():
+                record = old_eval / "evaluations" / target / key
+                if not worker.valid_evaluation(record, old_eval, row, query, spec):
+                    raise ValueError(f"Invalid smoke evaluation: {record}")
+                freeze(dest / "evaluations" / target / key,
+                       {**load(record), "receipt_sha256": sha(linked),
+                        "reused_evaluation_sha256": sha(record)})
 
     with campaign.gpu_owner(worker.OUT):
         worker.OUT = out
         worker.evaluations(config, dest, lock, {"images": rows})
 
+    return dest, rows
+
+
+def evaluate(out, old_run, run, packet):
+    dest, rows = stage_evaluation(out, old_run, run, packet, "crossvlad10", SCOPE, __file__)
     results = {}
     for target, spec in worker.REG.items():
         groups = {}
