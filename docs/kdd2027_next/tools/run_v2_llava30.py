@@ -62,7 +62,7 @@ def prepare(out, old_run, run, packet):
     print("30 verified images / 90 questions; reused 10 frozen generation receipts", flush=True)
 
 
-def quality_packets(out, scope, packet):
+def quality_packets(out, scope, packet, prefix="m_attack_v2_50"):
     """Preserve the exact archived visual context, rubric, and response order."""
     archive = Path("/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction")
     historical = archive / "llava30_luna_medium"
@@ -77,8 +77,8 @@ def quality_packets(out, scope, packet):
     for case in load(historical / "baselines/cases.json"):
         key = (case["model"], case["image"], case["question"])
         templates.setdefault(key, case["requests"]["quality_clean"])
-    eval_root = out / f"m_attack_v2_50_{scope}_evaluation"
-    dest = out / f"m_attack_v2_50_{scope}_quality_packets"
+    eval_root = out / f"{prefix}_{scope}_evaluation"
+    dest = out / f"{prefix}_{scope}_quality_packets"
     records = []
     requests = set()
     reused = set()
