@@ -85,7 +85,7 @@ def estimate(path, remaining, default):
 
 def discover(topic, reason, method):
     """Record candidate papers after a failed screen. Never execute unreviewed upstream code."""
-    params = urlencode({"query.bibliographic": topic, "filter": "type:journal-article",
+    params = urlencode({"query.bibliographic": topic,
                         "rows": 6, "select": "title,DOI,URL,published"})
     result = {"method": method, "reason": reason, "query": topic, "status": "MANUAL_SOURCE_REVIEW"}
     try:
