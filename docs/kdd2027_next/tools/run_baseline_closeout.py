@@ -99,7 +99,8 @@ def discover(topic, reason, method):
 
 
 class Closeout:
-    def __init__(self, started, deadline):
+    def __init__(self, started, deadline, authorized_judge=False):
+        self.authorized_judge = authorized_judge
         self.started = started
         self.deadline = deadline
         self.state_file = STATE / "status.json"
@@ -184,7 +185,7 @@ class Closeout:
                          else OUT / f"{method}_crossvlad50_smoke")
             formal = OUT / f"{method}_crossvlad50_formal"
             remaining = 85 - max(10, len(list(formal.glob("attacks/*/receipt.json"))))
-            required = estimate(smoke_dir, remaining, 30) + 1500
+            required = estimate(smoke_dir, remaining, 30) + remaining * 65 + 600
             if not self.available(required):
                 self.status("DEFERRED_BY_MEASURED_ETA", method=method, required_seconds=required)
                 continue
@@ -206,7 +207,7 @@ class Closeout:
         ) >= 2
         if passes and not (OUT / "apgd_llava50_formal_quality_packets/status.json").is_file():
             remaining = 30 - max(10, len(list((OUT / "apgd_llava50_formal").glob("attacks/*/receipt.json"))))
-            if self.available(estimate(OUT / "apgd_llava50_smoke", remaining, 70) + 2100):
+            if self.available(estimate(OUT / "apgd_llava50_smoke", remaining, 70) + remaining * 245 + 480):
                 entry = [sys.executable, str(TOOLS / "run_apgd_llava30.py")]
                 if self.job("apgd_formal_generate", [*entry, "generate"]):
                     self.job("apgd_formal_evaluate", [*entry, "evaluate"])
@@ -231,6 +232,19 @@ class Closeout:
                          "MF-ii local diagnostic did not pass", "mfii_llava")
         self.status("LLAVA_MATCHED_JUDGE_PENDING")
 
+    def judge(self):
+        if not self.authorized_judge:
+            return
+        roots = [
+            OUT / "m_attack_v2_50_llava30_quality_packets",
+            OUT / "apgd_llava50_formal_quality_packets",
+            OUT / "attackvlm_mfii_llava50_formal_quality_packets",
+        ]
+        for folder in roots:
+            if folder.joinpath("cases.json").is_file() and not folder.joinpath("official_quality_summary.json").is_file():
+                self.job("judge_" + folder.name, [sys.executable, str(TOOLS / "score_closeout_llava.py"),
+                         str(folder), "--deadline-utc-epoch", str(self.deadline), "--authorized-luna-medium"])
+
     def run(self):
         if self.wait_existing():
             if not targets_complete(read(OUT / "m_attack_v2_50_imagenet150_evaluation/summary.json"), 150):
@@ -241,6 +255,7 @@ class Closeout:
                 self.job("resume_v2_llava", ["bash", str(TOOLS / "run_v2_llava30.sh")])
             self.llava()
             self.cross()
+            self.judge()
         result = completed()
         ok = all(v["complete"] >= v["goal"] for v in result.values())
         stage = "COMPLETE" if ok else ("DEADLINE_PARTIAL" if not self.available(120) else "PARTIAL")
@@ -252,6 +267,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--hours", type=float, default=10)
     parser.add_argument("--status", action="store_true")
+    parser.add_argument("--authorized-luna-medium", action="store_true")
     args = parser.parse_args()
     if args.status:
         print(json.dumps({"state": read(STATE / "status.json"), "current": completed()}, indent=2))
@@ -264,7 +280,7 @@ def main():
         old = read(STATE / "status.json")
         now = time.time()
         started, deadline = (old["started"], old["deadline"]) if old else (now, now + args.hours * 3600)
-        return Closeout(started, deadline).run()
+        return Closeout(started, deadline, args.authorized_luna_medium).run()
 
 
 if __name__ == "__main__":

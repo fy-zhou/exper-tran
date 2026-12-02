@@ -40,3 +40,13 @@ The two-image frozen V2 run has completed target evaluation. Qwen27B hit 1/2, In
 The M-Attack-V2 ImageNet development run completed at 50 steps. Targeted hit counts are Qwen 24/30, InternVL 25/30 and Gemma 23/30. All three clean target-hit counts are 0/30. The ImageNet final packet was matched to all 150 registered image IDs and clean PNG hashes. Its 50-step generation and evaluation use separate output directories from the old 300-step prefix.
 
 The GPU queue, in order, is M-Attack-V2 CrossVLAD 10 images, LLaVA-Bench 10 images/30 questions and ImageNet formal 150 images. The CrossVLAD and LLaVA smokes draw from their registered benchmark cohorts and are initial feasibility screens. CrossVLAD uses the published source/target category criterion. LLaVA preserves the original questions and saves paired raw answers and a local reference ROUGE-L diagnostic. A matched answer-quality judge is still needed to qualify a method for the LLaVA main table.
+
+## Ten-hour closeout
+
+The closeout reuses running stages and existing outputs, keeps its original UTC deadline on restart, and resumes incomplete local runs. It does not stop previously running owners at the deadline. The permanent state file is `outputs/kdd2027_baseline_local_patch/baseline_closeout_10h/status.json`.
+
+Use `bash docs/kdd2027_next/tools/run_baseline_closeout_10h.sh --hours 10` under tmux, or append `--status` to read counts without starting work. The already running instance has no authorization flag for new subscription judge requests. The optional `--authorized-luna-medium` path verifies the historical judge source and context, reuses exact matches, uses the specified model and medium effort, and has no paid API fallback.
+
+CrossVLAD admits CRAFT, TLM-IC and the reviewed MI-FGSM/PGD controls in order. A 10-image smoke must improve targeted hits by at least 5/10 on at least two fixed local targets for admission. The smoke images are part of the formal cohort, so this is a practical screen. LLaVA's local ROUGE-L drop is an exploration gate for APGD or the AttackVLM MF-ii fallback, and formal LLaVA quality is counted only after complete scoring under the matched historical rubric. Each failed screen moves to the next reviewed candidate and saves a bibliographic search for further alternatives. The controller does not run unreviewed sources or count missing rows as zero.
+
+TLM-IC is taken from the [CrossVLAD task-loss comparison](https://arxiv.org/html/2507.07709v1). The 50-step benchmark profile uses a frozen Florence-2 surrogate plus the released caption target. Its published same-model configuration and scores have a different threat model and budget.
