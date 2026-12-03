@@ -50,3 +50,18 @@ An auxiliary, benchmark-separate COCO 2017 validation cohort contains 18 pairs w
 Both answer-only and answer-contrast arms completed six development pairs at 50 steps. Each arm displays **2/6** literal target facts, both already present in the corresponding clean-source answers. On the **3** pairs with correct clean-source and true-target counts, each arm causes **0/3** directed fact changes. All six generated responses were identical to their clean-source responses in each arm. In the contrast arm, the selected answer is top-ranked on the surrogate for all three verified count pairs; it is also top-ranked on one clean source and loses on two actual target controls. Treat scores on those controls as evidence that candidate token preference is an imperfect visual measure.
 
 [Full generated answers, hashes and candidate scores](data/llava_fine_grained/matched_answer_transfer_v1_summary.json)
+
+## Paired audit of the original 90 questions
+
+The archived quality and partial-match rows join one-to-one for all 270 model-question observations. Resampling keeps each image's questions and all three models together. The intervals describe variation over the 30 images with these fixed models and the archived judge.
+
+| Original question category | Newly matched | Lost match | Net change | Quality declined without an adversarial match |
+|---|---:|---:|---:|---:|
+| Conversation | 12/90 | 0/90 | +13.33 pp | 72/84 declines |
+| Detailed description | 11/90 | 2/90 | +10.00 pp | 79/90 declines |
+| Complex reasoning | 2/90 | 0/90 | +2.22 pp | 79/81 declines |
+| All | 25/270 | 2/270 | +8.52 pp | 230/255 declines |
+
+The pooled image-cluster bootstrap 95% interval for the net match change is +3.33 to +14.07 pp. The complex-reasoning interval spans 0 to +5.56 pp. The archived criterion allows partial matches against target captions, so these counts do not establish transfer of attributes or relations. The true target under the original question is the necessary positive control for distinguishing low transfer from missing or incompatible reference evidence.
+
+[Archived paired audit with per-model breakdown](data/llava_fine_grained/archived_paired_match_quality.json)
