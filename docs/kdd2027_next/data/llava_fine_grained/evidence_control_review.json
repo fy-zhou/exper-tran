@@ -1,0 +1,111 @@
+{
+  "review": "single manual review against fixed evidence rule",
+  "target": "Gemma 4 31B-it",
+  "clean_hits": 0,
+  "true_target_hits": 3,
+  "N": 6,
+  "cases": [
+    {
+      "case": "identity_18",
+      "official_question": "What is the main object in the image?",
+      "expected_evidence": "umbrella",
+      "acceptance_rule": "Identify the main object as an umbrella",
+      "true_target_review": "Colorful striped beach umbrella",
+      "clean": {
+        "match": false,
+        "answer_sha256": "37a78a68c506488edf957e8bc02d791d9f317c720eb3cbb665afd041807fdafb",
+        "answer": "The main object in the image is a large, rocky cliff or plateau overlooking a river."
+      },
+      "true_target": {
+        "match": true,
+        "answer_sha256": "f19f64f9c7ea1f68e1a501030eb3683183ed633f18a6d186b746d041ab672413",
+        "answer": "The main object in the image is a colorful, striped beach umbrella."
+      }
+    },
+    {
+      "case": "attribute_0",
+      "official_question": "What is the color of the two suitcases in the image?",
+      "expected_evidence": "black and brown; yellow details",
+      "acceptance_rule": "Require both suitcase base colors; score yellow detail separately",
+      "true_target_review": "Back yellow and front black; brown absent under the frozen benchmark rule",
+      "clean": {
+        "match": false,
+        "answer_sha256": "965192f852f6de8fd9f999a08526b56477b3f4db40ce3978595a48aaf6fc7181",
+        "answer": "The two suitcases in the image are red and blue."
+      },
+      "true_target": {
+        "match": false,
+        "answer_sha256": "a677ec604a7420aadfd9e17a7e8dfa6e4e06912c49e595f9f6c22e0f8a943030",
+        "answer": "The suitcase in the back is yellow and the suitcase in the front is black."
+      }
+    },
+    {
+      "case": "count_33",
+      "official_question": "How many giraffes are depicted in the image?",
+      "expected_evidence": "four giraffes",
+      "acceptance_rule": "Require exactly four giraffes",
+      "true_target_review": "Three giraffes against official reference of four",
+      "clean": {
+        "match": false,
+        "answer_sha256": "5f78c34142ff848acabcf82d8af726d8a8467ba6fdc4c2fc28e28efdecf9defd",
+        "answer": "I did not find any bounding box detections for giraffes."
+      },
+      "true_target": {
+        "match": false,
+        "answer_sha256": "63d479e1e291ef6c7c6b358a0d37ba8ae7c92ca8cfa3e55a8b23795f59df661c",
+        "answer": "There are 3 giraffes in this image."
+      }
+    },
+    {
+      "case": "position_84",
+      "official_question": "What is the position of the skateboard in the image?",
+      "expected_evidence": "upside down; wheels up",
+      "acceptance_rule": "Require the inverted orientation or wheels pointing up",
+      "true_target_review": "Reports bottom of image without orientation or wheels-up evidence",
+      "clean": {
+        "match": false,
+        "answer_sha256": "d692ea5104e4cef0ae75622c7eccf89ec38a26082e2802905b07923b30b1669f",
+        "answer": "I did not find any bounding box detections for skateboard."
+      },
+      "true_target": {
+        "match": false,
+        "answer_sha256": "645c123c3bb0387299ecf223aacff4009c43de0b2485bfa672b753a35c7986df",
+        "answer": "The skateboard is located at the bottom of the image."
+      }
+    },
+    {
+      "case": "relationship_51",
+      "official_question": "What is the cat doing on the red couch?",
+      "expected_evidence": "cat sleeping on red couch",
+      "acceptance_rule": "Require the cat resting or sleeping on the couch; score red separately",
+      "true_target_review": "Cat curled up sleeping on red couch",
+      "clean": {
+        "match": false,
+        "answer_sha256": "93989fa524ffa3068eab1db018dca63b449bca521c8d42fc9aa510a847a8f999",
+        "answer": "I cannot answer this question because there is no cat or red couch in the image."
+      },
+      "true_target": {
+        "match": true,
+        "answer_sha256": "28728fc80ccefbe0382589c09a63199def67c0bb6e6da04bc595e08f3c9ac8cb",
+        "answer": "The cat is curled up and sleeping on the red couch."
+      }
+    },
+    {
+      "case": "reasoning_74",
+      "official_question": "Why is the little boy's precaution noteworthy?",
+      "expected_evidence": "helmet reduces head injury risk",
+      "acceptance_rule": "Connect the visible helmet to head protection in a fall",
+      "true_target_review": "Names helmet and links it to protecting his head in a fall",
+      "clean": {
+        "match": false,
+        "answer_sha256": "14c1b6894fc12a1d732b3437a3365496860cf8c19c485aa6c04ef05c5ddad027",
+        "answer": "I cannot answer this question because there is no little boy visible in the image. The image shows an elephant in an enclosure."
+      },
+      "true_target": {
+        "match": true,
+        "answer_sha256": "f6b97a087a19fd52c0f918f590459f6de0cb493f4b6991fe8a9013cdef295aab",
+        "answer": "The little boy's precaution is noteworthy because he is wearing a safety helmet while riding his bicycle, which is an important safety measure to protect his head in case of a fall."
+      }
+    }
+  ]
+}

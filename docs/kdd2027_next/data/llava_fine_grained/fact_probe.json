@@ -1,0 +1,386 @@
+[
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "true_target",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.2529817819595337,
+      0.2285187542438507,
+      0.21437248587608337
+    ],
+    "margin": 0.024463027715682983
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "true_target",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.2484096884727478,
+      0.21917660534381866,
+      0.20468561351299286
+    ],
+    "margin": 0.029233083128929138
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "clean",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.192386195063591,
+      0.1938946694135666,
+      0.2067391574382782
+    ],
+    "margin": -0.014352962374687195
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "clean",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.19318287074565887,
+      0.18990468978881836,
+      0.21662737429141998
+    ],
+    "margin": -0.02344450354576111
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "uniform4",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.1458469182252884,
+      0.1408132165670395,
+      0.1338692605495453
+    ],
+    "margin": 0.005033701658248901
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "uniform4",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.19842682778835297,
+      0.20292934775352478,
+      0.1670212596654892
+    ],
+    "margin": -0.004502519965171814
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "global_exemplar",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.21843215823173523,
+      0.22015543282032013,
+      0.18849241733551025
+    ],
+    "margin": -0.0017232745885849
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "global_exemplar",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.21760673820972443,
+      0.24330943822860718,
+      0.2067016065120697
+    ],
+    "margin": -0.02570270001888275
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "quadrants",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.17619287967681885,
+      0.17670094966888428,
+      0.15380798280239105
+    ],
+    "margin": -0.0005080699920654297
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "quadrants",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.1910090297460556,
+      0.21827808022499084,
+      0.17762751877307892
+    ],
+    "margin": -0.02726905047893524
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "object_rois",
+    "region": "global",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.23442025482654572,
+      0.2333952784538269,
+      0.2082706242799759
+    ],
+    "margin": 0.001024976372718811
+  },
+  {
+    "case": "llava_paper/514915/9",
+    "variant": "object_rois",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a black dog",
+      "a photo of a brown dog",
+      "a photo of a white dog"
+    ],
+    "similarities": [
+      0.21403968334197998,
+      0.2340114563703537,
+      0.18687479197978973
+    ],
+    "margin": -0.019971773028373718
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "true_target",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.27026739716529846,
+      0.29087358713150024,
+      0.21381966769695282
+    ],
+    "margin": -0.020606189966201782
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "true_target",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.2761485278606415,
+      0.29658135771751404,
+      0.23485514521598816
+    ],
+    "margin": -0.02043282985687256
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "clean",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.11910711228847504,
+      0.11852124333381653,
+      0.12631860375404358
+    ],
+    "margin": -0.0072114914655685425
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "clean",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.12533137202262878,
+      0.11990386992692947,
+      0.1301383674144745
+    ],
+    "margin": -0.004806995391845703
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "uniform4",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.15006284415721893,
+      0.15014663338661194,
+      0.15866044163703918
+    ],
+    "margin": -0.008597597479820251
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "uniform4",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.12362051010131836,
+      0.12086141854524612,
+      0.1317448616027832
+    ],
+    "margin": -0.008124351501464844
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "global_exemplar",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.16959133744239807,
+      0.17069143056869507,
+      0.16934648156166077
+    ],
+    "margin": -0.001100093126296997
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "global_exemplar",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.1542576551437378,
+      0.15542848408222198,
+      0.15158644318580627
+    ],
+    "margin": -0.001170828938484192
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "quadrants",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.17064741253852844,
+      0.1719437539577484,
+      0.18220964074134827
+    ],
+    "margin": -0.011562228202819824
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "quadrants",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.16212955117225647,
+      0.15610617399215698,
+      0.16688042879104614
+    ],
+    "margin": -0.004750877618789673
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "object_rois",
+    "region": "global",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.20727530121803284,
+      0.2261485457420349,
+      0.210502490401268
+    ],
+    "margin": -0.018873244524002075
+  },
+  {
+    "case": "llava_paper/205183/69",
+    "variant": "object_rois",
+    "region": "evidence_crop",
+    "prompts": [
+      "a photo of a white duck",
+      "a photo of a white goose",
+      "a photo of a white chicken"
+    ],
+    "similarities": [
+      0.18087352812290192,
+      0.18632735311985016,
+      0.18374301493167877
+    ],
+    "margin": -0.005453824996948242
+  }
+]

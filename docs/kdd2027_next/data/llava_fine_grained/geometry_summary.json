@@ -1,0 +1,520 @@
+{
+  "clip": {
+    "source_sha256": "a507a4b5a1115d04400d17b9d6cd6627989759c220d7e3c8b0f66ba389b8f2d2",
+    "rows": 416,
+    "max_control_overlap": 0.34455477737614326,
+    "measurements": [
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_11",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04035228190736638
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_11",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.07187204828692807
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_11",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.018083890279134113
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_17",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.009670568293788366
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_17",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.09796973576562272
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_17",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.007409810709456603
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_23",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04495119582861662
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_23",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.06532940899746285
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_23",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.06143141289552053
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_5",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.05744815038310157
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_5",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": -0.1087561050016019
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_block_5",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.14651273811856905
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_11",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04115778714832333
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_11",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.1610848783618874
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_11",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.010160939147075018
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_17",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04029328696843651
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_17",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.19754421007302073
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_17",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.014668505949278673
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_23",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04719576218889819
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_23",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.0885164083706008
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_23",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.057428551061699785
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_5",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.07306742109358311
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_5",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": -0.05497949073712031
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_block_5",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.16028664509455362
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_11",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.02267731891738044
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_11",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.05915255192667246
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_11",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.0073293522000312805
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_17",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.018633456693755254
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_17",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.07751862327050832
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_17",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.009545189949373404
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_23",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.039305617204970784
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_23",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.0636021579719252
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_23",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.052244650200009346
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_5",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.05279474871026145
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_5",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": -0.10951606303246485
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_block_5",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.1581906701127688
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_11",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.020042854671676952
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_11",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": -0.0006967602401143975
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_11",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.06946220931907494
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_17",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.025063601839873526
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_17",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.015056406665179465
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_17",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.05153252215435108
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_23",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.03696723903218905
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_23",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.056534245196315974
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_23",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.04112642506758372
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_5",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": -0.08897953521874216
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_5",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": -0.12979328663398823
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_block_5",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": -0.17362869282563528
+      }
+    ]
+  },
+  "gemma": {
+    "source_sha256": "91ca1e081d3761ff4a6f36dffa79b439a371fb13e25b79e03998ff529caaf9fd",
+    "rows": 208,
+    "max_control_overlap": 0.34455477737614326,
+    "measurements": [
+      {
+        "method": "global_exemplar",
+        "layer": "vision_pooled",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.053042609658506185
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_pooled",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.16521199151045746
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_pooled",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.09845118286708991
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_projected",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.04048858623072091
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_projected",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.217377962751521
+      },
+      {
+        "method": "global_exemplar",
+        "layer": "vision_projected",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.13658316309253374
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_pooled",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.03603307380237513
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_pooled",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.22078762451807657
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_pooled",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.07820441139241059
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_projected",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.0391551446583536
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_projected",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.27914082838429344
+      },
+      {
+        "method": "object_rois",
+        "layer": "vision_projected",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.09807651117444038
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_pooled",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.045503460698657565
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_pooled",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.1517491415143013
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_pooled",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.07826819270849228
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_projected",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.015573916128940053
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_projected",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.1768795522964663
+      },
+      {
+        "method": "quadrants",
+        "layer": "vision_projected",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.08853702743848164
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_pooled",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.014245653938915994
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_pooled",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.09961935743275616
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_pooled",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.03778687119483948
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_projected",
+        "region": "equal_area_control",
+        "cases": 6,
+        "delta_cosine": 0.00834306101832125
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_projected",
+        "region": "evidence",
+        "cases": 6,
+        "delta_cosine": 0.1623297623462147
+      },
+      {
+        "method": "uniform4",
+        "layer": "vision_projected",
+        "region": "global",
+        "cases": 6,
+        "delta_cosine": 0.08271288716544707
+      }
+    ]
+  }
+}
