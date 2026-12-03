@@ -1,0 +1,24 @@
+{
+  "source": "outputs/kdd2027_baseline_local_patch/",
+  "archives": {
+    "baseline_campaign_data.zip": {
+      "files": 9668,
+      "sha256": "095b34480c4339dbc07d81102171c434a53caac64bed08c99ca31aeec04f95cf",
+      "bytes": 10798188
+    },
+    "llava_fine_grained_data.zip": {
+      "files": 439,
+      "sha256": "6e12d23e40882fa94a8610d4445c1b7e5350b06ff712ea7cc62a1f2ba9f14a34",
+      "bytes": 436439
+    }
+  },
+  "excluded": {
+    ".jpg": 108,
+    ".lock": 8,
+    ".png": 689,
+    "alias": 2,
+    "blinded review input or private condition map": 2,
+    "checkpoint download log": 4,
+    "runtime marker": 2
+  }
+}
