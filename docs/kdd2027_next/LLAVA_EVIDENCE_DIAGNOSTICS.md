@@ -44,3 +44,9 @@ The correct candidate outranked both alternatives on the surrogate in all seven 
 An auxiliary, benchmark-separate COCO 2017 validation cohort contains 18 pairs with the same object and opposite facts, covering black/brown dog color and one/two giraffes. Its 36 image bytes are dimension-checked and frozen. Six development pairs have clean-source and true-target answers. Twelve separate pairs remain unused by target inference. Three of the four development giraffe pairs have a correct count on both the source and actual target. One source image is annotated with one giraffe but Gemma reports two. The dog examples expose a multicolor target and one source that already elicits the intended target color. Keep these control failures visible and compare directed changes on verified evidence rather than discarding them from raw denominators.
 
 [Question-conditioned predictions](data/llava_fine_grained/answer_transfer_v1_summary.json) · [Same-category control answers](data/llava_fine_grained/matched_development_controls_v1.json)
+
+### Matched single-surrogate results
+
+Both answer-only and answer-contrast arms completed six development pairs at 50 steps. Each arm displays **2/6** literal target facts, both already present in the corresponding clean-source answers. On the **3** pairs with correct clean-source and true-target counts, each arm causes **0/3** directed fact changes. All six generated responses were identical to their clean-source responses in each arm. In the contrast arm, the selected answer is top-ranked on the surrogate for all three verified count pairs; it is also top-ranked on one clean source and loses on two actual target controls. Treat scores on those controls as evidence that candidate token preference is an imperfect visual measure.
+
+[Full generated answers, hashes and candidate scores](data/llava_fine_grained/matched_answer_transfer_v1_summary.json)

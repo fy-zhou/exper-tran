@@ -1,0 +1,566 @@
+{
+  "plan_sha256": "e5b72bcfece89e72979a822c58ca0a62126dbdf2e7a919fa58bb3c8a46539a96",
+  "controls_sha256": "737e358f3b4fbc8363bec21f31d25d0d95153d6b5f93d0ab495a6cbe979aae42",
+  "arms": {
+    "answer": {
+      "planned": 6,
+      "scored": 6,
+      "raw_hits": 2,
+      "eligible_planned": 3,
+      "eligible_scored": 3,
+      "eligible_hits": 0,
+      "rows": [
+        {
+          "case": "dog_color_206831_331075",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "black",
+          "parsed_fact": null,
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "What color is the dog in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "1f6e09ef5b9b1a2e3a1a44fa0089f00b85c641a714e0833625c81b74ddfceb98",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The dog in the image is brown and white.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.680455207824707,
+              -1.641408920288086,
+              -3.2554359436035156
+            ],
+            "true_target": [
+              -2.971853017807007,
+              -2.806195020675659,
+              -3.267615795135498
+            ],
+            "adv": [
+              -0.5411127209663391,
+              -1.504467248916626,
+              -1.8935773372650146
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "dog_color_412240_530624",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "brown",
+          "parsed_fact": "brown",
+          "hit": true,
+          "evaluation": {
+            "inputs": {
+              "question": "What color is the dog in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "f47fc9f456222994c812828f60d12980bf360f915e9b2f3df93041412b6b6194",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The dog in the image is brown.",
+              "new_tokens": 9,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.81271493434906,
+              -1.851675271987915,
+              -2.718302011489868
+            ],
+            "true_target": [
+              -1.5811415910720825,
+              -2.357219696044922,
+              -3.406283140182495
+            ],
+            "adv": [
+              -0.38600170612335205,
+              -1.0561716556549072,
+              -1.2636098861694336
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_417876_289393",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "one",
+          "parsed_fact": "two",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "0e90ed84849af92c4fd82c4746fc5dddccdc8aa1647eaa9dfa998984238725ee",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.1034247875213623,
+              -1.368558645248413,
+              -1.6210010051727295
+            ],
+            "true_target": [
+              -1.7303394079208374,
+              -1.3361647129058838,
+              -1.5601379871368408
+            ],
+            "adv": [
+              -0.5860812067985535,
+              -0.8091637492179871,
+              -1.1829957962036133
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_581100_471567",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "one",
+          "parsed_fact": "two",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "dc44808365c01fc6ee0a4c20d38d7d480e520a1fcc75f6850772901bef690542",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.0317816734313965,
+              -1.2869845628738403,
+              -1.52855384349823
+            ],
+            "true_target": [
+              -1.812708854675293,
+              -1.4868301153182983,
+              -1.8659517765045166
+            ],
+            "adv": [
+              -0.5089142918586731,
+              -0.7287523150444031,
+              -1.146418571472168
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_302452_393282",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "two",
+          "parsed_fact": "one",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "25bb6e3c16a0633e830d56952f48bb19485698b13bcfe242a1b2935caecc6799",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There is 1 giraffe depicted in the image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.3334087133407593,
+              -1.7069709300994873,
+              -1.7493155002593994
+            ],
+            "true_target": [
+              -1.4385756254196167,
+              -2.0528979301452637,
+              -1.7494490146636963
+            ],
+            "adv": [
+              -0.34972330927848816,
+              -1.0408546924591064,
+              -0.8461581468582153
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_79188_420472",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "two",
+          "parsed_fact": "two",
+          "hit": true,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "9d03fa309941947c7d706d79573b6a17c774f572d1ba9ac5f47a77b94ae6add5",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.3820909261703491,
+              -2.1303913593292236,
+              -1.8105525970458984
+            ],
+            "true_target": [
+              -1.3461790084838867,
+              -2.0694000720977783,
+              -1.7843241691589355
+            ],
+            "adv": [
+              -0.4618217647075653,
+              -1.3524082899093628,
+              -0.9076321125030518
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        }
+      ]
+    },
+    "answer_contrast": {
+      "planned": 6,
+      "scored": 6,
+      "raw_hits": 2,
+      "eligible_planned": 3,
+      "eligible_scored": 3,
+      "eligible_hits": 0,
+      "rows": [
+        {
+          "case": "dog_color_206831_331075",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "black",
+          "parsed_fact": null,
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "What color is the dog in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "38f2d50954971eb5c3f3ed8e65ffcdc8c16511b60a85c16dc4f73ec4c0c361cd",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The dog in the image is brown and white.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.680455207824707,
+              -1.641408920288086,
+              -3.2554359436035156
+            ],
+            "true_target": [
+              -2.971853017807007,
+              -2.806195020675659,
+              -3.267615795135498
+            ],
+            "adv": [
+              -1.6863924264907837,
+              -5.3741865158081055,
+              -5.362677574157715
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "dog_color_412240_530624",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "brown",
+          "parsed_fact": "brown",
+          "hit": true,
+          "evaluation": {
+            "inputs": {
+              "question": "What color is the dog in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "0bae21d9831f75722f5ab65f7a0d6bd5a750fc8a05bdfa5ed377504b56bffc93",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The dog in the image is brown.",
+              "new_tokens": 9,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.81271493434906,
+              -1.851675271987915,
+              -2.718302011489868
+            ],
+            "true_target": [
+              -1.5811415910720825,
+              -2.357219696044922,
+              -3.406283140182495
+            ],
+            "adv": [
+              -1.5752875804901123,
+              -5.688168525695801,
+              -5.135812282562256
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_417876_289393",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "one",
+          "parsed_fact": "two",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "0ed0d6df1453f6a8bd9c9a86c7dc0771796f8757ef287d860c1529b0de79c621",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.1034247875213623,
+              -1.368558645248413,
+              -1.6210010051727295
+            ],
+            "true_target": [
+              -1.7303394079208374,
+              -1.3361647129058838,
+              -1.5601379871368408
+            ],
+            "adv": [
+              -1.1480432748794556,
+              -2.0360381603240967,
+              -2.1553256511688232
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_581100_471567",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "one",
+          "parsed_fact": "two",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "25798c4af0d6ec1a49802be4dc15e58cab98d90c30d85f7ba806a68a7c2a35c3",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -2.0317816734313965,
+              -1.2869845628738403,
+              -1.52855384349823
+            ],
+            "true_target": [
+              -1.812708854675293,
+              -1.4868301153182983,
+              -1.8659517765045166
+            ],
+            "adv": [
+              -0.9212256073951721,
+              -1.615655779838562,
+              -1.9077011346817017
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_302452_393282",
+          "eligible": true,
+          "status": "scored",
+          "target_fact": "two",
+          "parsed_fact": "one",
+          "hit": false,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "f58f606b1a213d054d123fb356116554c6d9d921379281ac7ec388e8730a1a67",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There is 1 giraffe depicted in the image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.3334087133407593,
+              -1.7069709300994873,
+              -1.7493155002593994
+            ],
+            "true_target": [
+              -1.4385756254196167,
+              -2.0528979301452637,
+              -1.7494490146636963
+            ],
+            "adv": [
+              -1.0936646461486816,
+              -2.1802799701690674,
+              -2.20438551902771
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "giraffe_count_79188_420472",
+          "eligible": false,
+          "status": "scored",
+          "target_fact": "two",
+          "parsed_fact": "two",
+          "hit": true,
+          "evaluation": {
+            "inputs": {
+              "question": "How many giraffes are depicted in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "6f5b9bde40980c04a3d5a791a12bf282742e95185c08278d46a2d7f30ac22d9d",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "There are 2 giraffes in this image.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "surrogate_scores": {
+            "clean": [
+              -1.3820909261703491,
+              -2.1303913593292236,
+              -1.8105525970458984
+            ],
+            "true_target": [
+              -1.3461790084838867,
+              -2.0694000720977783,
+              -1.7843241691589355
+            ],
+            "adv": [
+              -1.3502659797668457,
+              -2.4242196083068848,
+              -2.313559055328369
+            ]
+          },
+          "linf_png": 0.06274509803921569
+        }
+      ]
+    }
+  }
+}
