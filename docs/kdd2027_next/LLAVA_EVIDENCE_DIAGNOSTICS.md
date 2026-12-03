@@ -95,3 +95,9 @@ For the original **90** questions, all 90 true-target answers were generated wit
 For the synthetic horizontal-position diagnostic, Gemma correctly answered all eight development controls, including both orientations for each image. The two existing surrogate answer objectives are now being evaluated on the four development references, using all four cases and the existing perturbation budget. Eight spatial holdout anchors remain unused by evaluation.
 
 [Matched generations](data/llava_fine_grained/matched_consensus_v1_summary.json) · [Gemma option margins](data/llava_fine_grained/matched_consensus_target_probe.json) · [Original 90 real-target answers](data/llava_fine_grained/archived_true_target_gemma_summary.json) · [Spatial controls](data/llava_fine_grained/spatial_development_controls.json)
+
+### Spatial transfer results
+
+The answer-only and contrast arms each scored **0/4** directed left/right flips in Gemma. In both arms three answers preserve the correct source relation and one cannot locate the chair. Both arms rank the target relation first on the LLaVA surrogate for **4/4** outputs. The same fixed contrast in Gemma is positive on **4/4** real mirrored images, negative on **4/4** source images, and negative on **8/8** perturbed images. One perturbed image closes about 30% of its source-to-target score gap, yet still has a negative target margin. The remaining spatial cases and colors/counts leave no verified held-out change. This is evidence of a cross-model spatial scoring gap, with an exploratory four-image sample.
+
+[Spatial generations and margins](data/llava_fine_grained/spatial_answer_transfer_v1_summary.json) · [Gemma's frozen-image alternative answers](data/llava_fine_grained/spatial_target_probe.json)

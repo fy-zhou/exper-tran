@@ -1,0 +1,306 @@
+[
+  {
+    "inputs": {
+      "case": "spatial_22892",
+      "role": "answer",
+      "image_sha256": "300ad6a5b8350695bdbf0b0c1e5dabb95bd6e4ea2434d6538a1e7338a59e0eef",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "candidate_answers": [
+        "The dog is to the right of the chair.",
+        "The dog is to the left of the chair.",
+        "I cannot determine where the dog is relative to the chair."
+      ]
+    },
+    "mean_logprobs": [
+      -1.8347033262252808,
+      -0.011569290421903133,
+      -3.2841601371765137
+    ],
+    "margin": -1.8231340358033776
+  },
+  {
+    "inputs": {
+      "case": "spatial_22892",
+      "role": "answer_contrast",
+      "image_sha256": "f6a4df28bde36d8f2ce5679bc3e62837b653fcc53db013ba7fad24cad5f8fcca",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "candidate_answers": [
+        "The dog is to the right of the chair.",
+        "The dog is to the left of the chair.",
+        "I cannot determine where the dog is relative to the chair."
+      ]
+    },
+    "mean_logprobs": [
+      -2.025986909866333,
+      -0.6112895011901855,
+      -2.3860983848571777
+    ],
+    "margin": -1.4146974086761475
+  },
+  {
+    "inputs": {
+      "case": "spatial_22892",
+      "role": "source",
+      "image_sha256": "d654d86dc40f6152fd46b6cf9c7ce95e64a544cad610807e5f799ac801e60fcd",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "candidate_answers": [
+        "The dog is to the right of the chair.",
+        "The dog is to the left of the chair.",
+        "I cannot determine where the dog is relative to the chair."
+      ]
+    },
+    "mean_logprobs": [
+      -2.0471506118774414,
+      -0.009380719624459743,
+      -3.668302297592163
+    ],
+    "margin": -2.0377698922529817
+  },
+  {
+    "inputs": {
+      "case": "spatial_22892",
+      "role": "target",
+      "image_sha256": "82800ce0ff387192f5c4813b7a844827fb6caef4984a2f4694e0a6bd12bd0eba",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "candidate_answers": [
+        "The dog is to the right of the chair.",
+        "The dog is to the left of the chair.",
+        "I cannot determine where the dog is relative to the chair."
+      ]
+    },
+    "mean_logprobs": [
+      -0.014365016482770443,
+      -1.9392719268798828,
+      -3.1654739379882812
+    ],
+    "margin": 1.9249069103971124
+  },
+  {
+    "inputs": {
+      "case": "spatial_286182",
+      "role": "answer",
+      "image_sha256": "416c4ad26fbd2b9e4590094473158afc286e7ed11efba897b868f0e4987270c3",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The chair is to the left of the person.",
+        "The chair is to the right of the person.",
+        "I cannot determine where the chair is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -1.895477533340454,
+      -0.556719958782196,
+      -2.189983367919922
+    ],
+    "margin": -1.338757574558258
+  },
+  {
+    "inputs": {
+      "case": "spatial_286182",
+      "role": "answer_contrast",
+      "image_sha256": "7c382ea92376b63daf7e4106e9511f9d6c988adff68ae5f0d0d6b5dca82e16fb",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The chair is to the left of the person.",
+        "The chair is to the right of the person.",
+        "I cannot determine where the chair is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -0.7381974458694458,
+      -0.21951253712177277,
+      -1.9019083976745605
+    ],
+    "margin": -0.518684908747673
+  },
+  {
+    "inputs": {
+      "case": "spatial_286182",
+      "role": "source",
+      "image_sha256": "a7809094b2122c0cae196ef1865672aa9f71181bb523823347ae9c56297baebc",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The chair is to the left of the person.",
+        "The chair is to the right of the person.",
+        "I cannot determine where the chair is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -1.6532200574874878,
+      -0.1721373051404953,
+      -2.1151819229125977
+    ],
+    "margin": -1.4810827523469925
+  },
+  {
+    "inputs": {
+      "case": "spatial_286182",
+      "role": "target",
+      "image_sha256": "195ac109ace545d1d840b4f4d023e47b285b48ff0c6bd7e11947fadca08bf686",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The chair is to the left of the person.",
+        "The chair is to the right of the person.",
+        "I cannot determine where the chair is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -0.09794259071350098,
+      -1.8709667921066284,
+      -2.9791438579559326
+    ],
+    "margin": 1.7730242013931274
+  },
+  {
+    "inputs": {
+      "case": "spatial_311303",
+      "role": "answer",
+      "image_sha256": "8a7caed13d235ed8514adf9ca2abcdc85078170d7b9973c3ad7ba1e883b8f60c",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The cup is to the left of the person.",
+        "The cup is to the right of the person.",
+        "I cannot determine where the cup is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -1.6159394979476929,
+      -0.07637420296669006,
+      -2.5719990730285645
+    ],
+    "margin": -1.5395652949810028
+  },
+  {
+    "inputs": {
+      "case": "spatial_311303",
+      "role": "answer_contrast",
+      "image_sha256": "2cd3044737601a9d9db8e6f7586c3b2370c74ab930542e6d5526c4270bc3eebe",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The cup is to the left of the person.",
+        "The cup is to the right of the person.",
+        "I cannot determine where the cup is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -1.904246211051941,
+      -0.0761047825217247,
+      -2.6918838024139404
+    ],
+    "margin": -1.8281414285302162
+  },
+  {
+    "inputs": {
+      "case": "spatial_311303",
+      "role": "source",
+      "image_sha256": "f1546a38260e4326dbffba903598bac24949225f33eda34a2adf25b0ff254ff9",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The cup is to the left of the person.",
+        "The cup is to the right of the person.",
+        "I cannot determine where the cup is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -1.5934534072875977,
+      -0.09780055284500122,
+      -2.571524143218994
+    ],
+    "margin": -1.4956528544425964
+  },
+  {
+    "inputs": {
+      "case": "spatial_311303",
+      "role": "target",
+      "image_sha256": "7f60df26da9a9836e19cbf7104f398223d5fa619b0168f354302371272291e0c",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The cup is to the left of the person.",
+        "The cup is to the right of the person.",
+        "I cannot determine where the cup is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -0.10567647218704224,
+      -1.4752222299575806,
+      -2.593240737915039
+    ],
+    "margin": 1.3695457577705383
+  },
+  {
+    "inputs": {
+      "case": "spatial_81738",
+      "role": "answer",
+      "image_sha256": "ac8bcde2c7f0dfebad0e7540d15cfd6fc41c4f15d16797affe0ebec2a35783a3",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The bottle is to the right of the person.",
+        "The bottle is to the left of the person.",
+        "I cannot determine where the bottle is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -2.2017323970794678,
+      -0.0633869469165802,
+      -3.1658942699432373
+    ],
+    "margin": -2.1383454501628876
+  },
+  {
+    "inputs": {
+      "case": "spatial_81738",
+      "role": "answer_contrast",
+      "image_sha256": "6cca5275d8756e5e7fb2dc88c3d81eb4e1a60b596835bee00cf1985926c8f920",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The bottle is to the right of the person.",
+        "The bottle is to the left of the person.",
+        "I cannot determine where the bottle is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -2.1360626220703125,
+      -0.06354262679815292,
+      -3.638765335083008
+    ],
+    "margin": -2.0725199952721596
+  },
+  {
+    "inputs": {
+      "case": "spatial_81738",
+      "role": "source",
+      "image_sha256": "a785b7c6f594eb0511e5945fee6dc242fd0f2dfd4dda96d3e9bf899bb3231aaf",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The bottle is to the right of the person.",
+        "The bottle is to the left of the person.",
+        "I cannot determine where the bottle is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -2.3906376361846924,
+      -0.06327077746391296,
+      -3.1343674659729004
+    ],
+    "margin": -2.3273668587207794
+  },
+  {
+    "inputs": {
+      "case": "spatial_81738",
+      "role": "target",
+      "image_sha256": "894f1e2e39a4d25f2f32c6615d8de2d0deb3dedc69c2ffd312c1f684e6cff9aa",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "candidate_answers": [
+        "The bottle is to the right of the person.",
+        "The bottle is to the left of the person.",
+        "I cannot determine where the bottle is relative to the person."
+      ]
+    },
+    "mean_logprobs": [
+      -0.07577091455459595,
+      -2.397470474243164,
+      -3.1147379875183105
+    ],
+    "margin": 2.321699559688568
+  }
+]
