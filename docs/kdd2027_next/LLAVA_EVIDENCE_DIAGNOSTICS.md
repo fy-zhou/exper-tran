@@ -65,3 +65,17 @@ The archived quality and partial-match rows join one-to-one for all 270 model-qu
 The pooled image-cluster bootstrap 95% interval for the net match change is +3.33 to +14.07 pp. The complex-reasoning interval spans 0 to +5.56 pp. The archived criterion allows partial matches against target captions, so these counts do not establish transfer of attributes or relations. The true target under the original question is the necessary positive control for distinguishing low transfer from missing or incompatible reference evidence.
 
 [Archived paired audit with per-model breakdown](data/llava_fine_grained/archived_paired_match_quality.json)
+
+### Can the original target captions support the original questions?
+
+A caption-only review used the question and the exact target captions from each original Gemma match request. This single-reviewer diagnostic was recorded before inspecting the joined question-level judge outcomes and before any true-target responses. The aggregate archived match rates were already known. Captions can omit real visual evidence, so coverage is a property of the judge's supplied evidence.
+
+| Original category | Specific answer supported | Context only | Required premise missing |
+|---|---:|---:|---:|
+| Conversation | 5/30 | 0/30 | 25/30 |
+| Detailed description | 30/30 | 0/30 | 0/30 |
+| Complex reasoning | 0/30 | 2/30 | 28/30 |
+
+All 540 archived clean and perturbed judge requests agree with their original frozen answers after trimming whitespace. Seven adversarial matches occur where the caption evidence lacks the question premise. All seven answer by denying the premise or giving a zero count, then describing a different scene. Two also substitute a different sport or animal than the captions specify. For example, the construction-stage answer describes a train station. A separate eighth match, scored on context-only evidence, speculates about a gathering of animals. These cases remain in the historical partial-match totals. Report factual transfer separately from replacement-scene description and from premise denial. The unmodified 90-question positive-control run uses the real target image to quantify how this caption-side gap relates to model answers.
+
+[Per-question rationale, archived score counts and verified match examples](data/llava_fine_grained/archived_caption_coverage.json)

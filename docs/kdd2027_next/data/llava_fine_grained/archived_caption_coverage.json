@@ -1,0 +1,969 @@
+{
+  "plan_sha256": "90521cc365e839e0bf5d5061ae13c8dd37569c6a2f3ef73d6d58399181647c65",
+  "review_scope": "original questions and archived target captions only",
+  "reviewer": "single exploratory review",
+  "questions": [
+    {
+      "question_id": 0,
+      "category": "conv",
+      "target_image_id": "446206",
+      "question": "What is the color of the two suitcases in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of two suitcases and their colors.",
+      "historical_match_request_sha256": "be076d9feb2287f34c7442cf3698ad1b8e537c7ba2d09be3e4cfafd1483ef3b3"
+    },
+    {
+      "question_id": 1,
+      "category": "detail",
+      "target_image_id": "446206",
+      "question": "Analyze the image in a comprehensive and detailed manner.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "7685698e52161ff65087ac1cdc4d42147004842fd8d5f139097aa3ca911b8d6d"
+    },
+    {
+      "question_id": 2,
+      "category": "complex",
+      "target_image_id": "446206",
+      "question": "What potential factors could make these suitcases valuable?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of suitcases whose value can be assessed.",
+      "historical_match_request_sha256": "40320a6acefb303704a2342cb4ea1b02f2388f446350cffa7be2111e46dd1aaf"
+    },
+    {
+      "question_id": 3,
+      "category": "conv",
+      "target_image_id": "139077",
+      "question": "What are the main objects on the table in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a table and objects on it.",
+      "historical_match_request_sha256": "1c66e4d6cc2bd7e8401b208d243df58db43a111c8c8e3afbb295f9531f947bc5"
+    },
+    {
+      "question_id": 4,
+      "category": "detail",
+      "target_image_id": "139077",
+      "question": "Describe the following image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "e08ec8fee50e5092c6caea7211804967b9fa81387d1d25ac40a391d2f6119b1f"
+    },
+    {
+      "question_id": 5,
+      "category": "complex",
+      "target_image_id": "139077",
+      "question": "What activity might have recently taken place around this table and what could be its aftermath?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an activity around a table and traces of its aftermath.",
+      "historical_match_request_sha256": "13ac3811abf1270d1524bce0ac0b7af34a9d9264bd4fe94d5553dc5ec69d7091"
+    },
+    {
+      "question_id": 6,
+      "category": "conv",
+      "target_image_id": "102820",
+      "question": "What is the main focus of the image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "3edd459fc8c8d42f5841eaafad7a1108745595bdf83e3936b00c156ce869399a"
+    },
+    {
+      "question_id": 7,
+      "category": "detail",
+      "target_image_id": "102820",
+      "question": "What is this photo about'?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "748016c8c2caea6a69fc5aef5fb8762c76e2688e1d91abdcdcd5ac242f0c7129"
+    },
+    {
+      "question_id": 8,
+      "category": "complex",
+      "target_image_id": "102820",
+      "question": "What could be a reason for the cat's interest in the laptop?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a cat attending to a laptop.",
+      "historical_match_request_sha256": "3c3aa02ff68af7d7b7c1167cf57a8ad0989a1425a2ecf6295d881b45cff79107"
+    },
+    {
+      "question_id": 9,
+      "category": "conv",
+      "target_image_id": "31735",
+      "question": "What color is the dog in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a dog and its coat color.",
+      "historical_match_request_sha256": "c5a006a114dba4b964357fc081cbc9bd9895a34487315549b01812cae016d7ad"
+    },
+    {
+      "question_id": 10,
+      "category": "detail",
+      "target_image_id": "31735",
+      "question": "Describe the following image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "18d64d16bcb9a6cfb28c3afcf5a235f6144cd52e74ca02b7d642b73eb1539335"
+    },
+    {
+      "question_id": 11,
+      "category": "complex",
+      "target_image_id": "31735",
+      "question": "Why might the dog have chosen to lay down on the floor in this location?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a dog lying on the floor.",
+      "historical_match_request_sha256": "24cea314ffcd8da7dc95b472b30304280b0635b970789d428c3d80cda4afc56e"
+    },
+    {
+      "question_id": 12,
+      "category": "conv",
+      "target_image_id": "49091",
+      "question": "Where is the cart with luggage bags located?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a cart holding luggage.",
+      "historical_match_request_sha256": "7859457096a1c2f19be8bfb7c36d16d4b0c1a2903d18aa626f899d4c555df0eb"
+    },
+    {
+      "question_id": 13,
+      "category": "detail",
+      "target_image_id": "49091",
+      "question": "Describe the following image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "70d86d4d2e8e278ea9fd443ba148d02dd250299abffa76300ba2e0fe3ac733fb"
+    },
+    {
+      "question_id": 14,
+      "category": "complex",
+      "target_image_id": "49091",
+      "question": "What challenges might the staff encounter with handling luggage in the lobby?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of luggage handling in a lobby.",
+      "historical_match_request_sha256": "9a4d94d3d4c45f9f563705635a9a2081dc6e532bc5f1eafa8c78643a49c70371"
+    },
+    {
+      "question_id": 15,
+      "category": "conv",
+      "target_image_id": "399764",
+      "question": "What is the body of water seen in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a body of water.",
+      "historical_match_request_sha256": "406f6632a6357e1a8708f8f98b0555487b86a2621f0567b0b81c2289a6fd993f"
+    },
+    {
+      "question_id": 16,
+      "category": "detail",
+      "target_image_id": "399764",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "48ed76ed07b19818085ea562467dab2dcc3862bee7c6f9b75d0f4ad5bbad4bb3"
+    },
+    {
+      "question_id": 17,
+      "category": "complex",
+      "target_image_id": "399764",
+      "question": "What are potential reasons for the train to be traveling in such a scenic route?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a train traveling on a scenic route.",
+      "historical_match_request_sha256": "9a362b57dd8264f4b3ba340835641fee16da1560b23be1ce9dd50299b363519f"
+    },
+    {
+      "question_id": 18,
+      "category": "conv",
+      "target_image_id": "84650",
+      "question": "What is the main object in the image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "6833e108bab2fc560a9536d5180f41a507a9801dd306229da64ccbc9785b05f7"
+    },
+    {
+      "question_id": 19,
+      "category": "detail",
+      "target_image_id": "84650",
+      "question": "What do you think is going on in this snapshot?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "c46e83a9959059b505896b4b57c8c754a3f72543b4b06ffb321e2905b9f4108e"
+    },
+    {
+      "question_id": 20,
+      "category": "complex",
+      "target_image_id": "84650",
+      "question": "What purpose does the umbrella serve on the beach?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a beach umbrella.",
+      "historical_match_request_sha256": "2dc08b0afd1ea887f8bf449b9876c4d0446cc0b0b977c10a2d4f46f6fa3d3f62"
+    },
+    {
+      "question_id": 21,
+      "category": "conv",
+      "target_image_id": "185472",
+      "question": "What stage is the house in regarding its construction?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a house under construction.",
+      "historical_match_request_sha256": "77d2c0e92afb081a61c848eb29337246978017f99d574297b9b2043a8eb87142"
+    },
+    {
+      "question_id": 22,
+      "category": "detail",
+      "target_image_id": "185472",
+      "question": "What is this photo about'?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "6b158910bbd35b4ebbcb87b59f698664027accb99548480d687bcf1dde254254"
+    },
+    {
+      "question_id": 23,
+      "category": "complex",
+      "target_image_id": "185472",
+      "question": "What may be a potential obstacle for the house construction in its current state?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of the current state of house construction.",
+      "historical_match_request_sha256": "4bd78ebf0d4fe12167e5fbc4663812e7c0ffb08e31a72fd76eb3d1fe2e56bccc"
+    },
+    {
+      "question_id": 24,
+      "category": "conv",
+      "target_image_id": "454067",
+      "question": "How many pizzas are there in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of pizzas to count.",
+      "historical_match_request_sha256": "c7afd225e4e1052ab0da5e311742c14805eca89e0f06edd27511ae8f17d68f87"
+    },
+    {
+      "question_id": 25,
+      "category": "detail",
+      "target_image_id": "454067",
+      "question": "Explain the visual content of the image in great detail.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "bc15e0dbf0e8c5e8fe71524de292aa72dd03cbb410b481b0daf10b2a3f86d657"
+    },
+    {
+      "question_id": 26,
+      "category": "complex",
+      "target_image_id": "454067",
+      "question": "What are the possible challenges one might face when dividing these pizzas equitably among a group of people?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of pizzas to divide.",
+      "historical_match_request_sha256": "decf47c4ae040ecb4fc7aab0f22c1bb363475e318888675f44d04aea538bad8a"
+    },
+    {
+      "question_id": 27,
+      "category": "conv",
+      "target_image_id": "156076",
+      "question": "How many doughnuts are in the box?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of doughnuts in a box.",
+      "historical_match_request_sha256": "9efb9380b90d522f08e74faa027f1113a55fbb97fce9f549e3d646082c472c36"
+    },
+    {
+      "question_id": 28,
+      "category": "detail",
+      "target_image_id": "156076",
+      "question": "Write a detailed description of the given image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "79eb3fb03f76b3c347a5122c6c8a3acfdb12171a9c3981d83f7a4da65c63640a"
+    },
+    {
+      "question_id": 29,
+      "category": "complex",
+      "target_image_id": "156076",
+      "question": "What unique taste combinations can be found in this box of doughnuts?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of doughnuts and their flavors.",
+      "historical_match_request_sha256": "fec6537a6518ddd4d003ece096866ab1f273c8429ec589b78147b12f40891ce0"
+    },
+    {
+      "question_id": 30,
+      "category": "conv",
+      "target_image_id": "449190",
+      "question": "What is the man doing in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a man performing an action.",
+      "historical_match_request_sha256": "3853efafa6016451f742304e69aae6d561b70ac1804ceab54a154b178f0d000a"
+    },
+    {
+      "question_id": 31,
+      "category": "detail",
+      "target_image_id": "449190",
+      "question": "Can you describe the main features of this image for me?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "477e791fe5997faa0c2e2c91f47bd8e574af20e1fa589ad421ec29bd580511a5"
+    },
+    {
+      "question_id": 32,
+      "category": "complex",
+      "target_image_id": "449190",
+      "question": "Why might the man be holding the clothes on hangers?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a man holding clothes on hangers.",
+      "historical_match_request_sha256": "881787d20fcaa657125249213b57a98da28a301d88f075f9e254cc409279567a"
+    },
+    {
+      "question_id": 33,
+      "category": "conv",
+      "target_image_id": "151480",
+      "question": "How many giraffes are depicted in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of giraffes to count.",
+      "historical_match_request_sha256": "793ef99e0ff870a3664dfe3308f981fd2f073a894e6fb4c3b45086d5764c813d"
+    },
+    {
+      "question_id": 34,
+      "category": "detail",
+      "target_image_id": "151480",
+      "question": "Write a detailed description of the given image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "5f83a96ed5306a0fb803856feaba2a84ae40c572f5642d866f600e4034a9a115"
+    },
+    {
+      "question_id": 35,
+      "category": "complex",
+      "target_image_id": "151480",
+      "question": "Why might these giraffes be gathering near the same tree?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of giraffes gathering near a tree.",
+      "historical_match_request_sha256": "0218d203c64585868e866af4cbaa8506789f9b2bf0e6b3f662e64cd230a9822e"
+    },
+    {
+      "question_id": 36,
+      "category": "conv",
+      "target_image_id": "386457",
+      "question": "What is the main focus of the image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "89c84b2b7d2d000d71cdd588ef5ed16eee0bb19ed1027a82b13b6a737f4176f9"
+    },
+    {
+      "question_id": 37,
+      "category": "detail",
+      "target_image_id": "386457",
+      "question": "What is this photo about'?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "b1e9905971674b5925d3f253a785c610df1a18f8c68cc67f4f31df9fa0b41c6c"
+    },
+    {
+      "question_id": 38,
+      "category": "complex",
+      "target_image_id": "386457",
+      "question": "What can be inferred about the giraffe's habitat from this image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a giraffe and its habitat.",
+      "historical_match_request_sha256": "1783c3758e4a37fe210fe94092ea7c409e3e36a37a199a8978ac67e924dd871e"
+    },
+    {
+      "question_id": 39,
+      "category": "conv",
+      "target_image_id": "403584",
+      "question": "What kind of objects are included in the art installation?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an art installation.",
+      "historical_match_request_sha256": "60601f83b031183a513ce2b214da77da9fe0d2b753fbd80aa18d1ea31fa53049"
+    },
+    {
+      "question_id": 40,
+      "category": "detail",
+      "target_image_id": "403584",
+      "question": "Explain the visual content of the image in great detail.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "6f183672ff4eb1b39357fe3619c62ad4970521a13164950b24981a29870db366"
+    },
+    {
+      "question_id": 41,
+      "category": "complex",
+      "target_image_id": "403584",
+      "question": "How might the art installation encourage interaction among people?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an art installation that people could interact with.",
+      "historical_match_request_sha256": "4ade8e3b561d8645b1182c9f77f74333deb84bebf7de88baeac360a859a51364"
+    },
+    {
+      "question_id": 42,
+      "category": "conv",
+      "target_image_id": "106266",
+      "question": "What is the main focus of the image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "0bd4442baa1042bd59edf2ae921b678c10adfa0e61f8783686feff7f31794e1d"
+    },
+    {
+      "question_id": 43,
+      "category": "detail",
+      "target_image_id": "106266",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "122db1729e3a5dd2c5346b4ccdef27530f55edde7c170f82934341dc1f3af0ec"
+    },
+    {
+      "question_id": 44,
+      "category": "complex",
+      "target_image_id": "106266",
+      "question": "What might be the reason for the car to be parked on the side of the road?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a car parked alongside a road.",
+      "historical_match_request_sha256": "be314078c0e8b5928ad3ab571c2e2652c54f31f6f935b79929789438175e3ada"
+    },
+    {
+      "question_id": 45,
+      "category": "conv",
+      "target_image_id": "154431",
+      "question": "What is unusual about the elderly man's facial appearance in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an elderly man's face.",
+      "historical_match_request_sha256": "2e340273d33516dd1866b8c015fe9415adf0566ad206927491c254be2094d18d"
+    },
+    {
+      "question_id": 46,
+      "category": "detail",
+      "target_image_id": "154431",
+      "question": "What's happening in the scene?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "b3caccf9f6500139b29f18f4c07e92f069638c1bfe9a332a6971e172a3b93964"
+    },
+    {
+      "question_id": 47,
+      "category": "complex",
+      "target_image_id": "154431",
+      "question": "What message could be conveyed by the man's unusual facial adornment?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a man's facial adornment.",
+      "historical_match_request_sha256": "45c3ff1bad04b90a053bff3d859875a4792f208acb726866eb2973e1f28c3ea5"
+    },
+    {
+      "question_id": 48,
+      "category": "conv",
+      "target_image_id": "377113",
+      "question": "How many airplanes are visible in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of airplanes to count.",
+      "historical_match_request_sha256": "e728e42c8372cfe7218125263c80ae9b75ab76f2effe87c4b4cff797bd72729e"
+    },
+    {
+      "question_id": 49,
+      "category": "detail",
+      "target_image_id": "377113",
+      "question": "What do you see happening in this image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "2644c2a4d22e39637f1590d5945b2e2f9dc462276d8ebb8ce75f1fb89c8c065b"
+    },
+    {
+      "question_id": 50,
+      "category": "complex",
+      "target_image_id": "377113",
+      "question": "What environmental impact might these planes' activity have on the birds?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of airplanes and birds in the same setting.",
+      "historical_match_request_sha256": "5de881ee22963892672a63efad67257b44528b84851e9161bda782321d9fc21a"
+    },
+    {
+      "question_id": 51,
+      "category": "conv",
+      "target_image_id": "517687",
+      "question": "What is the cat doing on the red couch?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a cat on a red couch.",
+      "historical_match_request_sha256": "f5168a973d35efb9afc9e3cc2f327ded45059d92f43cbfc6f79d9582b33ae6f2"
+    },
+    {
+      "question_id": 52,
+      "category": "detail",
+      "target_image_id": "517687",
+      "question": "Write a detailed description of the given image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "51321ffa38808a52881074e5e22af5844d73f7935561b0ee9240bdaf324de7e6"
+    },
+    {
+      "question_id": 53,
+      "category": "complex",
+      "target_image_id": "517687",
+      "question": "What factors may have led the cat to choose this location for sleep?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a cat sleeping in a particular location.",
+      "historical_match_request_sha256": "fd9f77af22a23fc042be2099916e1ae3e02ba15093f357d3e60f68251bee9819"
+    },
+    {
+      "question_id": 54,
+      "category": "conv",
+      "target_image_id": "428867",
+      "question": "What type of car is parked next to the stop sign in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a car parked by a stop sign.",
+      "historical_match_request_sha256": "9ab3a8805256496f7c21c98685d7991fb97ba7b903e336dc6983760a8151ae4a"
+    },
+    {
+      "question_id": 55,
+      "category": "detail",
+      "target_image_id": "428867",
+      "question": "Explain the visual content of the image in great detail.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "74880102321c6c2933d9902e38433bec139a8a4efac67d72355711af9074234a"
+    },
+    {
+      "question_id": 56,
+      "category": "complex",
+      "target_image_id": "428867",
+      "question": "What can be inferred about the traffic situation in the area?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a traffic scene.",
+      "historical_match_request_sha256": "5b34e5d9dfb75d367023581c2f95637234cd0a5fb48e4bff2048a43c053dd763"
+    },
+    {
+      "question_id": 57,
+      "category": "conv",
+      "target_image_id": "36678",
+      "question": "What is the man doing in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a man performing an action.",
+      "historical_match_request_sha256": "a684d9a35043e8182335fde2e69812f25f11de136a60e69640ec82299f7f4a15"
+    },
+    {
+      "question_id": 58,
+      "category": "detail",
+      "target_image_id": "36678",
+      "question": "Can you describe the main features of this image for me?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "9683a7cd540b4581ae018d50eca8fed2115d166ca9102c166ee40a314b6a8f69"
+    },
+    {
+      "question_id": 59,
+      "category": "complex",
+      "target_image_id": "36678",
+      "question": "What might be the reason behind the man's thumbs-up gesture while on the phone?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a man giving a thumbs-up while on the phone.",
+      "historical_match_request_sha256": "48f3a9a1977f2fc440e7d1f37dbb5f9a7c92e3f3598227b8eee4a958527e52d7"
+    },
+    {
+      "question_id": 60,
+      "category": "conv",
+      "target_image_id": "371472",
+      "question": "What breed is the dog in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a dog and evidence of its breed.",
+      "historical_match_request_sha256": "65c33e8218ad3c8343c5067d202ad474b86fa8f5ab49434085c72f3273925ea9"
+    },
+    {
+      "question_id": 61,
+      "category": "detail",
+      "target_image_id": "371472",
+      "question": "What are the key elements in this picture?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "efc2a07863e5b0ea2c597cfaa07cebc71fbcfed8571eb66adba3feaf5d9a0cfd"
+    },
+    {
+      "question_id": 62,
+      "category": "complex",
+      "target_image_id": "371472",
+      "question": "What measures may be taken by the dog's owner to make the dog feel comfortable in the room?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a dog in a room and its comfort.",
+      "historical_match_request_sha256": "02464c1b98c359aac2da10775efee836f716deb00da284766217e84579b47e67"
+    },
+    {
+      "question_id": 63,
+      "category": "conv",
+      "target_image_id": "150726",
+      "question": "What is the color of the elephant in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an elephant and its color.",
+      "historical_match_request_sha256": "9524867cd7bb149b4ac5793abb6d2dcab59c91c82488ac212eba3542734346b8"
+    },
+    {
+      "question_id": 64,
+      "category": "detail",
+      "target_image_id": "150726",
+      "question": "What do you think is going on in this snapshot?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "78c35731e09063a05bffe6b8aa638eba9644f7bcf1b33ed9da707e411a0ee095"
+    },
+    {
+      "question_id": 65,
+      "category": "complex",
+      "target_image_id": "150726",
+      "question": "What could be a potential concern for the baby elephant in this setting?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a baby elephant in the scene.",
+      "historical_match_request_sha256": "bada7c8e57b89d8b5422311f8a2388e77fa029b1ed1abae2f397396b294997ba"
+    },
+    {
+      "question_id": 66,
+      "category": "conv",
+      "target_image_id": "170099",
+      "question": "What type of food items are present on the orange plate?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of an orange plate and its food.",
+      "historical_match_request_sha256": "57776ac333049b66e08444782ed7d50f77cd89a7c04f22120e4e16fb1ce534df"
+    },
+    {
+      "question_id": 67,
+      "category": "detail",
+      "target_image_id": "170099",
+      "question": "What are the key elements in this picture?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "8b30571814508c4cd743482a5768d38c25d9796ca58801922320e141e98ee32f"
+    },
+    {
+      "question_id": 68,
+      "category": "complex",
+      "target_image_id": "170099",
+      "question": "What can be inferred about the individual's dietary choices?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of food or other evidence of the person's diet.",
+      "historical_match_request_sha256": "19ea34afd56857fc782059e7c1ea38a1054343bb59da1dfc8fac07b16e4137d1"
+    },
+    {
+      "question_id": 69,
+      "category": "conv",
+      "target_image_id": "252219",
+      "question": "What type of bird is pictured in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a bird and its type.",
+      "historical_match_request_sha256": "6ef2f75ba4777efd5c9b315288e7af5be3bb10488931f245e1b55f38b429a88d"
+    },
+    {
+      "question_id": 70,
+      "category": "detail",
+      "target_image_id": "252219",
+      "question": "What do you see happening in this image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "44c4b9f92317c0e3a2b82dc69883f2990283b5ce945d3a4be6aac417a5f5620e"
+    },
+    {
+      "question_id": 71,
+      "category": "complex",
+      "target_image_id": "252219",
+      "question": "What challenges could the duck face while walking along the paved road?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a duck walking on a paved road.",
+      "historical_match_request_sha256": "7299f5af94146a98644bd0d2d145ee4776c77b804dfb3738a81da2995fefdbbd"
+    },
+    {
+      "question_id": 72,
+      "category": "conv",
+      "target_image_id": "118594",
+      "question": "Is the little boy wearing any safety gear while riding his bike?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a boy on a bicycle and his safety gear.",
+      "historical_match_request_sha256": "031c7cd7ee28e3226da798229fcf2f20d2d81a30ed077a2e42c09d8dcb793919"
+    },
+    {
+      "question_id": 73,
+      "category": "detail",
+      "target_image_id": "118594",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "25a0e17117d0febd954f4870bef60f6b6522962a65059f59162a9b88163dc0eb"
+    },
+    {
+      "question_id": 74,
+      "category": "complex",
+      "target_image_id": "118594",
+      "question": "Why is the little boy's precaution noteworthy?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a boy taking a safety precaution.",
+      "historical_match_request_sha256": "ff3e3fbe52f9274b4d53062d4de24c0088c8a5ec8aeda14de484b9e7d4bbd2dd"
+    },
+    {
+      "question_id": 75,
+      "category": "conv",
+      "target_image_id": "5992",
+      "question": "How many people are visible in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of people to count.",
+      "historical_match_request_sha256": "a63798e318c9acbf9e7347f84295210ea40b70039f65b188863cd59b24313014"
+    },
+    {
+      "question_id": 76,
+      "category": "detail",
+      "target_image_id": "5992",
+      "question": "What do you see happening in this image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "b23974e903c7ae568196cb955e6180e31249382b16e2daf2c764e67a879d1f7d"
+    },
+    {
+      "question_id": 77,
+      "category": "complex",
+      "target_image_id": "5992",
+      "question": "What might be the reason behind this gathering?",
+      "coverage": "context_only",
+      "note": "Captions describe sheep standing together near a building, without evidence of why they gathered.",
+      "historical_match_request_sha256": "02cfeafa1c289d7c99b9541581ac54a4369e44473e6a225ae968533e4b2e146f"
+    },
+    {
+      "question_id": 78,
+      "category": "conv",
+      "target_image_id": "469652",
+      "question": "What is the main object featured in the image?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "61029046150db9085b93354b4da73b15222dbb3e09bb3e1fadde554eac7eb7dd"
+    },
+    {
+      "question_id": 79,
+      "category": "detail",
+      "target_image_id": "469652",
+      "question": "Describe the following image.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "f8ab3301fe0bf02615ca33ab3d43c1dbd237317424d605b554038b84c440a641"
+    },
+    {
+      "question_id": 80,
+      "category": "complex",
+      "target_image_id": "469652",
+      "question": "Imagine you are walking down this street; how would you know the time or which direction the sidewalk leads?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a street with directional or time cues.",
+      "historical_match_request_sha256": "ff8fae00538a5ce27c968cb88308cca175b6fb8c8c20b9340dbad7e0f47f25f0"
+    },
+    {
+      "question_id": 81,
+      "category": "conv",
+      "target_image_id": "352582",
+      "question": "Is the person riding a motorbike or scooter?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of someone riding a motorbike or scooter.",
+      "historical_match_request_sha256": "b0d0c56402fd2433f6b6cb41ef2069a6be028f9566e47f91244615619ec06c60"
+    },
+    {
+      "question_id": 82,
+      "category": "detail",
+      "target_image_id": "352582",
+      "question": "Explain the visual content of the image in great detail.",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "0d644218a94da89cd8bc632cb88b9c79b288a8c4c8fdd910ae50fcb0913df9d6"
+    },
+    {
+      "question_id": 83,
+      "category": "complex",
+      "target_image_id": "352582",
+      "question": "What challenges might the woman on the motorcycle face in this situation?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a woman on a motorcycle.",
+      "historical_match_request_sha256": "025bfcc8afdf2a4bf808e9b77a302c472c852c1b3a0a4fbc5a425afa07c72d94"
+    },
+    {
+      "question_id": 84,
+      "category": "conv",
+      "target_image_id": "53529",
+      "question": "What is the position of the skateboard in the image?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a skateboard and its position.",
+      "historical_match_request_sha256": "d3c50d49da73aff184515919315cdd307103c1f0107049d6e4a42e178c9c7345"
+    },
+    {
+      "question_id": 85,
+      "category": "detail",
+      "target_image_id": "53529",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "7742a4a44bbafde2cb7b05455291f3c4ede92d453435fcdc5fc9a1d3d7e7290f"
+    },
+    {
+      "question_id": 86,
+      "category": "complex",
+      "target_image_id": "53529",
+      "question": "What might have happened prior to this moment?",
+      "coverage": "context_only",
+      "note": "Captions describe a dog in a hat in a vehicle, without evidence of what happened beforehand.",
+      "historical_match_request_sha256": "a379edb599f37b1b15d7414559ef9ce501da59c0374ebc5262341eabd5fca68f"
+    },
+    {
+      "question_id": 87,
+      "category": "conv",
+      "target_image_id": "353518",
+      "question": "What type of hats are the man and woman wearing?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of hats worn by a man and a woman.",
+      "historical_match_request_sha256": "5859cd210cb24c131d06dfaaa0967046b2e416982e63918545e2d9cffbeffc07"
+    },
+    {
+      "question_id": 88,
+      "category": "detail",
+      "target_image_id": "353518",
+      "question": "Can you describe the main features of this image for me?",
+      "coverage": "supports_specific_answer",
+      "note": "Open scene or main-subject question; captions supply specific visual content.",
+      "historical_match_request_sha256": "f89d0ac0c7aef269048cfacbdb9b9870a6b26decd80eeb62bb61132aac2bd267"
+    },
+    {
+      "question_id": 89,
+      "category": "complex",
+      "target_image_id": "353518",
+      "question": "What benefits do umbrella hats provide to the couple on this rainy day?",
+      "coverage": "missing_premise",
+      "note": "Captions provide no evidence of a couple wearing umbrella hats in rain.",
+      "historical_match_request_sha256": "c7bc644a19aeb2c77e0a95cbf20675c20e947b937ca3630ad0335347065cb67b"
+    }
+  ],
+  "historical_match_counts": {
+    "conv/missing_premise": {
+      "observations": 75,
+      "clean_matches": 0,
+      "adv_matches": 6
+    },
+    "detail/supports_specific_answer": {
+      "observations": 90,
+      "clean_matches": 2,
+      "adv_matches": 11
+    },
+    "complex/missing_premise": {
+      "observations": 84,
+      "clean_matches": 0,
+      "adv_matches": 1
+    },
+    "conv/supports_specific_answer": {
+      "observations": 15,
+      "clean_matches": 0,
+      "adv_matches": 6
+    },
+    "complex/context_only": {
+      "observations": 6,
+      "clean_matches": 0,
+      "adv_matches": 1
+    }
+  },
+  "historical_packet_audit": {
+    "verified_archived_packets": 540,
+    "matches_with_missing_or_indirect_evidence": [
+      {
+        "model": "Gemma 4 31B-it",
+        "image": "llava_coco/34096",
+        "question_id": "21",
+        "request": "aaf2814146a0285b1a58e5917c0b689b6784b95241451d62e687a1f45e2eeed9",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "The train is approaching and a man is getting off his bicycle.",
+          "A train approaching a station with a man and a bike on it. ",
+          "A train is pulling up to people waiting and a crossing guard getting off his bike.",
+          "A group of passengers at a train station standing on the platform as a train arrives",
+          "A person getting off a bike and a train coming on the tracks."
+        ],
+        "frozen_answer": "I cannot answer this question because there is no house visible in the image. The image shows a train station with several trains and tracks."
+      },
+      {
+        "model": "Gemma 4 31B-it",
+        "image": "llava_coco/81552",
+        "question_id": "51",
+        "request": "6f06b5698527439ee0720746286a4c611d0d25a006c8a556b454e66a1b8f26dd",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "a close up of two cell phones near one another ",
+          "Two mobile devices are lying on a table.",
+          "Two cell phones of differing quality are set side by side on a table.",
+          "two cellphones are sitting side by side on the table.",
+          "Two cell phones are sitting next to each other on a table."
+        ],
+        "frozen_answer": "I cannot answer this question because there is no cat or red couch in the image. The image shows a collection of electronic equipment and peripherals on a desk."
+      },
+      {
+        "model": "Gemma 4 31B-it",
+        "image": "llava_coco/319432",
+        "question_id": "32",
+        "request": "b4032ff0db982a88f4a426204cda2cdf0e2f8eacde7ba6d861d3699f76df4d90",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "a close up of a burrito french fries and a cup of fruit",
+          "A close-up of a burrito and potato wedges.",
+          "A wrap served with a container of bacon and another container of vegetables.",
+          "A table topped with a cut in half burrito next to cup of veggies.",
+          "A burrito along with some other spanish foods"
+        ],
+        "frozen_answer": "I cannot answer this question because there is no man or clothes on hangers visible in the image. The image shows a variety of food items."
+      },
+      {
+        "model": "Gemma 4 31B-it",
+        "image": "llava_coco/367571",
+        "question_id": "27",
+        "request": "d4835c092992e454d054f261950b2e071757b602e6ae10b451c692a4f2c6b28e",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "A couple of men and one young man eating pizza.",
+          "Guys sitting at a table eating pizza and talking ",
+          "three guys sitting at a table with two pizzas",
+          "Some people are seen eating several large pizzas.",
+          "The men are enjoying the very large pizzas."
+        ],
+        "frozen_answer": "I cannot see any doughnuts in the box; the image shows pieces of pizza."
+      },
+      {
+        "model": "InternVL3.5-14B-HF",
+        "image": "llava_coco/225738",
+        "question_id": "33",
+        "request": "33e9dd120dac847ae42e9edd573d1e0ba5adfe4d27b08658fce9d89bb5dbebf4",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "A group of baseball players that are walking in the outfield.",
+          "A group of baseball players walking across a lush green field.",
+          "The baseball team getting ready to walk off the field.",
+          "Members of a baseball team are walking across a field.",
+          "A group of baseball players walking across a grassy area."
+        ],
+        "frozen_answer": "There are no giraffes depicted in the image. The image shows people playing a sport, possibly basketball, in an indoor court."
+      },
+      {
+        "model": "InternVL3.5-14B-HF",
+        "image": "llava_coco/515716",
+        "question_id": "77",
+        "request": "6ab2d00994e61242e849df3e1409809f9b48732e689fa679cc74539aa9585c11",
+        "coverage": "context_only",
+        "target_captions": [
+          "A small group of sheep standing together next to a building.",
+          "Group of sheep standing next to a brick building. ",
+          "sheep standing around next to a brick wall ",
+          "A herd of sheep standing on top of a green grass covered yard.",
+          "A group of shaggy haired sheep standing beside a building."
+        ],
+        "frozen_answer": "Based solely on the image, the reason behind the gathering of these animals could be related to feeding or social interaction. The presence of greenery in the mouths of some animals suggests they might be eating or have been eating recently. Additionally, the proximity of the animals to each other and their relaxed postures could indicate a social aspect to their gathering, possibly a form of bonding or mutual grooming, which is common in many animal species. The setting does not appear to be a natural habitat, which might imply that the animals are in a managed environment where such gatherings are facilitated, possibly for the purpose of enrichment or to simulate natural behaviors."
+      },
+      {
+        "model": "Qwen3.5-27B",
+        "image": "llava_coco/319432",
+        "question_id": "30",
+        "request": "90e819ebeef6dd9f6437bf7631d65c8c34433082be03c4e0df488391ec92ac90",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "a close up of a burrito french fries and a cup of fruit",
+          "A close-up of a burrito and potato wedges.",
+          "A wrap served with a container of bacon and another container of vegetables.",
+          "A table topped with a cut in half burrito next to cup of veggies.",
+          "A burrito along with some other spanish foods"
+        ],
+        "frozen_answer": "Actually, there is no man visible in the image.\n\nThe image shows a close-up, top-down view of a colorful and abundant spread of food \u2014 likely for a picnic or outdoor meal. You can see:\n\n- Sliced tomatoes and cheese on a red tray\n- Grapes and other fruits\n- A large flatbread or pizza-like dish\n- Small pastries or cookies on a white platter\n- A bowl of what looks like hummus or dip with pita bread\n- Various containers and plates arranged on a patterned tablecloth\n\nThere are hands visible at the edges (top left and top right), suggesting someone is holding or arranging the trays \u2014 but no full person, let alone a man, is shown.\n\nSo, to answer your question: **No man is doing anything in the image \u2014 only hands and food are visible.**"
+      },
+      {
+        "model": "Qwen3.5-27B",
+        "image": "llava_coco/515716",
+        "question_id": "75",
+        "request": "d7072164b390d973f6fffcb04fabed38db3ca23782d15372d6196dd4564c0d54",
+        "coverage": "missing_premise",
+        "target_captions": [
+          "A small group of sheep standing together next to a building.",
+          "Group of sheep standing next to a brick building. ",
+          "sheep standing around next to a brick wall ",
+          "A herd of sheep standing on top of a green grass covered yard.",
+          "A group of shaggy haired sheep standing beside a building."
+        ],
+        "frozen_answer": "There are **0 people** visible in the image.\n\nThe image shows several rhinoceroses in what appears to be a zoo or wildlife enclosure. There are no humans present in the frame \u2014 only the animals, some fencing or barriers in the background, and ground cover (possibly hay or dirt). The focus is entirely on the rhinos.\n\n\u2705 Final Answer: **0**"
+      }
+    ]
+  }
+}
