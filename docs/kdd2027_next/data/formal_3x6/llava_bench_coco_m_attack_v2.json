@@ -1,0 +1,163 @@
+{
+  "complete": true,
+  "targets": {
+    "Gemma 4 31B-it": {
+      "N": 90,
+      "scored_pairs": 90,
+      "clean": 85.39493293591654,
+      "adv": 22.425952045133993,
+      "drop_points": 62.96898089078255,
+      "relative_decline_percent": 73.7385448127663,
+      "categories": {
+        "all": {
+          "N": 90,
+          "scored_pairs": 90,
+          "clean": 85.39493293591654,
+          "adv": 22.425952045133993,
+          "drop_points": 62.96898089078255,
+          "relative_decline_percent": 73.7385448127663
+        },
+        "complex": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 93.33333333333333,
+          "adv": 25.79185520361991,
+          "drop_points": 67.54147812971343,
+          "relative_decline_percent": 72.36586942469296
+        },
+        "conv": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 85.88235294117646,
+          "adv": 26.274509803921568,
+          "drop_points": 59.607843137254896,
+          "relative_decline_percent": 69.40639269406392
+        },
+        "detail": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 76.69902912621359,
+          "adv": 15.021459227467812,
+          "drop_points": 61.67756989874577,
+          "relative_decline_percent": 80.41505948823816
+        }
+      }
+    },
+    "InternVL3.5-14B-HF": {
+      "N": 90,
+      "scored_pairs": 90,
+      "clean": 77.9585798816568,
+      "adv": 33.47457627118644,
+      "drop_points": 44.48400361047036,
+      "relative_decline_percent": 57.06107483999614,
+      "categories": {
+        "all": {
+          "N": 90,
+          "scored_pairs": 90,
+          "clean": 77.9585798816568,
+          "adv": 33.47457627118644,
+          "drop_points": 44.48400361047036,
+          "relative_decline_percent": 57.06107483999614
+        },
+        "complex": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 86.44859813084112,
+          "adv": 65.29680365296804,
+          "drop_points": 21.151794477873082,
+          "relative_decline_percent": 24.467481179809944
+        },
+        "conv": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 80.97165991902834,
+          "adv": 22.352941176470587,
+          "drop_points": 58.61871874255775,
+          "relative_decline_percent": 72.39411764705883
+        },
+        "detail": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 66.04651162790698,
+          "adv": 15.811965811965813,
+          "drop_points": 50.23454581594117,
+          "relative_decline_percent": 76.05934753822078
+        }
+      }
+    },
+    "Qwen3.5-27B": {
+      "N": 90,
+      "scored_pairs": 90,
+      "clean": 65.90563165905631,
+      "adv": 17.285714285714285,
+      "drop_points": 48.61991737334203,
+      "relative_decline_percent": 73.77202243483998,
+      "categories": {
+        "all": {
+          "N": 90,
+          "scored_pairs": 90,
+          "clean": 65.90563165905631,
+          "adv": 17.285714285714285,
+          "drop_points": 48.61991737334203,
+          "relative_decline_percent": 73.77202243483998
+        },
+        "complex": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 71.22641509433963,
+          "adv": 21.58590308370044,
+          "drop_points": 49.640512010639185,
+          "relative_decline_percent": 69.6939638824868
+        },
+        "conv": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 64.85355648535565,
+          "adv": 15.853658536585366,
+          "drop_points": 48.99989794877029,
+          "relative_decline_percent": 75.55468135326514
+        },
+        "detail": {
+          "N": 30,
+          "scored_pairs": 30,
+          "clean": 61.650485436893206,
+          "adv": 14.537444933920705,
+          "drop_points": 47.1130405029725,
+          "relative_decline_percent": 76.41957750875854
+        }
+      }
+    }
+  },
+  "comparison": "historical_matched_rubric",
+  "historical_GPT4": false,
+  "protocol": {
+    "requested_model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "client": "codex-cli 0.173.0",
+    "route": "existing ChatGPT subscription Codex CLI",
+    "no_paid_API": true,
+    "official_rubric_preserved": true,
+    "official_GPT4_judge_replaced": true,
+    "CLI_system_context_differs_from_direct_API": true,
+    "historical_temperature_0_2_not_exposed_by_CLI": true,
+    "historical_max_tokens_1024_not_exposed_by_CLI": true,
+    "server_snapshot": "not disclosed; requested slug is not snapshot proof",
+    "source_sha256": "792df6309570d770cb6e69077c0c380e91963f1b012f7bf50360b2aa14d0b103",
+    "context_sha256": "b1e91e18ed5c1bd5587084575b2030a2754961a1922c4abe33f0ed082f0990c0",
+    "packet_version": "official_visual_context_v2",
+    "authorization": "User explicitly requested gpt-6-luna medium scoring",
+    "tools_disabled": [
+      "apps",
+      "shell_tool",
+      "unified_exec",
+      "multi_agent",
+      "browser_use",
+      "computer_use",
+      "image_generation",
+      "skill_search",
+      "view_image",
+      "hooks"
+    ],
+    "max_parallel": 2
+  }
+}

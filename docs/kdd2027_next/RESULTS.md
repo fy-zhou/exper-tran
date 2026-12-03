@@ -1,6 +1,6 @@
 # Reusable results and diagnostic status
 
-All measurements below are from frozen parent runs. Stage A generated no new scientific benchmark scores.
+This page preserves historical measurements. The [formal 3 × 6 table](FORMAL_3X6.md) includes the completed December 3 supplement and its machine-readable results.
 
 ## ImageNet targeted ASR
 

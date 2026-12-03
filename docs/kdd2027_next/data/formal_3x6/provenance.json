@@ -1,0 +1,30 @@
+{
+  "imagenet10_m_attack_v2.json": {
+    "source_run": "m_attack_v2_50_imagenet150_evaluation/summary.json",
+    "sha256": "6e7a32b67ab13d4c99a0cce9e417d0b59f782739d374b51c4ee2671ea3cb8326"
+  },
+  "crossvlad_m_attack_v2.json": {
+    "source_run": "m_attack_v2_50_crossvlad85_evaluation/summary.json",
+    "sha256": "40043819761d6f8b64b6aeaea26ba66c0e51a834e62ef4ba3207c0c7e1525dad"
+  },
+  "crossvlad_craft_224.json": {
+    "source_run": "craft_224_crossvlad50_formal_evaluation/summary.json",
+    "sha256": "ede1c7170356b8b532666c2df38a6db9166cc70a2104a1a3595efd85dde00df6"
+  },
+  "crossvlad_tlm_ic.json": {
+    "source_run": "tlm_ic_crossvlad50_formal_evaluation/summary.json",
+    "sha256": "ebd1854bd3ff719ccb027c1e807cd80efead9a0068a61101d54ac69528067ada"
+  },
+  "llava_bench_coco_m_attack_v2.json": {
+    "source_run": "m_attack_v2_50_llava30_quality_packets/official_quality_summary.json",
+    "sha256": "9ebd1f9274e90ad693d5a156e390f09caceccbbcb2ab46c5159bf86f0716fdfa",
+    "new_judge_receipts": 256,
+    "reused": 282
+  },
+  "llava_bench_coco_apgd_answer_loss.json": {
+    "source_run": "apgd_llava50_formal_quality_packets/official_quality_summary.json",
+    "sha256": "d62ecb701584ef6a9637bbdc696373fc145b5126767e13a0d46fe859d3a0cedb",
+    "new_judge_receipts": 249,
+    "reused": 274
+  }
+}

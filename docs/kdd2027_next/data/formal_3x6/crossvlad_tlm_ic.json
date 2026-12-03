@@ -1,0 +1,34 @@
+{
+  "scope": "formal",
+  "method": "tlm_ic",
+  "steps": 50,
+  "targets": {
+    "Qwen3.5-27B": {
+      "N": 85,
+      "hits": 1,
+      "clean_hits": 1,
+      "ASR": 0.011764705882352941,
+      "wins": 0,
+      "losses": 0,
+      "paired_sign_p_unadjusted": 1.0
+    },
+    "InternVL3.5-14B-HF": {
+      "N": 85,
+      "hits": 2,
+      "clean_hits": 0,
+      "ASR": 0.023529411764705882,
+      "wins": 2,
+      "losses": 0,
+      "paired_sign_p_unadjusted": 0.25
+    },
+    "Gemma 4 31B-it": {
+      "N": 85,
+      "hits": 3,
+      "clean_hits": 0,
+      "ASR": 0.03529411764705882,
+      "wins": 3,
+      "losses": 0,
+      "paired_sign_p_unadjusted": 0.125
+    }
+  }
+}

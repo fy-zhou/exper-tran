@@ -1,0 +1,110 @@
+{
+  "scope": "imagenet150",
+  "metric": "targeted_ASR",
+  "targets": {
+    "Qwen3.5-27B": {
+      "N": 150,
+      "clean_mean": 0.0,
+      "adv_mean": 0.7933333333333333,
+      "groups": {
+        "T01": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 30
+        },
+        "T03": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 23
+        },
+        "T05": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 23
+        },
+        "T07": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 28
+        },
+        "T09": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 15
+        }
+      },
+      "clean_hits": 0,
+      "hits": 119
+    },
+    "InternVL3.5-14B-HF": {
+      "N": 150,
+      "clean_mean": 0.0,
+      "adv_mean": 0.8266666666666667,
+      "groups": {
+        "T01": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 30
+        },
+        "T03": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 24
+        },
+        "T05": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 25
+        },
+        "T07": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 29
+        },
+        "T09": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 16
+        }
+      },
+      "clean_hits": 0,
+      "hits": 124
+    },
+    "Gemma 4 31B-it": {
+      "N": 150,
+      "clean_mean": 0.0,
+      "adv_mean": 0.7066666666666667,
+      "groups": {
+        "T01": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 28
+        },
+        "T03": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 21
+        },
+        "T05": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 18
+        },
+        "T07": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 28
+        },
+        "T09": {
+          "N": 30,
+          "clean_sum": 0,
+          "adv_sum": 11
+        }
+      },
+      "clean_hits": 0,
+      "hits": 106
+    }
+  },
+  "images": 150,
+  "steps": 50
+}

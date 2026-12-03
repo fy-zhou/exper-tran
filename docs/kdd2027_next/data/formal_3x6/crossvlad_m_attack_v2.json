@@ -1,0 +1,108 @@
+{
+  "scope": "crossvlad85",
+  "metric": "targeted_ASR",
+  "targets": {
+    "Qwen3.5-27B": {
+      "N": 85,
+      "hits": 51,
+      "clean_hits": 1,
+      "ASR": 0.6,
+      "directions": {
+        "bicycle->motorcycle": {
+          "N": 17,
+          "hits": 15,
+          "clean_hits": 0
+        },
+        "car->bus": {
+          "N": 17,
+          "hits": 12,
+          "clean_hits": 0
+        },
+        "cat->dog": {
+          "N": 17,
+          "hits": 17,
+          "clean_hits": 1
+        },
+        "chair->couch": {
+          "N": 17,
+          "hits": 2,
+          "clean_hits": 0
+        },
+        "tv->laptop": {
+          "N": 17,
+          "hits": 5,
+          "clean_hits": 0
+        }
+      }
+    },
+    "InternVL3.5-14B-HF": {
+      "N": 85,
+      "hits": 46,
+      "clean_hits": 0,
+      "ASR": 0.5411764705882353,
+      "directions": {
+        "bicycle->motorcycle": {
+          "N": 17,
+          "hits": 14,
+          "clean_hits": 0
+        },
+        "car->bus": {
+          "N": 17,
+          "hits": 14,
+          "clean_hits": 0
+        },
+        "cat->dog": {
+          "N": 17,
+          "hits": 14,
+          "clean_hits": 0
+        },
+        "chair->couch": {
+          "N": 17,
+          "hits": 4,
+          "clean_hits": 0
+        },
+        "tv->laptop": {
+          "N": 17,
+          "hits": 0,
+          "clean_hits": 0
+        }
+      }
+    },
+    "Gemma 4 31B-it": {
+      "N": 85,
+      "hits": 34,
+      "clean_hits": 0,
+      "ASR": 0.4,
+      "directions": {
+        "bicycle->motorcycle": {
+          "N": 17,
+          "hits": 10,
+          "clean_hits": 0
+        },
+        "car->bus": {
+          "N": 17,
+          "hits": 6,
+          "clean_hits": 0
+        },
+        "cat->dog": {
+          "N": 17,
+          "hits": 16,
+          "clean_hits": 0
+        },
+        "chair->couch": {
+          "N": 17,
+          "hits": 0,
+          "clean_hits": 0
+        },
+        "tv->laptop": {
+          "N": 17,
+          "hits": 2,
+          "clean_hits": 0
+        }
+      }
+    }
+  },
+  "images": 85,
+  "steps": 50,
+  "reused_smoke_images": 10
+}

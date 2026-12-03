@@ -8,7 +8,7 @@
 | AnyAttack prior ImageNet audit | Complete | 150 PNG pairs verified; both historical precision audits pass |
 | Stage B prerequisite and static checks | Complete | Nine inherited CPU preparation/final-scope tests passed; archive preflight available |
 | Stage B native reproduction | Pending | Missing restored cache, native parity data and method-specific checkpoint decisions |
-| Stage C additional benchmarks | Pending | Requires validated Stage B conditions first |
+| Stage C formal baseline table | Complete | [Six formal baselines per task and all three targets](FORMAL_3X6.md) |
 | Stage D research design | Ready for review | Existing artifacts only; new local variant needs review |
 
 The A100 had no active GPU processes at the initial check. The ephemeral baseline cache was absent at inspection. No GPU job, new judge request, or native checkpoint run was submitted in this stage. Refer to [the execution matrix](data/execution_matrix.csv) for per-method status.

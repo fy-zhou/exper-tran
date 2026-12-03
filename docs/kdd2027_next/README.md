@@ -6,7 +6,7 @@ Parent snapshot: `bfc6c78703eae1825b9be210e0eb33841fef283b`. Historical artifact
 - [Baseline selection](BASELINE_SELECTION.md), [compatibility and original settings](BASELINE_COMPATIBILITY.md), [upstream revisions](data/upstreams.csv)
 - [Dataset protocols](DATASET_PROTOCOL.md), [AnyAttack audit](ANYATTACK_AUDIT.md), [local representation study for review](LOCAL_PATCH_STUDY.md)
 - [Baseline smoke priorities and admission](SMOKE_PRIORITY.md), [additional reserves and 50-step budget](BASELINE_RESERVES.md)
-- [Reusable results](RESULTS.md) and [machine-readable evidence](data/)
+- [Formal 3 × 6 baseline table](FORMAL_3X6.md), [historical results](RESULTS.md), and [machine-readable evidence](data/)
 
 Run the CPU-only archive check from this worktree:
 
