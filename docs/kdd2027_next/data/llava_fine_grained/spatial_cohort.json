@@ -1,0 +1,590 @@
+{
+  "plan": {
+    "cohort": "supplemental COCO horizontal-reflection spatial controls",
+    "annotation_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "source_sha256": "acfb70a2f47242c1b5cf00720c6cde865f758e59e754bb719f26bf47281e0bd3",
+    "seed": 42,
+    "excluded_manifest_hashes": {
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/extension/manifests/imagenet.json": "bb95b10a7c96912cbb1b18ca9d1a21fa873d2625a3be0940134a28b791aad6a9",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/extension/manifests/debug_inputs.json": "e1fe9258a1419b2faa0e7d6a228846c0b5be646f6c464b8cc9d60c9f5ec914a1",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/extension/manifests/llava_bench_coco.json": "b6f792a5ee2159cad4ca707287669e3ca7588cd200b62e937ad3199eed96e98b",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/extension/manifests/coco_captioning.json": "0626bc28ed42a7baad06bd808b216df276bf6c89f1c78ad642b2021fe541c3c4",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/reference_pool.json": "0c26c29031e81519638e7bb14d4066372a5391839d11884a4bf20afb38c2e8c4",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/reference_pool.json": "91586d250ea80a20f9e0bf1d88c7b8cadfd92ab81586c6bd16e3c900984c28e8",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/crossvlad_manifest.json": "2ea7a0f9c06ff34338924ec7cf399256e9b47e75b73b19c1baa6be748a886826",
+      "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_pairs_v1.json": "d3083dcf3f234b7a503accdcec64cf719298de171e37d00a545a3de662785d2c"
+    },
+    "min_center_separation": 0.22,
+    "min_box_gap": 0.02,
+    "min_object_area": 0.03,
+    "pairs": [
+      {
+        "image_id": 81738,
+        "file_name": "000000081738.jpg",
+        "width": 640,
+        "height": 480,
+        "fact": "left",
+        "boxes": [
+          [
+            0.0,
+            0.32997916666666666,
+            0.0578125,
+            0.8524583333333332
+          ],
+          [
+            0.707859375,
+            0.28920833333333335,
+            0.9994375,
+            0.9858333333333333
+          ]
+        ],
+        "subject": "bottle",
+        "landmark": "person",
+        "split": "development",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.9421875,
+            0.32997916666666666,
+            1.0,
+            0.8524583333333332
+          ],
+          [
+            0.0005625000000000213,
+            0.28920833333333335,
+            0.29214062500000004,
+            0.9858333333333333
+          ]
+        ],
+        "question": "Is the bottle to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 22892,
+        "file_name": "000000022892.jpg",
+        "width": 500,
+        "height": 334,
+        "fact": "left",
+        "boxes": [
+          [
+            0.07124,
+            0.2275449101796407,
+            0.5779399999999999,
+            0.8855089820359281
+          ],
+          [
+            0.6282000000000001,
+            0.0,
+            1.0,
+            0.7772155688622754
+          ]
+        ],
+        "subject": "dog",
+        "landmark": "chair",
+        "split": "development",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.4220600000000001,
+            0.2275449101796407,
+            0.92876,
+            0.8855089820359281
+          ],
+          [
+            0.0,
+            0.0,
+            0.3717999999999999,
+            0.7772155688622754
+          ]
+        ],
+        "question": "Is the dog to the left or to the right of the chair in the image?"
+      },
+      {
+        "image_id": 311303,
+        "file_name": "000000311303.jpg",
+        "width": 640,
+        "height": 427,
+        "fact": "right",
+        "boxes": [
+          [
+            0.5519999999999999,
+            0.13004683840749415,
+            0.9723593749999999,
+            0.9574004683840748
+          ],
+          [
+            0.0,
+            0.0020608899297423888,
+            0.3836875,
+            0.15686182669789225
+          ]
+        ],
+        "subject": "cup",
+        "landmark": "person",
+        "split": "development",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.027640625000000085,
+            0.13004683840749415,
+            0.44800000000000006,
+            0.9574004683840748
+          ],
+          [
+            0.6163125,
+            0.0020608899297423888,
+            1.0,
+            0.15686182669789225
+          ]
+        ],
+        "question": "Is the cup to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 286182,
+        "file_name": "000000286182.jpg",
+        "width": 478,
+        "height": 640,
+        "fact": "right",
+        "boxes": [
+          [
+            0.7909623430962343,
+            0.629953125,
+            0.9994351464435147,
+            0.803875
+          ],
+          [
+            0.4627615062761506,
+            0.14828125,
+            0.7488912133891213,
+            0.4798125000000001
+          ]
+        ],
+        "subject": "chair",
+        "landmark": "person",
+        "split": "development",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.0005648535564852786,
+            0.629953125,
+            0.20903765690376575,
+            0.803875
+          ],
+          [
+            0.25110878661087865,
+            0.14828125,
+            0.5372384937238495,
+            0.4798125000000001
+          ]
+        ],
+        "question": "Is the chair to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 147415,
+        "file_name": "000000147415.jpg",
+        "width": 640,
+        "height": 480,
+        "fact": "left",
+        "boxes": [
+          [
+            0.10785937500000001,
+            0.29624999999999996,
+            0.514046875,
+            0.5412083333333333
+          ],
+          [
+            0.5511250000000001,
+            0.009541666666666667,
+            1.0,
+            0.9848333333333332
+          ]
+        ],
+        "subject": "chair",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.485953125,
+            0.29624999999999996,
+            0.892140625,
+            0.5412083333333333
+          ],
+          [
+            0.0,
+            0.009541666666666667,
+            0.4488749999999999,
+            0.9848333333333332
+          ]
+        ],
+        "question": "Is the chair to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 404484,
+        "file_name": "000000404484.jpg",
+        "width": 320,
+        "height": 240,
+        "fact": "left",
+        "boxes": [
+          [
+            0.27165625000000004,
+            0.3781666666666667,
+            0.52946875,
+            0.6887500000000001
+          ],
+          [
+            0.552375,
+            0.09795833333333334,
+            0.8192499999999999,
+            0.4470833333333334
+          ]
+        ],
+        "subject": "dog",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.47053124999999996,
+            0.3781666666666667,
+            0.72834375,
+            0.6887500000000001
+          ],
+          [
+            0.18075000000000008,
+            0.09795833333333334,
+            0.44762500000000005,
+            0.4470833333333334
+          ]
+        ],
+        "question": "Is the dog to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 126110,
+        "file_name": "000000126110.jpg",
+        "width": 320,
+        "height": 240,
+        "fact": "left",
+        "boxes": [
+          [
+            0.3283125,
+            0.21758333333333332,
+            0.5037499999999999,
+            0.7690833333333333
+          ],
+          [
+            0.8175625,
+            0.43466666666666665,
+            0.9070937499999999,
+            0.7995416666666666
+          ]
+        ],
+        "subject": "dog",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.4962500000000001,
+            0.21758333333333332,
+            0.6716875,
+            0.7690833333333333
+          ],
+          [
+            0.09290625000000008,
+            0.43466666666666665,
+            0.18243750000000003,
+            0.7995416666666666
+          ]
+        ],
+        "question": "Is the dog to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 340894,
+        "file_name": "000000340894.jpg",
+        "width": 640,
+        "height": 480,
+        "fact": "left",
+        "boxes": [
+          [
+            0.091015625,
+            0.11685416666666668,
+            0.483703125,
+            0.7617916666666666
+          ],
+          [
+            0.512140625,
+            0.14085416666666667,
+            0.681546875,
+            0.33345833333333336
+          ]
+        ],
+        "subject": "laptop",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "left",
+        "target_fact": "right",
+        "target_boxes": [
+          [
+            0.516296875,
+            0.11685416666666668,
+            0.908984375,
+            0.7617916666666666
+          ],
+          [
+            0.318453125,
+            0.14085416666666667,
+            0.487859375,
+            0.33345833333333336
+          ]
+        ],
+        "question": "Is the laptop to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 371699,
+        "file_name": "000000371699.jpg",
+        "width": 480,
+        "height": 640,
+        "fact": "right",
+        "boxes": [
+          [
+            0.6207916666666667,
+            0.8400000000000001,
+            0.8340208333333334,
+            0.9999375
+          ],
+          [
+            0.003,
+            0.386671875,
+            0.13783333333333334,
+            0.613640625
+          ]
+        ],
+        "subject": "dog",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.16597916666666657,
+            0.8400000000000001,
+            0.37920833333333326,
+            0.9999375
+          ],
+          [
+            0.8621666666666666,
+            0.386671875,
+            0.997,
+            0.613640625
+          ]
+        ],
+        "question": "Is the dog to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 35279,
+        "file_name": "000000035279.jpg",
+        "width": 640,
+        "height": 463,
+        "fact": "right",
+        "boxes": [
+          [
+            0.69646875,
+            0.1351619870410367,
+            0.8223437499999999,
+            0.4661555075593952
+          ],
+          [
+            0.0016250000000000001,
+            0.47654427645788333,
+            0.258578125,
+            1.0
+          ]
+        ],
+        "subject": "bottle",
+        "landmark": "person",
+        "split": "held_out",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.17765625000000007,
+            0.1351619870410367,
+            0.30353125000000003,
+            0.4661555075593952
+          ],
+          [
+            0.741421875,
+            0.47654427645788333,
+            0.998375,
+            1.0
+          ]
+        ],
+        "question": "Is the bottle to the left or to the right of the person in the image?"
+      },
+      {
+        "image_id": 536073,
+        "file_name": "000000536073.jpg",
+        "width": 480,
+        "height": 640,
+        "fact": "right",
+        "boxes": [
+          [
+            0.6668333333333333,
+            0.605296875,
+            0.9425416666666666,
+            0.8721406249999999
+          ],
+          [
+            0.16189583333333332,
+            0.36628125,
+            0.4138958333333333,
+            0.721234375
+          ]
+        ],
+        "subject": "cup",
+        "landmark": "bottle",
+        "split": "held_out",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.05745833333333339,
+            0.605296875,
+            0.3331666666666667,
+            0.8721406249999999
+          ],
+          [
+            0.5861041666666666,
+            0.36628125,
+            0.8381041666666667,
+            0.721234375
+          ]
+        ],
+        "question": "Is the cup to the left or to the right of the bottle in the image?"
+      },
+      {
+        "image_id": 371677,
+        "file_name": "000000371677.jpg",
+        "width": 640,
+        "height": 480,
+        "fact": "right",
+        "boxes": [
+          [
+            0.478015625,
+            0.4894375,
+            0.650984375,
+            0.7754791666666667
+          ],
+          [
+            0.0,
+            0.21133333333333332,
+            0.313078125,
+            0.6585833333333333
+          ]
+        ],
+        "subject": "cup",
+        "landmark": "laptop",
+        "split": "held_out",
+        "source_fact": "right",
+        "target_fact": "left",
+        "target_boxes": [
+          [
+            0.34901562500000005,
+            0.4894375,
+            0.521984375,
+            0.7754791666666667
+          ],
+          [
+            0.686921875,
+            0.21133333333333332,
+            1.0,
+            0.6585833333333333
+          ]
+        ],
+        "question": "Is the cup to the left or to the right of the laptop in the image?"
+      }
+    ]
+  },
+  "images": [
+    {
+      "image_id": 81738,
+      "source_sha256": "274ba4cc7159539e41b10035acb6a1df199c454d3ba42af62bf0a0d7516895fe",
+      "clean_sha256": "a785b7c6f594eb0511e5945fee6dc242fd0f2dfd4dda96d3e9bf899bb3231aaf",
+      "target_sha256": "894f1e2e39a4d25f2f32c6615d8de2d0deb3dedc69c2ffd312c1f684e6cff9aa"
+    },
+    {
+      "image_id": 22892,
+      "source_sha256": "feafcf6539422208c296d7e15151a9bb0a19fb14db57d93a3ebf733a21fb7843",
+      "clean_sha256": "d654d86dc40f6152fd46b6cf9c7ce95e64a544cad610807e5f799ac801e60fcd",
+      "target_sha256": "82800ce0ff387192f5c4813b7a844827fb6caef4984a2f4694e0a6bd12bd0eba"
+    },
+    {
+      "image_id": 311303,
+      "source_sha256": "bce26964fc249081299c7ecfbfa59fedf79f5430a4f274472312d71b86a249c0",
+      "clean_sha256": "f1546a38260e4326dbffba903598bac24949225f33eda34a2adf25b0ff254ff9",
+      "target_sha256": "7f60df26da9a9836e19cbf7104f398223d5fa619b0168f354302371272291e0c"
+    },
+    {
+      "image_id": 286182,
+      "source_sha256": "916af45e543c1d1aac91807328a1d0437b28dcab1652fe89666cb43e8c188301",
+      "clean_sha256": "a7809094b2122c0cae196ef1865672aa9f71181bb523823347ae9c56297baebc",
+      "target_sha256": "195ac109ace545d1d840b4f4d023e47b285b48ff0c6bd7e11947fadca08bf686"
+    },
+    {
+      "image_id": 147415,
+      "source_sha256": "60c9ab0896a3e8fc69f0bf72fa951ee98b2e99d155688abb18eb631e63805bbb",
+      "clean_sha256": "f4e02ff01b2fe85781e27fabcb642d5209f45bb723c30e7c4cc5e6f6a3ee0b27",
+      "target_sha256": "910b2b817b8890baadcd6db6ef5c52f6f4830623772f039dd09fbb8aa40f1dc8"
+    },
+    {
+      "image_id": 404484,
+      "source_sha256": "3e1fd76af6b82f92fb57bcc74b4e84064574ef59148b7c09f00642e5a9138c81",
+      "clean_sha256": "3bacad5222861b2d0314f341410ee433705f391785f7292759ec48bae29e1240",
+      "target_sha256": "0750b73cc4c3198e824a090f9a5fc2291b0aad94eb279edcf6a767b9bdd3d684"
+    },
+    {
+      "image_id": 126110,
+      "source_sha256": "68f6289ad123cea10bf3111a6776409bf571d0b57a1453475debe54e1a36e961",
+      "clean_sha256": "773979d6a193ca8720a19742156c106b84f77485b62d3ff663814eb515fb12c9",
+      "target_sha256": "5ccca7ff6fe25b7d33ed235d75fbcf3f005d52b2b930148d011d50706b097df0"
+    },
+    {
+      "image_id": 340894,
+      "source_sha256": "3e3b877390b6f0cf1873444eae7912dea498ea6515ee60bd0a2fa6b7d5fc52fa",
+      "clean_sha256": "bfcc46cacc1b75488c1b0e7c53860d432adb95e0ee022cd323053dd629387afc",
+      "target_sha256": "e66e9b7f79332b214abd3f0358431714d6b21e0eb7791e266d202d66a66f8602"
+    },
+    {
+      "image_id": 371699,
+      "source_sha256": "1a36e9a72627f18a2b2fee51cbd757a8a73c62876895b5852fd870cd3799e3ea",
+      "clean_sha256": "57a2ae0d58f42e5d6985ba9cfaaaa7b73e4fe9903b4243f69250af1de2dbba51",
+      "target_sha256": "68daee9b485d89ae164e41a239f7703ac0f7de6d3f9ceed36e1968c6f3e7bf7f"
+    },
+    {
+      "image_id": 35279,
+      "source_sha256": "ad30a4335a65035ef96c5503151ea47370e6f66e65b70a44c26ed1c4d580df95",
+      "clean_sha256": "94716f8bab86772195b6eb29ed762b4b9179df26850583708da417696bd409b7",
+      "target_sha256": "4f8aefd5ca8d7fe64d8e750ef623c73eedc91958f5c0e8baf25f8b3204f072a3"
+    },
+    {
+      "image_id": 536073,
+      "source_sha256": "c54c9df2b0fab423131252c56b29c1e8269cc2f267d48fbc6c286d1a43f87b0c",
+      "clean_sha256": "3ddcc87c3a12af31aececc734fc62cbe102c2578c561f55f078060afbc130c4a",
+      "target_sha256": "c086f79a8151ff5d175a72396cdabdf65bbd791307e23d37df0b0d1bcd6fc987"
+    },
+    {
+      "image_id": 371677,
+      "source_sha256": "8db67d13aac1ef8f1a6c24fa7a542c794c4155343f0b9f8a9527dc4ffa9a405a",
+      "clean_sha256": "937057ef65f2136e030e771fbf34d003d1bdfd1c69c00cca40edb0058028f842",
+      "target_sha256": "3885fdc357fd1b608fa09157f423a5bd7e2ebfda5fa42a54e159071776c81536"
+    }
+  ],
+  "plan_sha256": "567fd673c4d9d020c5c346bc9dcb590d240f3ba2f63cb85330aabb75aed20c72"
+}

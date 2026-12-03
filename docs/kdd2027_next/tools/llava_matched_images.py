@@ -11,11 +11,10 @@ from llava_matched_pairs import ANNOTATIONS, EXPECTED, OUT
 from primary_ml_cka.baselines.protocol import freeze, sha
 
 
-def retrieve(record):
+def retrieve(record, *, root=OUT / "matched_images_v1"):
     iid, name, width, height = record
     if not re.fullmatch(r"[0-9]{12}\.jpg", name) or int(Path(name).stem) != iid:
         raise ValueError("Unexpected COCO image path")
-    root = OUT / "matched_images_v1"
     raw = root / name
     png = raw.with_suffix(".png")
     receipt = raw.with_suffix(".json")
