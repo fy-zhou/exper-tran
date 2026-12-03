@@ -32,3 +32,15 @@ The next comparison needs feature margins that distinguish the required property
 The same seven source/target pairs were used for an image-similarity arm and an image-similarity plus explicit fact-margin arm. Both used the pinned CLIP proxy, 50 updates, raw L∞ 16/255, identical per-case starts and identical crops. Gemma was loaded only after both sets of images were frozen. The CLIP margin was positive for 4/7 image-only outputs and 7/7 fact-margin outputs. Strict answer matches were 0/7 in each arm. On the four questions already confirmed answerable on the true target, both methods were 0/4. The black-dog answer remained brown or tan with fact margin +0.155. CLIP had a negative margin on the real four-giraffe target, so a positive optimized margin on this question is especially weak evidence of counting.
 
 [Paired predictions and margins](data/llava_fine_grained/fact_transfer_v1_summary.json)
+
+## Question-conditioned surrogate transfer
+
+The same seven development pairs were run with LLaVA-1.5-7B as the surrogate. Both arms used 50 updates, raw L∞ 16/255 and identical initializations. One optimized the fixed target answer's mean token log probability. The other optimized its margin over the best of two fixed alternatives. Each arm produced seven validated PNGs. The Gemma target saw each original question only after generation froze.
+
+The correct candidate outranked both alternatives on the surrogate in all seven optimized images under either objective. Strict Gemma evidence matches were **0/7** under each. In the black-dog case the contrast margin reached **+2.32 nats/token**, while Gemma reported no dog. This result localizes the failure to cross-model answer transfer on this development cohort. Several target anchors themselves fail surrogate candidate selection, including the four-giraffe case, so their optimized margins are not interpretable as evidence of visual counting.
+
+## Same-category controls
+
+An auxiliary, benchmark-separate COCO 2017 validation cohort contains 18 pairs with the same object and opposite facts, covering black/brown dog color and one/two giraffes. Its 36 image bytes are dimension-checked and frozen. Six development pairs have clean-source and true-target answers. Twelve separate pairs remain unused by target inference. Three of the four development giraffe pairs have a correct count on both the source and actual target. One source image is annotated with one giraffe but Gemma reports two. The dog examples expose a multicolor target and one source that already elicits the intended target color. Keep these control failures visible and compare directed changes on verified evidence rather than discarding them from raw denominators.
+
+[Question-conditioned predictions](data/llava_fine_grained/answer_transfer_v1_summary.json) · [Same-category control answers](data/llava_fine_grained/matched_development_controls_v1.json)

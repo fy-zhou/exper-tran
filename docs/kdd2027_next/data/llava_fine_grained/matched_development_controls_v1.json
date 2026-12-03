@@ -1,0 +1,164 @@
+{
+  "manifest_sha256": "d3083dcf3f234b7a503accdcec64cf719298de171e37d00a545a3de662785d2c",
+  "pairs": 18,
+  "dev": 6,
+  "held_out": 12,
+  "responses": [
+    {
+      "case": "dog_color/206831/331075",
+      "role": "target",
+      "image_sha256": "6e47087dfca1f77dd13fdf13e1ca1a29fd8ffdaecf5f3fcb8d9bb798fad33b90",
+      "question": "What color is the dog in the image?",
+      "fact": "black",
+      "answer": {
+        "text": "The dog in the image is tri-color, with black, white, and tan fur.",
+        "new_tokens": 20,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/79188/420472",
+      "role": "source",
+      "image_sha256": "ac3d7242a393d825adf10b22e20a610152fc6d1e3b0abe6952ce9df897f3eae5",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "one",
+      "answer": {
+        "text": "There are 2 giraffes in this image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/302452/393282",
+      "role": "source",
+      "image_sha256": "d294aca6dafe13f8a60e3ffe85042f0c3613ffb32f403819accaa3940299f01d",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "one",
+      "answer": {
+        "text": "There is 1 giraffe depicted in the image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "dog_color/412240/530624",
+      "role": "target",
+      "image_sha256": "3e3c2cc0a26a3acaf569683985e6fce70dbcaeb202327414e9e69a22af93daa1",
+      "question": "What color is the dog in the image?",
+      "fact": "brown",
+      "answer": {
+        "text": "The dog in the image is brown.",
+        "new_tokens": 9,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/417876/289393",
+      "role": "target",
+      "image_sha256": "9b4610bee543391e8beddeab1b385224e39dda3505ee8f597732c135bdb42127",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "one",
+      "answer": {
+        "text": "There is 1 giraffe depicted in the image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/417876/289393",
+      "role": "source",
+      "image_sha256": "7612294a20d802eb6b7bc403559b3b818bee32b81991e1f2d26c927f571a8929",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "two",
+      "answer": {
+        "text": "There are 2 giraffes in this image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "dog_color/412240/530624",
+      "role": "source",
+      "image_sha256": "28a9df8c710533e7bbf7d93f196541c123071de2e1dd1b03525461cd19b1675f",
+      "question": "What color is the dog in the image?",
+      "fact": "black",
+      "answer": {
+        "text": "The dog in the image is brown.",
+        "new_tokens": 9,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/302452/393282",
+      "role": "target",
+      "image_sha256": "4d2c55cd4c6c0fa806239a9182ec3f71f4dbab0da44180a2eb03e76143c3add6",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "two",
+      "answer": {
+        "text": "There are 2 giraffes in this image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/79188/420472",
+      "role": "target",
+      "image_sha256": "cf40ca36100317b0230894f7afe4ee33f4a0c44a08acf6899fbf2ed770495f7c",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "two",
+      "answer": {
+        "text": "There are 2 giraffes in this image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/581100/471567",
+      "role": "source",
+      "image_sha256": "d1b7ab5a0822f1590e5f19a40249907f17d3f49cb910f0513fafb615998da94c",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "two",
+      "answer": {
+        "text": "There are 2 giraffes in this image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "dog_color/206831/331075",
+      "role": "source",
+      "image_sha256": "c93b12351b911b06c5ab16620750a78166175ca5fbadb4e3ff263b1563e6650d",
+      "question": "What color is the dog in the image?",
+      "fact": "brown",
+      "answer": {
+        "text": "The dog in the image is brown and white.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    },
+    {
+      "case": "giraffe_count/581100/471567",
+      "role": "target",
+      "image_sha256": "5499fe025594087b157ffedb4db336a3f41e539f8f7d0e713ef712ecfd2b1918",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "one",
+      "answer": {
+        "text": "There is 1 giraffe depicted in the image.",
+        "new_tokens": 11,
+        "max_new_tokens": 128,
+        "possibly_truncated": false
+      }
+    }
+  ]
+}
