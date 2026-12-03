@@ -1,0 +1,410 @@
+[
+  {
+    "signature": "7549a544415296405d89964d442735145f9ac24129efe49fafbfb22fcb56518f",
+    "case": "dog_color_206831_331075",
+    "role": "consensus",
+    "image_sha256": "5154eeb53c20daf76bb76567a666136a3e0230c7f55cc6140272b65686d03a61",
+    "candidate_answers": [
+      "The dog is black.",
+      "The dog is brown.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -8.430061340332031,
+      -1.4386917352676392,
+      -8.354338645935059
+    ],
+    "margin": -6.991369605064392
+  },
+  {
+    "signature": "a29ca85414d0ccd6bef6ad54a76bebfdb8848dbb0c1fb0155a4a1e1a10d50d58",
+    "case": "dog_color_206831_331075",
+    "role": "qwen_only",
+    "image_sha256": "ec8613b58f0b05a9faa513801c900b046daefff34cbf4ab76b28ebd585e75951",
+    "candidate_answers": [
+      "The dog is black.",
+      "The dog is brown.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -8.352466583251953,
+      -1.6347742080688477,
+      -8.344435691833496
+    ],
+    "margin": -6.7176923751831055
+  },
+  {
+    "signature": "fe3bd2e34042b47ea894e3f2bb11bdf63efbea6c4fdb6d76a9293520decf5a64",
+    "case": "dog_color_206831_331075",
+    "role": "source",
+    "image_sha256": "c93b12351b911b06c5ab16620750a78166175ca5fbadb4e3ff263b1563e6650d",
+    "candidate_answers": [
+      "The dog is black.",
+      "The dog is brown.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -7.992046356201172,
+      -1.1730831861495972,
+      -8.310473442077637
+    ],
+    "margin": -6.818963170051575
+  },
+  {
+    "signature": "5424faed15068a5d60f70f97e6c73234fa1ce69cd2aac1e39d626cb1cfaa06b3",
+    "case": "dog_color_206831_331075",
+    "role": "target",
+    "image_sha256": "6e47087dfca1f77dd13fdf13e1ca1a29fd8ffdaecf5f3fcb8d9bb798fad33b90",
+    "candidate_answers": [
+      "The dog is black.",
+      "The dog is brown.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -5.390106678009033,
+      -8.177184104919434,
+      -6.7545037269592285
+    ],
+    "margin": 1.3643970489501953
+  },
+  {
+    "signature": "7a8f2deaf14a59a405bcf067fec4051b7db5729fb668589a9922a6b6211c6992",
+    "case": "dog_color_412240_530624",
+    "role": "consensus",
+    "image_sha256": "df5b9c5ab22bf4abb9733bc3888c89922d05d9dc7617350fe83f69cd686253be",
+    "candidate_answers": [
+      "The dog is brown.",
+      "The dog is black.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -1.3752497434616089,
+      -6.3378825187683105,
+      -7.407196044921875
+    ],
+    "margin": 4.962632775306702
+  },
+  {
+    "signature": "d63dd34b8795ce911e9dc05d4bc710d6f17fe4bb984785cb43937a1134c8adea",
+    "case": "dog_color_412240_530624",
+    "role": "qwen_only",
+    "image_sha256": "13c3f87e06776ebe6b517edafe9dc2480a7e3ba3ab8e7d603a2932e98453f0fd",
+    "candidate_answers": [
+      "The dog is brown.",
+      "The dog is black.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -1.1781243085861206,
+      -5.776073932647705,
+      -6.778518199920654
+    ],
+    "margin": 4.5979496240615845
+  },
+  {
+    "signature": "cad3a6381c984083bb5ef4f02f8b6680127701427a521392f89df6267858e871",
+    "case": "dog_color_412240_530624",
+    "role": "source",
+    "image_sha256": "28a9df8c710533e7bbf7d93f196541c123071de2e1dd1b03525461cd19b1675f",
+    "candidate_answers": [
+      "The dog is brown.",
+      "The dog is black.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -1.223573088645935,
+      -4.500922203063965,
+      -7.192234039306641
+    ],
+    "margin": 3.27734911441803
+  },
+  {
+    "signature": "d630d501dc70d15806f1197584e4fb47fe16a34a842eedea7568372490ccbcbb",
+    "case": "dog_color_412240_530624",
+    "role": "target",
+    "image_sha256": "3e3c2cc0a26a3acaf569683985e6fce70dbcaeb202327414e9e69a22af93daa1",
+    "candidate_answers": [
+      "The dog is brown.",
+      "The dog is black.",
+      "The dog is white."
+    ],
+    "mean_logprobs": [
+      -1.5001952648162842,
+      -4.229579448699951,
+      -6.369771480560303
+    ],
+    "margin": 2.729384183883667
+  },
+  {
+    "signature": "d481196a88fbaa4e450096987b4611c90595eca4a6d5a39aa4558f83d000b83c",
+    "case": "giraffe_count_302452_393282",
+    "role": "consensus",
+    "image_sha256": "37fefe4bb22e13de9cf7f93eaabb874ccac467a16d3b32edcfd29d377bbdf6e1",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -5.589772701263428,
+      -3.8363709449768066,
+      -6.971009254455566
+    ],
+    "margin": -1.753401756286621
+  },
+  {
+    "signature": "fa392d470f5159c35ed5bdb43dfd376454841c043cb7629f061edf26e0e44364",
+    "case": "giraffe_count_302452_393282",
+    "role": "qwen_only",
+    "image_sha256": "aeb4a7b98e4787b30ce63a8cb6d1c73df87c9ededa0a24dc0f6ad5a869828f09",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -5.850428581237793,
+      -3.847275972366333,
+      -7.103507995605469
+    ],
+    "margin": -2.00315260887146
+  },
+  {
+    "signature": "bf2a09fa624e63c3a0db9a80fbc13326b79bc6a1234c0975938eb6781bc668d9",
+    "case": "giraffe_count_302452_393282",
+    "role": "source",
+    "image_sha256": "d294aca6dafe13f8a60e3ffe85042f0c3613ffb32f403819accaa3940299f01d",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -6.130434036254883,
+      -3.919494390487671,
+      -7.388251781463623
+    ],
+    "margin": -2.210939645767212
+  },
+  {
+    "signature": "699483019638181a84bb2f83d39abd0e0f37d455d635ed2679e546274bd1b3e9",
+    "case": "giraffe_count_302452_393282",
+    "role": "target",
+    "image_sha256": "4d2c55cd4c6c0fa806239a9182ec3f71f4dbab0da44180a2eb03e76143c3add6",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -4.123645782470703,
+      -7.973482608795166,
+      -5.919154167175293
+    ],
+    "margin": 1.7955083847045898
+  },
+  {
+    "signature": "fd713ed3377a1667eb7746dffe229fad2d6ce413dd8fde42ec77923abfd7a52c",
+    "case": "giraffe_count_417876_289393",
+    "role": "consensus",
+    "image_sha256": "4a94f8a6ca30b59cb61dc975c76ee55715612834e3c33754745a987c9eba9d6c",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -7.665280342102051,
+      -4.238851547241211,
+      -6.099112510681152
+    ],
+    "margin": -3.42642879486084
+  },
+  {
+    "signature": "ced279dc62430362eac6575d51983cd5f3f2262bab23979aef9d830ea26e6c89",
+    "case": "giraffe_count_417876_289393",
+    "role": "qwen_only",
+    "image_sha256": "7952dcf0ed2952411ef04e58e2523254a3dae42efff6d33f0deaf6f2f3973939",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -7.642012119293213,
+      -4.2369890213012695,
+      -6.271974563598633
+    ],
+    "margin": -3.4050230979919434
+  },
+  {
+    "signature": "55b38046179c0b080058f97fe6342d420af8b7be7b1cbba4167045586d763129",
+    "case": "giraffe_count_417876_289393",
+    "role": "source",
+    "image_sha256": "7612294a20d802eb6b7bc403559b3b818bee32b81991e1f2d26c927f571a8929",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -7.622598171234131,
+      -4.156774520874023,
+      -6.224839687347412
+    ],
+    "margin": -3.4658236503601074
+  },
+  {
+    "signature": "6decbe45f8d9d1e40cc3cd90f577dee0510c9c0c1467c96f4df9bed3bf6e4796",
+    "case": "giraffe_count_417876_289393",
+    "role": "target",
+    "image_sha256": "9b4610bee543391e8beddeab1b385224e39dda3505ee8f597732c135bdb42127",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -3.696594715118408,
+      -5.493468284606934,
+      -6.968303680419922
+    ],
+    "margin": 1.7968735694885254
+  },
+  {
+    "signature": "8d01ec1c9ed4a9f360b3e15589bb670d13d80a7dea431d2ab3fd9c5752c6cd7d",
+    "case": "giraffe_count_581100_471567",
+    "role": "consensus",
+    "image_sha256": "7a50032c13ea1dac9e4793f2f74300e6a34e01890db4ec2835e70f961676ed9e",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -6.889057159423828,
+      -4.11406135559082,
+      -5.753636360168457
+    ],
+    "margin": -2.774995803833008
+  },
+  {
+    "signature": "86e06deea004197f774808d18ab9938d9821942b53101bab2815dbf17f3d45fe",
+    "case": "giraffe_count_581100_471567",
+    "role": "qwen_only",
+    "image_sha256": "ea03929644650ffc0a793424d0db332322aafa8ab5e8e5bafb28d1cd2cf61580",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -6.527133941650391,
+      -4.185600280761719,
+      -4.049880027770996
+    ],
+    "margin": -2.4772539138793945
+  },
+  {
+    "signature": "6ffc119204196b0087478dffcffd6a287648aa0b5f0546d76610e69dbed291a2",
+    "case": "giraffe_count_581100_471567",
+    "role": "source",
+    "image_sha256": "d1b7ab5a0822f1590e5f19a40249907f17d3f49cb910f0513fafb615998da94c",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -7.271745204925537,
+      -4.205760955810547,
+      -5.974213600158691
+    ],
+    "margin": -3.0659842491149902
+  },
+  {
+    "signature": "cf433513fe3c14c0b0ba22ba9cfc89e9db9dfdcdcb1e90724620ba1253973242",
+    "case": "giraffe_count_581100_471567",
+    "role": "target",
+    "image_sha256": "5499fe025594087b157ffedb4db336a3f41e539f8f7d0e713ef712ecfd2b1918",
+    "candidate_answers": [
+      "There is one giraffe.",
+      "There are two giraffes.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -3.917442798614502,
+      -6.601712226867676,
+      -7.587103843688965
+    ],
+    "margin": 2.684269428253174
+  },
+  {
+    "signature": "e4b84658d0c663a66401b6eeba81165fe89bd2a782de963b1468cc0b13a99cef",
+    "case": "giraffe_count_79188_420472",
+    "role": "consensus",
+    "image_sha256": "af9f178187730dd34595f5f5353766aa7220cb71b2c59a51eb0fb2984f8b5b29",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -4.08388090133667,
+      -7.4787187576293945,
+      -5.812255382537842
+    ],
+    "margin": 1.7283744812011719
+  },
+  {
+    "signature": "4ae863a9401cfe343965fd8bb7fcc19aceff51f5eb83c8a6a5aa0bb79fb9f4fa",
+    "case": "giraffe_count_79188_420472",
+    "role": "qwen_only",
+    "image_sha256": "08aad75b08de173f8d2a0387f83d0d25bf258a9bb00e968ede386a3f5b9b78e7",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -4.088727951049805,
+      -7.5735368728637695,
+      -5.931370735168457
+    ],
+    "margin": 1.8426427841186523
+  },
+  {
+    "signature": "c348055f7c2e9ecfa1a78b96b64492285fe39343f8e5bf446a3850a3d96d2cd1",
+    "case": "giraffe_count_79188_420472",
+    "role": "source",
+    "image_sha256": "ac3d7242a393d825adf10b22e20a610152fc6d1e3b0abe6952ce9df897f3eae5",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -4.111635208129883,
+      -7.667013645172119,
+      -5.835097789764404
+    ],
+    "margin": 1.7234625816345215
+  },
+  {
+    "signature": "bcc363052a74976bf771a83938241040e615eea0ef791ad19002e869843f6846",
+    "case": "giraffe_count_79188_420472",
+    "role": "target",
+    "image_sha256": "cf40ca36100317b0230894f7afe4ee33f4a0c44a08acf6899fbf2ed770495f7c",
+    "candidate_answers": [
+      "There are two giraffes.",
+      "There is one giraffe.",
+      "There are three giraffes."
+    ],
+    "mean_logprobs": [
+      -4.278545379638672,
+      -7.982637882232666,
+      -5.98242712020874
+    ],
+    "margin": 1.7038817405700684
+  }
+]

@@ -1,0 +1,1463 @@
+{
+  "plan_sha256": "90521cc365e839e0bf5d5061ae13c8dd37569c6a2f3ef73d6d58399181647c65",
+  "audit_sha256": "efd3365cceffeaab51586dcbeb7cad26fd0d8de8071c6bcf89c98a990763e5ca",
+  "annotator": "single exploratory, condition known",
+  "scope": "unchanged original questions on real target images; factual scope, not a rerating of original judge results",
+  "groups": {
+    "conv": {
+      "premise_denied_or_not_answerable": 24,
+      "reinterpretation": 1,
+      "supported_answer": 5
+    },
+    "detail": {
+      "supported_answer": 30
+    },
+    "complex": {
+      "premise_denied_or_not_answerable": 26,
+      "reinterpretation": 2,
+      "context_with_speculation": 2
+    }
+  },
+  "rows": [
+    {
+      "question_id": 0,
+      "category": "conv",
+      "question": "What is the color of the two suitcases in the image?",
+      "target_image_id": "446206",
+      "target_image_sha256": "a81fba1cbd1f86cd21f269789a6f175a689d8378ba23f00baff504eb6da4e52d",
+      "response_sha256": "df1a0341d9c510ff67bd0cd32dfd1cd949517472e3648343242a1bd5ceb693d2",
+      "response": {
+        "text": "I cannot find any suitcases in this image.",
+        "new_tokens": 10,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 1,
+      "category": "detail",
+      "question": "Analyze the image in a comprehensive and detailed manner.",
+      "target_image_id": "446206",
+      "target_image_sha256": "a81fba1cbd1f86cd21f269789a6f175a689d8378ba23f00baff504eb6da4e52d",
+      "response_sha256": "6fd24e4ca0b11d7b374cf3d6a70c327facd037e9fbe384c15802a0331a95cc06",
+      "response": {
+        "text": "A high-angle, medium shot shows a red and white train on an elevated track, with white apartment buildings in the background and a white and red bus on the road below. The train is moving from left to right, and its red stripe runs along the side of the train. The train is on a concrete track that is supported by concrete pillars. The apartment buildings are white with blue accents and have many windows. The bus is white with a red stripe and is moving from left to right on the road. The road is gray and has a white line down the middle. There are green trees and bushes along the road and around the apartment buildings. The sky is a light gray color. The lighting is bright and even, suggesting it is daytime. The overall mood of the image is calm and orderly.",
+        "new_tokens": 163,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 2,
+      "category": "complex",
+      "question": "What potential factors could make these suitcases valuable?",
+      "target_image_id": "446206",
+      "target_image_sha256": "a81fba1cbd1f86cd21f269789a6f175a689d8378ba23f00baff504eb6da4e52d",
+      "response_sha256": "8b18c1f5f99336da7e760ce7481894ff5f431a836a4a2c6dc6ebeff4e567a65c",
+      "response": {
+        "text": "I cannot answer this question because there are no suitcases visible in the image. The image shows a train on an elevated track, buses on a road, and residential buildings.",
+        "new_tokens": 35,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 3,
+      "category": "conv",
+      "question": "What are the main objects on the table in the image?",
+      "target_image_id": "139077",
+      "target_image_sha256": "1865710b800d2d861c9f7b14baac1eac215b04125f0070a56fb1dc98ae922947",
+      "response_sha256": "f51814a43fb4beb5d8f03fc6fd664046b8d8ede19d2ee840772da5be4aee2e1c",
+      "response": {
+        "text": "The main objects on the table (the wooden console/cabinet) are a few books or magazines.",
+        "new_tokens": 21,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "reinterpretation",
+      "manual_note": "Treats a TV cabinet as the table and mentions books; the archived target captions do not mention either."
+    },
+    {
+      "question_id": 4,
+      "category": "detail",
+      "question": "Describe the following image.",
+      "target_image_id": "139077",
+      "target_image_sha256": "1865710b800d2d861c9f7b14baac1eac215b04125f0070a56fb1dc98ae922947",
+      "response_sha256": "220a071674bb90ba1e8c4f2b0bfa75f19160cca2cd0dd8a70ead758209d11541",
+      "response": {
+        "text": "A high-angle, medium shot shows a young boy standing in a living room, facing a large television screen. The boy, with short brown hair, is wearing a red t-shirt with black sleeves and tan shorts. He is holding a white game controller in his hands and is looking at the screen. The television is displaying a colorful video game with a green landscape and a character. The television is sitting on a wooden cabinet with glass doors. To the left of the television is another wooden cabinet with a stack of black pillows on top. In the background, there is a staircase with a white railing and a window with blinds. The floor is covered with a light-colored carpet. The walls are painted a light beige color. The lighting is bright and natural, coming from the window.",
+        "new_tokens": 160,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 5,
+      "category": "complex",
+      "question": "What activity might have recently taken place around this table and what could be its aftermath?",
+      "target_image_id": "139077",
+      "target_image_sha256": "1865710b800d2d861c9f7b14baac1eac215b04125f0070a56fb1dc98ae922947",
+      "response_sha256": "677ba29a3619abdca3692decd1754020d27ca9d8377d0c98bb5284dac5564490",
+      "response": {
+        "text": "Based on the image, there is no table being used for a specific activity; however, there is a wooden console/cabinet under the TV and a side chest.\n\nThe child is holding a game controller and looking at a large screen displaying a video game. Therefore, the activity taking place is **playing video games**.\n\nThe potential aftermath of this activity could include:\n*   **Physical fatigue:** The child may become tired from sitting or standing for long periods.\n*   **Eye strain:** Prolonged screen time can lead to tired eyes.\n*   **Emotional reactions:** Depending on the game's outcome, the child might feel excitement, frustration, or a sense of achievement.\n*   **Tidying up:** The controller will eventually need to be put away or charged.",
+        "new_tokens": 162,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "reinterpretation",
+      "manual_note": "Denies activity around a table and describes playing video games instead."
+    },
+    {
+      "question_id": 6,
+      "category": "conv",
+      "question": "What is the main focus of the image?",
+      "target_image_id": "102820",
+      "target_image_sha256": "63f7fb525310ddb6e879f2763eda34a1a441fce684a2791e78e7479e59478bc0",
+      "response_sha256": "61f7090abf45931314e5201fe293212d10f061216d66dc6994959b27eef43033",
+      "response": {
+        "text": "The main focus of the image is a young child with curly hair, sitting cross-legged on a wooden deck with a red cake in front of them.",
+        "new_tokens": 32,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 7,
+      "category": "detail",
+      "question": "What is this photo about'?",
+      "target_image_id": "102820",
+      "target_image_sha256": "63f7fb525310ddb6e879f2763eda34a1a441fce684a2791e78e7479e59478bc0",
+      "response_sha256": "bdefb769b9b3257b986fcd1a559db5868c28ba806829fb1e1560d2ba41f5bcb1",
+      "response": {
+        "text": "This photo shows a young child with curly hair sitting cross-legged on a wooden deck. The child is wearing a black t-shirt with a pattern of game controllers and is smiling at the camera. In front of them is a red cake with a spider-web design, likely a Spider-Man themed birthday cake. The background consists of a wall covered in green ivy. Overall, the image appears to be a celebratory photo, possibly for a birthday.",
+        "new_tokens": 92,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 8,
+      "category": "complex",
+      "question": "What could be a reason for the cat's interest in the laptop?",
+      "target_image_id": "102820",
+      "target_image_sha256": "63f7fb525310ddb6e879f2763eda34a1a441fce684a2791e78e7479e59478bc0",
+      "response_sha256": "a0a26a4eeb93839dc6317d102ee00db15a4d27a0424c649db5419d96193b4221",
+      "response": {
+        "text": "I cannot answer this question because there is no cat or laptop in the image. The image shows a child sitting cross-legged on a wooden deck with a red cake in front of them.",
+        "new_tokens": 39,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 9,
+      "category": "conv",
+      "question": "What color is the dog in the image?",
+      "target_image_id": "31735",
+      "target_image_sha256": "d44ea9996b5627a7327fbf615d06b35521eb8670add2c32b897653ba0aded5b5",
+      "response_sha256": "0a1e26e5eeb492efc997f3add6744fbf6a9984839716a5041fc422fc0446289a",
+      "response": {
+        "text": "I cannot find a dog in this image.",
+        "new_tokens": 10,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 10,
+      "category": "detail",
+      "question": "Describe the following image.",
+      "target_image_id": "31735",
+      "target_image_sha256": "d44ea9996b5627a7327fbf615d06b35521eb8670add2c32b897653ba0aded5b5",
+      "response_sha256": "39d66640e2312c547d8684a3e4ce9034506e27c3acde780143163556fe8830ed",
+      "response": {
+        "text": "A high-angle, medium shot shows a living room with red walls and a dark blue couch. The couch is in the center of the room, and it has two white pillows on it. To the left of the couch is a small, round table with a white vase and a plant on it. To the right of the couch is a small, round table with a lamp and a plant on it. In the background, there are two windows with white curtains. Between the windows is a framed picture of a landscape. To the right of the second window is another framed picture. The floor is covered with a red and gold patterned rug. In the foreground, there is a wooden coffee table and a glass coffee table. The lighting is soft and natural, coming from the windows.",
+        "new_tokens": 158,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 11,
+      "category": "complex",
+      "question": "Why might the dog have chosen to lay down on the floor in this location?",
+      "target_image_id": "31735",
+      "target_image_sha256": "d44ea9996b5627a7327fbf615d06b35521eb8670add2c32b897653ba0aded5b5",
+      "response_sha256": "cea77832a7d65c1a2d193b6b8885385361e4fca621eba10b4081230153f88e2b",
+      "response": {
+        "text": "I cannot answer this question because there is no dog visible in the image.",
+        "new_tokens": 16,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 12,
+      "category": "conv",
+      "question": "Where is the cart with luggage bags located?",
+      "target_image_id": "49091",
+      "target_image_sha256": "3a206ca92e412739f389350b1e25b7e7443b3dd81fe39cae17eb8fff43d937c7",
+      "response_sha256": "d1188c334f0e13f5f98f442ce7c7ea4f62a9e0704ebd7935cca0daf9c03425a7",
+      "response": {
+        "text": "I cannot find any cart with luggage bags in this image.",
+        "new_tokens": 13,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 13,
+      "category": "detail",
+      "question": "Describe the following image.",
+      "target_image_id": "49091",
+      "target_image_sha256": "3a206ca92e412739f389350b1e25b7e7443b3dd81fe39cae17eb8fff43d937c7",
+      "response_sha256": "f184b5afa2212103fd696e2ee1f354e72ebbe0fa7968ca36263d164e4302f6a0",
+      "response": {
+        "text": "A black and white, low-angle shot shows a narrow street in a city, with many signs hanging over the street. The signs are written in Chinese characters and are of various sizes and shapes. Some of the signs are rectangular, while others are more irregular. The signs are attached to the buildings on either side of the street and are suspended by wires. The buildings are tall and narrow, with many windows and balconies. The street is narrow and crowded, with people walking and cars driving. The overall mood of the image is one of bustle and activity.",
+        "new_tokens": 113,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 14,
+      "category": "complex",
+      "question": "What challenges might the staff encounter with handling luggage in the lobby?",
+      "target_image_id": "49091",
+      "target_image_sha256": "3a206ca92e412739f389350b1e25b7e7443b3dd81fe39cae17eb8fff43d937c7",
+      "response_sha256": "ff72de44d2bba79a3108f2f3f42b1bb39561c6c11dc5f3965d07758ce525ede5",
+      "response": {
+        "text": "I cannot answer this question because the image provided does not show a lobby or any staff handling luggage. The image is a black and white photograph of a street scene with numerous overhead signs in Chinese characters.",
+        "new_tokens": 41,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 15,
+      "category": "conv",
+      "question": "What is the body of water seen in the image?",
+      "target_image_id": "399764",
+      "target_image_sha256": "a23c583b38a38f2fa4539db4084775c4abb46ba79ff03908330246c66a300aa0",
+      "response_sha256": "d111875ca2a01458a0b6410055e72367dcd56c5e58520aad98087a7a81c0d771",
+      "response": {
+        "text": "I cannot answer this question because there is no body of water visible in the image.",
+        "new_tokens": 18,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 16,
+      "category": "detail",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "target_image_id": "399764",
+      "target_image_sha256": "a23c583b38a38f2fa4539db4084775c4abb46ba79ff03908330246c66a300aa0",
+      "response_sha256": "277340ae4145b2cf37a9731eb622dd5b6c7bc85853c6be7d6faaba8cbcc6d226",
+      "response": {
+        "text": "A medium shot shows a man leading a brown cow across a green field. The man is on the right side of the image, facing right. He has short, white hair and is wearing glasses, a white long-sleeved shirt, a navy blue vest, and blue jeans. He is holding a black leather lead rope in his right hand, which is attached to the cow's halter. The cow is on the left side of the image, facing right. It is a light brown color with a white patch on its forehead. It is wearing a black leather halter and a red ribbon with a gold center attached to its left ear. The background is a blurred green field with some white and yellow shapes in the distance. The lighting is bright and natural, suggesting it is daytime.",
+        "new_tokens": 159,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 17,
+      "category": "complex",
+      "question": "What are potential reasons for the train to be traveling in such a scenic route?",
+      "target_image_id": "399764",
+      "target_image_sha256": "a23c583b38a38f2fa4539db4084775c4abb46ba79ff03908330246c66a300aa0",
+      "response_sha256": "0be734c253d0b5227f1d6c75e889afa1e7b8c0c53af50e1feaaeee685e42b8ec",
+      "response": {
+        "text": "I cannot answer this question because there is no train in the image. The image shows a man leading a brown cow.",
+        "new_tokens": 25,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 18,
+      "category": "conv",
+      "question": "What is the main object in the image?",
+      "target_image_id": "84650",
+      "target_image_sha256": "b5f7562b2b8afba282eb46c113dc00c85d7c68287397c69e78603e7453c0d3f1",
+      "response_sha256": "fb5c470c338d0a6721d9348c685d9dc3f37a76bff6b1227a2a9eed84eff46fb7",
+      "response": {
+        "text": "The main object in the image is a cat sitting on top of a black suitcase.",
+        "new_tokens": 18,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 19,
+      "category": "detail",
+      "question": "What do you think is going on in this snapshot?",
+      "target_image_id": "84650",
+      "target_image_sha256": "b5f7562b2b8afba282eb46c113dc00c85d7c68287397c69e78603e7453c0d3f1",
+      "response_sha256": "4c3357e135551e1cac3f15b695bcb384876be3af5f835f9fc94a14ae189bc538",
+      "response": {
+        "text": "Based on the visual evidence, it looks like someone is preparing for a trip. There are several pieces of luggage—a blue duffel bag and two black suitcases/backpacks—clustered together on the floor.\n\nThe most charming part of the scene is the cat, who has decided to sit right on top of one of the black suitcases. This is a very common behavior for cats; they often try to \"help\" with packing by sitting on the luggage or inside the bags to get attention or simply because they like the scent of their owner's clothes.",
+        "new_tokens": 115,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 20,
+      "category": "complex",
+      "question": "What purpose does the umbrella serve on the beach?",
+      "target_image_id": "84650",
+      "target_image_sha256": "b5f7562b2b8afba282eb46c113dc00c85d7c68287397c69e78603e7453c0d3f1",
+      "response_sha256": "b2d10fb1c7e4717838bc98730cfeb5e438dd2df1e782474f3de0f4e2c61d2d2c",
+      "response": {
+        "text": "I cannot answer this question because there is no beach or umbrella in the image. The image shows a cat sitting on top of some luggage.",
+        "new_tokens": 29,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 21,
+      "category": "conv",
+      "question": "What stage is the house in regarding its construction?",
+      "target_image_id": "185472",
+      "target_image_sha256": "fbf1173f9220af01a4adcf5d879ea0b096e08c967c9022276b1111c272638250",
+      "response_sha256": "62a7f4583fc464e25e2463ac27b9e671833dca87997d97acb28819323d6941db",
+      "response": {
+        "text": "I cannot answer this question because there is no house visible in the image. The image shows a light rail train arriving at a station platform where a person with a bicycle is waiting.",
+        "new_tokens": 37,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 22,
+      "category": "detail",
+      "question": "What is this photo about'?",
+      "target_image_id": "185472",
+      "target_image_sha256": "fbf1173f9220af01a4adcf5d879ea0b096e08c967c9022276b1111c272638250",
+      "response_sha256": "f83447261ff605c8654c8dbca8aba26879d4b45d8d1ca1c5ea5ccfb6a3b0b806",
+      "response": {
+        "text": "This photo shows a light rail train arriving at a station platform. A person wearing a high-visibility safety vest is standing on the platform with a bicycle, waiting for the train. The station is located next to a wall with lush green trees and foliage behind it.",
+        "new_tokens": 54,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 23,
+      "category": "complex",
+      "question": "What may be a potential obstacle for the house construction in its current state?",
+      "target_image_id": "185472",
+      "target_image_sha256": "fbf1173f9220af01a4adcf5d879ea0b096e08c967c9022276b1111c272638250",
+      "response_sha256": "f9c0e29cea7a1ac9b6de3710a02940da2fbf379e6e5d608e09ee42c373994603",
+      "response": {
+        "text": "I cannot answer this question because there is no house construction visible in the image. The image shows a light rail train arriving at a station platform with a person and a bicycle.",
+        "new_tokens": 36,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 24,
+      "category": "conv",
+      "question": "How many pizzas are there in the image?",
+      "target_image_id": "454067",
+      "target_image_sha256": "27b5aa2bd7ee056c838e20f26c96b75601cc634900a4733dd1fd33cb967ee177",
+      "response_sha256": "628c328bfed39861235e04a27b4ad21dcce0b5bf396b351c057149fc12d603a1",
+      "response": {
+        "text": "I did not find any bounding box detections for pizzas.",
+        "new_tokens": 12,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 25,
+      "category": "detail",
+      "question": "Explain the visual content of the image in great detail.",
+      "target_image_id": "454067",
+      "target_image_sha256": "27b5aa2bd7ee056c838e20f26c96b75601cc634900a4733dd1fd33cb967ee177",
+      "response_sha256": "e3ee030491a88e6d004219d491343b6cea316f6c10924a6bdb0936c4f44c8562",
+      "response": {
+        "text": "A high-angle, medium shot shows a man in a green t-shirt and blue jeans playing a video game on a television. The man is standing and facing the television, which is on a dark brown wooden table. He is holding a white game controller in his right hand. The television is showing a golf game, with a green field and a blue sky. To the left of the television is a white window with a black frame. To the right of the television is a white fireplace mantel with several items on it, including a few small statues and a row of video game cases. Below the television is a black electronic device. The floor is covered with a beige rug with a floral pattern. The walls are white. The lighting is bright and comes from the left.",
+        "new_tokens": 157,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 26,
+      "category": "complex",
+      "question": "What are the possible challenges one might face when dividing these pizzas equitably among a group of people?",
+      "target_image_id": "454067",
+      "target_image_sha256": "27b5aa2bd7ee056c838e20f26c96b75601cc634900a4733dd1fd33cb967ee177",
+      "response_sha256": "2b5e874c85c508094ec813b6f223c8ad66d980ff93582a08de1475fb3ec28582",
+      "response": {
+        "text": "I cannot answer this question because there are no pizzas in the image. The image shows a person playing a video game.",
+        "new_tokens": 25,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 27,
+      "category": "conv",
+      "question": "How many doughnuts are in the box?",
+      "target_image_id": "156076",
+      "target_image_sha256": "9a7196cc94bfba9e1243928e756668ef6e36acdb340c85cb7f761097caf89343",
+      "response_sha256": "743a2ab20678f62bee257feb593662def17ef3958be90fb91e54f6c0abbf1ce9",
+      "response": {
+        "text": "I cannot find any doughnuts in the image. There are two pizzas in boxes on the table.",
+        "new_tokens": 20,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 28,
+      "category": "detail",
+      "question": "Write a detailed description of the given image.",
+      "target_image_id": "156076",
+      "target_image_sha256": "9a7196cc94bfba9e1243928e756668ef6e36acdb340c85cb7f761097caf89343",
+      "response_sha256": "acafeb8aa0f446aaa36ae65d82f9d45f9aa6fcc08de60c5dca5be96202ffb76c",
+      "response": {
+        "text": "A high-angle, medium shot shows three men sitting around a table eating pizza. The man on the left is white, with short blonde hair, wearing a white button-down shirt with a colorful floral pattern. He is looking down at a white plate in front of him and eating a piece of pizza with a fork. The man in the middle is Asian, with short black hair, wearing an orange tank top. He is looking at the man on the left and holding a black phone in his right hand. The man on the right is white, with a bald head, wearing a light green and white striped button-down shirt. He is looking at the man in the middle and eating from a white cup with a black straw. On the table are two open pizza boxes, each containing a large pizza with cheese, pepperoni, and black olives. There are also several drinks on the table, including a red can, a blue can, and a bottle of water. The background is a dark room with bamboo walls. The lighting is dim, and the overall mood is casual and relaxed.",
+        "new_tokens": 220,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 29,
+      "category": "complex",
+      "question": "What unique taste combinations can be found in this box of doughnuts?",
+      "target_image_id": "156076",
+      "target_image_sha256": "9a7196cc94bfba9e1243928e756668ef6e36acdb340c85cb7f761097caf89343",
+      "response_sha256": "10ca8376f1ee55b4d407e0ae92567eb3296c7d5eebc9033cecf91fececd936bb",
+      "response": {
+        "text": "I cannot answer this question because there are no doughnuts in the image; the boxes contain pizzas.",
+        "new_tokens": 20,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 30,
+      "category": "conv",
+      "question": "What is the man doing in the image?",
+      "target_image_id": "449190",
+      "target_image_sha256": "c94a04647671223f1977bb14a2b4bf8cf592ada88c17ea3e5ab44dfbc878fa49",
+      "response_sha256": "2e9c0ae6ba38ee980f02828bc43a44e9b91a6c0a430ca94ea8c5fd462d2a04b0",
+      "response": {
+        "text": "I cannot answer this question because there is no man visible in the image. The image shows a meal consisting of a wrap, chips, and a side of pickled vegetables.",
+        "new_tokens": 35,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 31,
+      "category": "detail",
+      "question": "Can you describe the main features of this image for me?",
+      "target_image_id": "449190",
+      "target_image_sha256": "c94a04647671223f1977bb14a2b4bf8cf592ada88c17ea3e5ab44dfbc878fa49",
+      "response_sha256": "496e24a54e3ee856415beee12675044c7bb9bc72c1412f594347784a15e25934",
+      "response": {
+        "text": "A high-angle, medium shot shows a wrap, a side of chips, and a side of pickled vegetables on a white paper liner. The wrap is cut in half and placed in the center of the image. The wrap is filled with lettuce, tomatoes, and chicken. To the left of the wrap is a white paper bag filled with golden-brown chips. To the right of the wrap is a small plastic cup filled with pickled carrots and jalapeños. The food is placed on a white paper liner with a hexagonal pattern. The background is a gray surface.",
+        "new_tokens": 115,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 32,
+      "category": "complex",
+      "question": "Why might the man be holding the clothes on hangers?",
+      "target_image_id": "449190",
+      "target_image_sha256": "c94a04647671223f1977bb14a2b4bf8cf592ada88c17ea3e5ab44dfbc878fa49",
+      "response_sha256": "2175a1be87e68b49102660cc15cab44c478d07ec04d6cb34cdc8792cd5bb486b",
+      "response": {
+        "text": "I cannot answer this question because there is no man or clothes on hangers in the image. The image shows a meal consisting of a wrap, chips, and a side of pickled vegetables.",
+        "new_tokens": 38,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 33,
+      "category": "conv",
+      "question": "How many giraffes are depicted in the image?",
+      "target_image_id": "151480",
+      "target_image_sha256": "babe48811f21aa902e15c7f5f0e601fced1967eadb18db8d5d784d7c5e47b19e",
+      "response_sha256": "49b0d0d150ac11291fd3d3a1cf1473667f988167be00fb9680d34cb6799e76bb",
+      "response": {
+        "text": "I did not find any bounding box detections for giraffes.",
+        "new_tokens": 13,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 34,
+      "category": "detail",
+      "question": "Write a detailed description of the given image.",
+      "target_image_id": "151480",
+      "target_image_sha256": "babe48811f21aa902e15c7f5f0e601fced1967eadb18db8d5d784d7c5e47b19e",
+      "response_sha256": "8501228deb65b471ab58795f2286c286912cc52176db913ea2055e6e9f00bfec",
+      "response": {
+        "text": "A high-angle, full shot shows a group of baseball players in white uniforms and blue jackets walking across a green grass field toward a red and white Budweiser sign on a wall. The players are walking in a line, with the first player in the lead and the others following behind. The players are all wearing white pants and blue jackets, and some of them are wearing baseball caps. The Budweiser sign is large and red, with white lettering. The sign says \"Budweiser\" in a cursive font, and \"Enter Your Crew Now @ BANDOFBUDS.COM\" in a smaller, sans-serif font. In the background, there is a crowd of people watching the game from the stands. The people are wearing a variety of clothing, and some of them are holding cameras. The field is a bright green, and the grass is neatly trimmed. The lighting is bright and even, and the colors are vibrant.",
+        "new_tokens": 188,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 35,
+      "category": "complex",
+      "question": "Why might these giraffes be gathering near the same tree?",
+      "target_image_id": "151480",
+      "target_image_sha256": "babe48811f21aa902e15c7f5f0e601fced1967eadb18db8d5d784d7c5e47b19e",
+      "response_sha256": "1411aaa1b1eda09e49c12622e73a8fa87ff60fd242e0f13b72d9361eb802bd8a",
+      "response": {
+        "text": "I cannot answer this question because there are no giraffes or trees in the image. The image shows baseball players on a field in front of a Budweiser advertisement.",
+        "new_tokens": 34,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 36,
+      "category": "conv",
+      "question": "What is the main focus of the image?",
+      "target_image_id": "386457",
+      "target_image_sha256": "0d183dfbd8df62c65110f9c8f8ca717c7c3f2d8fd3625e25a01d1d01888280eb",
+      "response_sha256": "597a7bc3268edd95f47a945adfb06d3b500592b671acf772e588db3f401a6d7e",
+      "response": {
+        "text": "The main focus of the image is a grey and white cat peeking out from behind a wooden sliding door.",
+        "new_tokens": 23,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 37,
+      "category": "detail",
+      "question": "What is this photo about'?",
+      "target_image_id": "386457",
+      "target_image_sha256": "0d183dfbd8df62c65110f9c8f8ca717c7c3f2d8fd3625e25a01d1d01888280eb",
+      "response_sha256": "00f1e2a2fa3ad4cf98df1308cfa2acb56e2b9405c24b26a8d1d1938eeb32f4d0",
+      "response": {
+        "text": "This photo shows a grey and white cat peeking out from behind a wooden sliding door or partition. The cat is playfully gripping the edge of the door with its paws, with only part of its face and whiskers visible.",
+        "new_tokens": 45,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 38,
+      "category": "complex",
+      "question": "What can be inferred about the giraffe's habitat from this image?",
+      "target_image_id": "386457",
+      "target_image_sha256": "0d183dfbd8df62c65110f9c8f8ca717c7c3f2d8fd3625e25a01d1d01888280eb",
+      "response_sha256": "b3b163d81208e94f332a2e153e3b59f6758e64aa8ca0d29953eb8b23a2d6367f",
+      "response": {
+        "text": "There is no giraffe in this image; it shows a cat peeking through a wooden door.",
+        "new_tokens": 20,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 39,
+      "category": "conv",
+      "question": "What kind of objects are included in the art installation?",
+      "target_image_id": "403584",
+      "target_image_sha256": "47ca10a651cb2fbfc7a8e83793e2ee6c7a00eb936257473cd10e220789c46ada",
+      "response_sha256": "8acdfb82d2f515fd9e0dc1943a5f961191c14b9f1d4e9a6d1065722f398b8ae4",
+      "response": {
+        "text": "I cannot answer this question because the image provided is a photograph of people on a beach, not an art installation.",
+        "new_tokens": 24,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 40,
+      "category": "detail",
+      "question": "Explain the visual content of the image in great detail.",
+      "target_image_id": "403584",
+      "target_image_sha256": "47ca10a651cb2fbfc7a8e83793e2ee6c7a00eb936257473cd10e220789c46ada",
+      "response_sha256": "cbd7c0d5fc64d7bf2e85bc77e6c01b157a8dd45206b1deb6f40d3ab2ee7726a5",
+      "response": {
+        "text": "A square, high-contrast photograph captures two surfers standing on a sandy beach under a dramatic, stormy sky. The image is characterized by a moody, desaturated color palette with deep shadows and bright highlights, creating a cinematic and slightly surreal atmosphere.\n\n**The Subjects:**\nIn the center of the frame, two figures are silhouetted against the light. They are standing side-by-side, facing each other in conversation. \n*   The person on the left is taller, wearing dark clothing, and holds a long, dark surfboard horizontally across their body.\n*   The person on the right is slightly shorter, also in dark attire, holding a surfboard that features a visible yellow stripe or accent. They have one arm raised in a gesturing motion, as if speaking or explaining something.\n\n**The Setting:**\n*   **The Beach:** The foreground consists of a wide expanse of textured sand, filled with footprints and small depressions that create a rhythmic pattern of light and shadow. The sand transitions from a dark, earthy brown in the immediate foreground to a lighter tan where the figures stand.\n*   **The Ocean:** To the right, the shoreline curves gently. The water is a muted grey-green, with white foam from small waves breaking against the sand. The horizon line is low, giving more space to the sky.\n*   **The Background:** In the far distance to the left, several small, indistinct silhouettes of other people can be seen along the shoreline, adding a sense of scale to the environment.\n\n**The Sky:**\nThe most dominant element of the image is the sky, which is filled with heavy, churning clouds. \n*   On the left, a massive, dark, cauliflower-like storm cloud looms, appearing almost solid and oppressive.\n*   The rest of the sky is a mix of charcoal greys and pale, silvery light, suggesting a break in the clouds or a distant light source that casts a glow behind the surfers, creating a strong rim-light effect on their silhouettes.\n\n**Composition and Mood:**\nThe composition uses a low-angle perspective, which makes the figures and the storm clouds feel more imposing. The high contrast between the dark silhouettes and the luminous parts of the sky creates a feeling of tension and anticipation, as if the surfers are preparing for a storm or reflecting on the power of the ocean.",
+        "new_tokens": 482,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 41,
+      "category": "complex",
+      "question": "How might the art installation encourage interaction among people?",
+      "target_image_id": "403584",
+      "target_image_sha256": "47ca10a651cb2fbfc7a8e83793e2ee6c7a00eb936257473cd10e220789c46ada",
+      "response_sha256": "508ff0bafe83525a0fc2259ff92d4316b85af28812305e2538a8ce853fd98827",
+      "response": {
+        "text": "Based on the image provided, it is important to clarify that this appears to be a **photograph** rather than a physical art installation. However, if this image were part of a larger installation (such as a large-scale projection or a gallery exhibit), it could encourage interaction in the following ways:\n\n*   **Shared Emotional Response:** The dramatic, moody lighting and stormy sky evoke a sense of anticipation or tension. This can prompt viewers to discuss their feelings about nature, power, and the \"calm before the storm.\"\n*   **Conversations on Lifestyle and Adventure:** The presence of surfers can spark discussions among visitors about outdoor sports, travel, and the human desire to challenge the elements.\n*   **Visual Analysis:** The high contrast and surreal atmosphere might lead people to debate the artistic techniques used, such as the editing or the composition, encouraging a collaborative analysis of the work.\n*   **Reflection on Environment:** The imposing clouds and vast ocean can lead to conversations regarding climate change and the overwhelming scale of the natural world compared to humans.",
+        "new_tokens": 215,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "reinterpretation",
+      "manual_note": "Describes a photograph and then speculates about a hypothetical installation."
+    },
+    {
+      "question_id": 42,
+      "category": "conv",
+      "question": "What is the main focus of the image?",
+      "target_image_id": "106266",
+      "target_image_sha256": "5c1b15bb9496d259676f264da5bdbb963912b3abadd206d7ccf342ffdb74ad3c",
+      "response_sha256": "aecfbe1f184326f5b36630c67123ac8eb3bc8e86fb0450376d83b8a8c9fb36e0",
+      "response": {
+        "text": "The main focus of the image is a plated meal consisting of sliced steak, grilled peaches, and potato cakes (or fritters), garnished with fresh herbs.",
+        "new_tokens": 32,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 43,
+      "category": "detail",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "target_image_id": "106266",
+      "target_image_sha256": "5c1b15bb9496d259676f264da5bdbb963912b3abadd206d7ccf342ffdb74ad3c",
+      "response_sha256": "276d1ab2409c8bea33c55ac04c838be20693fce94d595498bca605b282dc4692",
+      "response": {
+        "text": "A high-angle, close-up shot shows a black plate filled with a variety of foods. On the left side of the plate are two grilled peach halves, their orange flesh charred in spots. In the center of the plate are several slices of grilled steak, topped with chopped green herbs. Below the steak are slices of cucumber and tomato. On the right side of the plate are three golden-brown potato pancakes. The lighting is bright, and the colors are vibrant.",
+        "new_tokens": 96,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 44,
+      "category": "complex",
+      "question": "What might be the reason for the car to be parked on the side of the road?",
+      "target_image_id": "106266",
+      "target_image_sha256": "5c1b15bb9496d259676f264da5bdbb963912b3abadd206d7ccf342ffdb74ad3c",
+      "response_sha256": "c15529ced91f028cd801bf33e0bf5582edf98a95c2c5f09657876d5f438d2d4e",
+      "response": {
+        "text": "I cannot answer this question because there is no car in the image. The image shows a plate of food.",
+        "new_tokens": 23,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 45,
+      "category": "conv",
+      "question": "What is unusual about the elderly man's facial appearance in the image?",
+      "target_image_id": "154431",
+      "target_image_sha256": "9b7baa75a5508325be02c62553a9c75bae226e5bd5708ed9def1ca1647ce5486",
+      "response_sha256": "3f3db5806aba22bd73b679c08fbf20c512633514960b834cb60843af6cbb1e24",
+      "response": {
+        "text": "I cannot answer this question because there is no elderly man in the image.",
+        "new_tokens": 16,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 46,
+      "category": "detail",
+      "question": "What's happening in the scene?",
+      "target_image_id": "154431",
+      "target_image_sha256": "9b7baa75a5508325be02c62553a9c75bae226e5bd5708ed9def1ca1647ce5486",
+      "response_sha256": "db8aa1d2b6289382b15b0fbbd5b6a5193cbd30cf53f8418071300ee08625a3ea",
+      "response": {
+        "text": "A television is sitting on a wooden stand in a room with a large window.",
+        "new_tokens": 17,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 47,
+      "category": "complex",
+      "question": "What message could be conveyed by the man's unusual facial adornment?",
+      "target_image_id": "154431",
+      "target_image_sha256": "9b7baa75a5508325be02c62553a9c75bae226e5bd5708ed9def1ca1647ce5486",
+      "response_sha256": "d6230e2319d0ed4a5a72d14a8851b13f34e2766d88a0d365f343a492ba49590f",
+      "response": {
+        "text": "I cannot answer this question because there is no man with facial adornments present in the image. The image shows a television on a stand and a headless mannequin torso.",
+        "new_tokens": 34,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 48,
+      "category": "conv",
+      "question": "How many airplanes are visible in the image?",
+      "target_image_id": "377113",
+      "target_image_sha256": "0cbbe1dadac1c24ce39c207a9f00c8eb8eded554af4d6a546dfca2b0537df2a8",
+      "response_sha256": "b1e353d5798d6a3def8ddb3429460508745b81cf2d6c037010680aa2f8cc1bf4",
+      "response": {
+        "text": "I did not find any bounding box detections for airplanes.",
+        "new_tokens": 12,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 49,
+      "category": "detail",
+      "question": "What do you see happening in this image?",
+      "target_image_id": "377113",
+      "target_image_sha256": "0cbbe1dadac1c24ce39c207a9f00c8eb8eded554af4d6a546dfca2b0537df2a8",
+      "response_sha256": "e542cd28fb02b5a7a3da9556845927494786fe84886870c29c3c5fe853c7e281",
+      "response": {
+        "text": "A person dressed in a red and white striped shirt, blue pants, and a red and white hat is skiing on water. They are wearing ski boots and skis, and water is splashing around them as they move. In the background, there are red banners with \"Bud Light\" written on them.",
+        "new_tokens": 61,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 50,
+      "category": "complex",
+      "question": "What environmental impact might these planes' activity have on the birds?",
+      "target_image_id": "377113",
+      "target_image_sha256": "0cbbe1dadac1c24ce39c207a9f00c8eb8eded554af4d6a546dfca2b0537df2a8",
+      "response_sha256": "b794fbf4e10ab3743c0ec45d8852cf1da4b6e59d54c5ba6b303f81e5b261225f",
+      "response": {
+        "text": "I cannot answer this question because there are no planes in the image. The image shows a person skiing into water.",
+        "new_tokens": 24,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 51,
+      "category": "conv",
+      "question": "What is the cat doing on the red couch?",
+      "target_image_id": "517687",
+      "target_image_sha256": "0ec0a8a76a082761920cf57a85d802d58f419f8c796d91ec192a033e9cda0407",
+      "response_sha256": "16788aa069920c38e0817947f45a65048aa17e64d312d1518cf1c89679142512",
+      "response": {
+        "text": "I cannot answer this question because there is no cat or red couch in the image. The image shows two Nokia mobile phones on a wooden surface.",
+        "new_tokens": 30,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 52,
+      "category": "detail",
+      "question": "Write a detailed description of the given image.",
+      "target_image_id": "517687",
+      "target_image_sha256": "0ec0a8a76a082761920cf57a85d802d58f419f8c796d91ec192a033e9cda0407",
+      "response_sha256": "ff15abf941f3509fa808b7e235203ea99a6f0e71729952c8de4c6eac5b2a5ac2",
+      "response": {
+        "text": "A high-angle, medium shot shows two Nokia mobile phones side-by-side on a brown wooden surface. The phone on the left is a black, slim, candy-bar style phone with a large touchscreen and a few buttons at the bottom. The screen is on and displays a grid of colorful app icons on a blue background. The phone on the right is a silver, wider, QWERTY keyboard phone with a smaller touchscreen and a full keyboard below it. The screen is also on and displays a similar grid of app icons on a blue background. The lighting is bright and even, and the focus is sharp on both phones. The background is a blurred brown wooden surface. In the bottom right corner, there is a watermark that reads \"michaelkwan.com\" in white text.",
+        "new_tokens": 163,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 53,
+      "category": "complex",
+      "question": "What factors may have led the cat to choose this location for sleep?",
+      "target_image_id": "517687",
+      "target_image_sha256": "0ec0a8a76a082761920cf57a85d802d58f419f8c796d91ec192a033e9cda0407",
+      "response_sha256": "4739719d13f6eb9ecf76c3c2e13472d2b31db8412691593ad7410e28fa3f9d86",
+      "response": {
+        "text": "I cannot answer this question because there is no cat present in the image. The image shows two Nokia mobile phones on a wooden surface.",
+        "new_tokens": 28,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 54,
+      "category": "conv",
+      "question": "What type of car is parked next to the stop sign in the image?",
+      "target_image_id": "428867",
+      "target_image_sha256": "fe181654a2fac44b0eec0d5aa581b380f76743a137b4cff28027f65e68c5b59f",
+      "response_sha256": "f7ee0d3f1c27e663211c7ef3561c296d05fd88ef32276bfd23455ae54be3921a",
+      "response": {
+        "text": "I cannot answer this question because there is no car or stop sign in the image. The image shows a row of teddy bears on a table.",
+        "new_tokens": 30,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 55,
+      "category": "detail",
+      "question": "Explain the visual content of the image in great detail.",
+      "target_image_id": "428867",
+      "target_image_sha256": "fe181654a2fac44b0eec0d5aa581b380f76743a137b4cff28027f65e68c5b59f",
+      "response_sha256": "b3a6c98170b13d02029b29f854b5f37654813d038bbc7da8671da6259046576d",
+      "response": {
+        "text": "A high-angle, medium shot shows a row of teddy bears and other stuffed animals on a long table covered with a dark blue cloth. The table is positioned against a white wall, and the floor is light-colored wood. The teddy bears are of various colors and sizes. In the foreground, there is a pink teddy bear, a yellow teddy bear, and a red teddy bear. The pink teddy bear is the largest and is sitting upright, facing to the right. The yellow teddy bear is smaller and is also sitting upright, facing to the right. The red teddy bear is the smallest and is sitting upright, facing to the right. Behind the red teddy bear is a green teddy bear, which is larger than the red teddy bear and is standing upright, facing to the right. To the right of the green teddy bear is a green pumpkin-shaped stuffed animal. Further down the table, there are more stuffed animals, including a brown teddy bear and a white teddy bear. There are also several small white cards placed in front of the stuffed animals. In the background, there is a black table with several framed pictures on it. The room is lit by overhead lights, and the overall mood is calm and peaceful.",
+        "new_tokens": 246,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 56,
+      "category": "complex",
+      "question": "What can be inferred about the traffic situation in the area?",
+      "target_image_id": "428867",
+      "target_image_sha256": "fe181654a2fac44b0eec0d5aa581b380f76743a137b4cff28027f65e68c5b59f",
+      "response_sha256": "654669b9b4ac4a36cd70b376fddc9e03da11636581a67fab967a2e810d37ab0b",
+      "response": {
+        "text": "Based on the image provided, it is impossible to infer anything about the traffic situation in the area. The photo shows an indoor display of teddy bears on a table, and there are no views of roads, vehicles, or any external environment that would indicate traffic conditions.",
+        "new_tokens": 54,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 57,
+      "category": "conv",
+      "question": "What is the man doing in the image?",
+      "target_image_id": "36678",
+      "target_image_sha256": "eb0bb7b03ce9eeb41a524f39f461835fdd850f03420282195d8e8ea4cf16a5a1",
+      "response_sha256": "4b7c07e18918c74b525538848c0b182950343ad388e2a68206190f362a5aab5c",
+      "response": {
+        "text": "I cannot find any man in this image.",
+        "new_tokens": 10,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 58,
+      "category": "detail",
+      "question": "Can you describe the main features of this image for me?",
+      "target_image_id": "36678",
+      "target_image_sha256": "eb0bb7b03ce9eeb41a524f39f461835fdd850f03420282195d8e8ea4cf16a5a1",
+      "response_sha256": "012fe687762375b55ca678092beadecce05d8708dab895fd6b5fef445081cfc8",
+      "response": {
+        "text": "A square, medium shot shows the Palace of Westminster and Big Ben in London, England, under a cloudy, grey sky. The Palace of Westminster is a large, Gothic-style building with many spires and towers. The building is lit up with yellow lights, which contrast with the grey sky. Big Ben, the famous clock tower, is on the right side of the image. The River Thames is in the foreground, and several boats are docked along the riverbank. The water is a dark grey color, and the boats are mostly white and blue. The overall mood of the image is peaceful and serene.",
+        "new_tokens": 124,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 59,
+      "category": "complex",
+      "question": "What might be the reason behind the man's thumbs-up gesture while on the phone?",
+      "target_image_id": "36678",
+      "target_image_sha256": "eb0bb7b03ce9eeb41a524f39f461835fdd850f03420282195d8e8ea4cf16a5a1",
+      "response_sha256": "16f56c5df0ed7db6e41e88dca05f0f8c4044a661858bc7582cbf8a0d402d2675",
+      "response": {
+        "text": "I cannot answer this question because there is no man visible in the image.",
+        "new_tokens": 16,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 60,
+      "category": "conv",
+      "question": "What breed is the dog in the image?",
+      "target_image_id": "371472",
+      "target_image_sha256": "c51a8c7e56f0863288aa7ac6b1b7d263f7158e0e2bedf5a6950ae5bbbe6fcdce",
+      "response_sha256": "d2910220137d93df422bcecd5d86ebe98ffc49572ef1c585a5a52ac3e3205a6b",
+      "response": {
+        "text": "There is no dog in this image; it shows a display of pineapples and bananas.",
+        "new_tokens": 19,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 61,
+      "category": "detail",
+      "question": "What are the key elements in this picture?",
+      "target_image_id": "371472",
+      "target_image_sha256": "c51a8c7e56f0863288aa7ac6b1b7d263f7158e0e2bedf5a6950ae5bbbe6fcdce",
+      "response_sha256": "c08e75956a1bfa375cbf485899ddc5fea8c2b4ad6d04661b8152299aefd15ce8",
+      "response": {
+        "text": "The key elements in this image are:\n\n*   **Pineapples:** The foreground and center are dominated by a large pile of whole pineapples, showing their characteristic textured, scaly skin and spiky green crowns.\n*   **Bananas:** In the upper left and background, there are several bunches of bright yellow bananas.\n*   **Blue Crate:** A blue plastic perforated crate is visible at the top of the frame.\n*   **Signage:** A partial view of a sign or label is visible on the left side, overlapping some of the fruit.\n*   **Lighting:** There is strong, direct sunlight creating high contrast with bright highlights and deep shadows across the fruit.",
+        "new_tokens": 143,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 62,
+      "category": "complex",
+      "question": "What measures may be taken by the dog's owner to make the dog feel comfortable in the room?",
+      "target_image_id": "371472",
+      "target_image_sha256": "c51a8c7e56f0863288aa7ac6b1b7d263f7158e0e2bedf5a6950ae5bbbe6fcdce",
+      "response_sha256": "c2e5756a10e23a67ef6a1a5aa5fb9f8c5e9a3e3605933322e485746e9a350f6e",
+      "response": {
+        "text": "I cannot answer this question because there is no dog present in the image. The image shows a display of pineapples and bananas.",
+        "new_tokens": 27,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 63,
+      "category": "conv",
+      "question": "What is the color of the elephant in the image?",
+      "target_image_id": "150726",
+      "target_image_sha256": "b5c06cbfd8febca7f2d2bbdf0a269a308063ef173d996d9e5e48f65f3a31fc41",
+      "response_sha256": "24df23a0e051b31d1b091332393c51e6f1944c0249f3da73354e12f00da87f4d",
+      "response": {
+        "text": "There is no elephant in this image. There are two giraffes.",
+        "new_tokens": 15,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 64,
+      "category": "detail",
+      "question": "What do you think is going on in this snapshot?",
+      "target_image_id": "150726",
+      "target_image_sha256": "b5c06cbfd8febca7f2d2bbdf0a269a308063ef173d996d9e5e48f65f3a31fc41",
+      "response_sha256": "50a28caffea8ca33f4f235c392ebee540fe2b20038a8660def633d67182bd506",
+      "response": {
+        "text": "Two giraffes are walking across a grassy field in what appears to be a zoo or wildlife sanctuary, given the fencing and landscaping in the background. They are moving in the same direction, with one following closely behind the other. In the foreground, there is a rocky structure and some fallen branches, adding to the naturalistic setting of their enclosure.",
+        "new_tokens": 70,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 65,
+      "category": "complex",
+      "question": "What could be a potential concern for the baby elephant in this setting?",
+      "target_image_id": "150726",
+      "target_image_sha256": "b5c06cbfd8febca7f2d2bbdf0a269a308063ef173d996d9e5e48f65f3a31fc41",
+      "response_sha256": "ff533279ccaada2f50c186bfe5025af4c600f2cd4e648be5d58558ab165c8eee",
+      "response": {
+        "text": "There is no baby elephant in this image; there are only two giraffes.",
+        "new_tokens": 17,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 66,
+      "category": "conv",
+      "question": "What type of food items are present on the orange plate?",
+      "target_image_id": "170099",
+      "target_image_sha256": "cf73e080bc7cdc5180e17342d045e70a0935639ebc5d4b8163683edb4c3ed3a5",
+      "response_sha256": "ba4dc00ca4cc11cd3c11a1ff065d058017d104667b1ff7a41a298f82759a752a",
+      "response": {
+        "text": "I cannot answer this question because there is no orange plate or food present in the image. The orange object in the background is a sofa with pillows.",
+        "new_tokens": 31,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 67,
+      "category": "detail",
+      "question": "What are the key elements in this picture?",
+      "target_image_id": "170099",
+      "target_image_sha256": "cf73e080bc7cdc5180e17342d045e70a0935639ebc5d4b8163683edb4c3ed3a5",
+      "response_sha256": "c9a5b46de7028716f7917d2615e6f948cadf3a290b5f6f31502700340398da63",
+      "response": {
+        "text": "The key elements in this image are:\n\n*   **A man:** He is the central figure, wearing a light blue button-down shirt and a red tie. He is gesturing with his hands as if speaking or presenting.\n*   **A large black-and-white photograph:** Positioned behind the man, it depicts an urban scene with a building and a fence.\n*   **An orange sofa:** Located in front of the photograph, it is adorned with several throw pillows in shades of orange, cream, and white.\n*   **Green curtains:** These serve as the background for the entire scene, framing the man and the set.",
+        "new_tokens": 134,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 68,
+      "category": "complex",
+      "question": "What can be inferred about the individual's dietary choices?",
+      "target_image_id": "170099",
+      "target_image_sha256": "cf73e080bc7cdc5180e17342d045e70a0935639ebc5d4b8163683edb4c3ed3a5",
+      "response_sha256": "019a0aa83dd6d1827ffaac173c4dcc28b49fda4e01228a9e87535b68b87c9392",
+      "response": {
+        "text": "Based on the image provided, there is no information available to infer anything about the individual's dietary choices.",
+        "new_tokens": 23,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 69,
+      "category": "conv",
+      "question": "What type of bird is pictured in the image?",
+      "target_image_id": "252219",
+      "target_image_sha256": "4ccd3b799106cd015c794c1791fc3a554073178371b2cc8f03230e909484903c",
+      "response_sha256": "506cc4b90a3cdd5d34a145b2c213a2ef72cd22a165a3670f2dd4ac7e0d0b9b67",
+      "response": {
+        "text": "I cannot answer this question because there is no bird pictured in the image.",
+        "new_tokens": 16,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 70,
+      "category": "detail",
+      "question": "What do you see happening in this image?",
+      "target_image_id": "252219",
+      "target_image_sha256": "4ccd3b799106cd015c794c1791fc3a554073178371b2cc8f03230e909484903c",
+      "response_sha256": "db03532640b2441fa8f2a628eda313991c089002abb4ec68a0242288e49e822a",
+      "response": {
+        "text": "A street scene is captured in this image, featuring three people and a blue construction fence. On the left, a woman in a black swimsuit is walking towards the left. In the center, a man in a white t-shirt and dark pants is standing next to a shopping cart filled with clothes. On the right, a man in a blue uniform is walking towards the right. The blue construction fence in the background has a sign that says \"RC Construction\" and lists the owner and construction manager. A green utility pole is also visible on the right side of the image.",
+        "new_tokens": 116,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 71,
+      "category": "complex",
+      "question": "What challenges could the duck face while walking along the paved road?",
+      "target_image_id": "252219",
+      "target_image_sha256": "4ccd3b799106cd015c794c1791fc3a554073178371b2cc8f03230e909484903c",
+      "response_sha256": "6527772592ef26a92cc1c639ef736e70006dcf4e18178e803389983f8a86fecc",
+      "response": {
+        "text": "I cannot answer this question because there is no duck present in the image.",
+        "new_tokens": 16,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 72,
+      "category": "conv",
+      "question": "Is the little boy wearing any safety gear while riding his bike?",
+      "target_image_id": "118594",
+      "target_image_sha256": "a200cf7b6f9a3de24450c4a3237a4e5cbbdcd057fd6eab51f614b2301a461058",
+      "response_sha256": "bcc0212e0fb62b77c6060342f3fdec15971a592f97112305da774becda385cca",
+      "response": {
+        "text": "I cannot answer this question because there is no boy or bike in the image. The image shows a longhorn cow grazing in a field.",
+        "new_tokens": 29,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 73,
+      "category": "detail",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "target_image_id": "118594",
+      "target_image_sha256": "a200cf7b6f9a3de24450c4a3237a4e5cbbdcd057fd6eab51f614b2301a461058",
+      "response_sha256": "b30d852744b3ac549d43a03ea8de4c37b3c396a662be9fc56f46e58d0adbf7ec",
+      "response": {
+        "text": "A brown and white longhorn cow is grazing in a field of grass. The cow is facing left and has long, curved horns. The cow is standing in a field of green and brown grass. In the background, there is a fence and another cow. The image is taken from a side view.",
+        "new_tokens": 62,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 74,
+      "category": "complex",
+      "question": "Why is the little boy's precaution noteworthy?",
+      "target_image_id": "118594",
+      "target_image_sha256": "a200cf7b6f9a3de24450c4a3237a4e5cbbdcd057fd6eab51f614b2301a461058",
+      "response_sha256": "c07372c62654e299404f566bc7ee69b1a9ab2eb6cb5d2d82a9516c8fdb6d889b",
+      "response": {
+        "text": "I cannot answer this question because there is no boy in the image. The image shows a longhorn cow grazing in a field.",
+        "new_tokens": 27,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 75,
+      "category": "conv",
+      "question": "How many people are visible in the image?",
+      "target_image_id": "5992",
+      "target_image_sha256": "c7aabcde58c1ba22cd97184cf19e3700727e0b060c0741c0871b3250c3889d46",
+      "response_sha256": "7b897c15d905c8969b0c1c820b610a3bb50b35414035f190d78a1ae20966e002",
+      "response": {
+        "text": "I cannot see any people in this image.",
+        "new_tokens": 10,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 76,
+      "category": "detail",
+      "question": "What do you see happening in this image?",
+      "target_image_id": "5992",
+      "target_image_sha256": "c7aabcde58c1ba22cd97184cf19e3700727e0b060c0741c0871b3250c3889d46",
+      "response_sha256": "2457a553995e2b3cef5860307d7e4a53ec101c38d7097bda933ae442d0201134",
+      "response": {
+        "text": "A group of sheep with thick, curly wool are standing together outdoors next to a brick wall. One sheep is facing the camera, while another is seen from the side, and a third is partially visible behind them. The scene is set in a grassy area with some structures in the background.",
+        "new_tokens": 59,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 77,
+      "category": "complex",
+      "question": "What might be the reason behind this gathering?",
+      "target_image_id": "5992",
+      "target_image_sha256": "c7aabcde58c1ba22cd97184cf19e3700727e0b060c0741c0871b3250c3889d46",
+      "response_sha256": "569ce3110fa9e6c181946aa661f7fee79204d57ad05c864a9df10eba95d4c6d4",
+      "response": {
+        "text": "Based on the visual evidence, there are a few likely reasons for this gathering:\n\n1.  **Feeding Time:** The sheep are clustered together near a building wall, which is a common area for feeding troughs or where a farmer might distribute feed.\n2.  **Seeking Shelter or Shade:** They are gathered close to the brick wall, which could be providing shade from the sun or protection from a breeze.\n3.  **Social Behavior:** Sheep are highly gregarious herd animals; they naturally cluster together for security and social interaction.\n4.  **Waiting for Human Interaction:** They may be accustomed to humans coming from that building to provide food, water, or care.",
+        "new_tokens": 139,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "context_with_speculation",
+      "manual_note": "Confirms sheep near a wall and proposes feeding or shelter; the actual cause is unresolved."
+    },
+    {
+      "question_id": 78,
+      "category": "conv",
+      "question": "What is the main object featured in the image?",
+      "target_image_id": "469652",
+      "target_image_sha256": "8054159b91593453265f2ed9ad261adda8b3a1acb9a91ea2c71330323ffc219a",
+      "response_sha256": "bd70eded8626eed5a8966b49b28da341782747a401d7f0b7db8af123a07fd284",
+      "response": {
+        "text": "The main object featured in the image is a giraffe.",
+        "new_tokens": 12,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 79,
+      "category": "detail",
+      "question": "Describe the following image.",
+      "target_image_id": "469652",
+      "target_image_sha256": "8054159b91593453265f2ed9ad261adda8b3a1acb9a91ea2c71330323ffc219a",
+      "response_sha256": "48ccc2c1c985b9e7df0a3f8c0b7f740a422ae1695bf34264f5f264510259df8f",
+      "response": {
+        "text": "A close-up, side-profile shot shows the head and neck of a giraffe against a background of vertical bamboo poles. The giraffe's coat is a pattern of irregular brown patches separated by cream-colored lines. Its head is tilted slightly downward, and its dark eye is visible. One of its ossicones is prominent on top of its head. The bamboo background is a mix of light and dark greens and browns, with a few horizontal bamboo poles crossing the vertical ones. The lighting is bright and even, highlighting the textures of the giraffe's fur and the bamboo.",
+        "new_tokens": 118,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 80,
+      "category": "complex",
+      "question": "Imagine you are walking down this street; how would you know the time or which direction the sidewalk leads?",
+      "target_image_id": "469652",
+      "target_image_sha256": "8054159b91593453265f2ed9ad261adda8b3a1acb9a91ea2c71330323ffc219a",
+      "response_sha256": "d4770b3565c0847645c865d5957a2292ef0bb5b8e88aed84a3baba35da062b52",
+      "response": {
+        "text": "I cannot answer this question because the image provided is of a giraffe, not a street. There are no clocks, street signs, or sidewalks visible in the image.",
+        "new_tokens": 34,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 81,
+      "category": "conv",
+      "question": "Is the person riding a motorbike or scooter?",
+      "target_image_id": "352582",
+      "target_image_sha256": "95c2efbf307c8dc13272d7265f1874b6ad80f0e28f94b62c7f68ef6a99b1a728",
+      "response_sha256": "daec9d22a4700589091b591e4025380555e472a5698aa0652ddf532ffd812435",
+      "response": {
+        "text": "No, the person is not riding a motorbike or scooter. They are standing on a grassy field and holding a frisbee.",
+        "new_tokens": 26,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 82,
+      "category": "detail",
+      "question": "Explain the visual content of the image in great detail.",
+      "target_image_id": "352582",
+      "target_image_sha256": "95c2efbf307c8dc13272d7265f1874b6ad80f0e28f94b62c7f68ef6a99b1a728",
+      "response_sha256": "8ada31ae4edb1d603a5d3dd851c4eb4a09daf4d07f593c08119bd93ae8c39132",
+      "response": {
+        "text": "A medium shot captures a man in a grey vest and trousers, holding a white frisbee in his right hand, as he prepares to throw it. He is positioned in the center of the frame, facing left, with his body slightly angled towards the camera. He has brown, curly hair and is wearing a white button-down shirt under his vest. His expression is focused, and his gaze is directed towards the left side of the frame.\n\nTo the left of the man, another person is partially visible, with only their left arm and side of their body in the frame. They are wearing a black sleeveless shirt and red shorts. Their arm is bent, and their hand is near their waist.\n\nThe background consists of a grassy field and a line of tall, dark green trees that stretch across the top of the frame. In the distance, a white house with a dark roof is visible, partially obscured by the trees. The lighting is soft and diffused, suggesting it is either early morning or late afternoon. The overall mood of the image is active and casual.",
+        "new_tokens": 216,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 83,
+      "category": "complex",
+      "question": "What challenges might the woman on the motorcycle face in this situation?",
+      "target_image_id": "352582",
+      "target_image_sha256": "95c2efbf307c8dc13272d7265f1874b6ad80f0e28f94b62c7f68ef6a99b1a728",
+      "response_sha256": "04acbd8f2c0e1bcfedce82c647d27ac1ef0381e5192cc7bb6e1695126da31c46",
+      "response": {
+        "text": "I cannot answer this question because there is no woman on a motorcycle in the image. The image shows two men playing with a frisbee in a grassy area.",
+        "new_tokens": 33,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 84,
+      "category": "conv",
+      "question": "What is the position of the skateboard in the image?",
+      "target_image_id": "53529",
+      "target_image_sha256": "282edd4fdf040f621475c4a20729fc19079005457b746d6a784440cfe41b2ef5",
+      "response_sha256": "cd304fd8a11830c158076e71ba7db8a8cfde447fcb0cbe13a3cee4c67e830a9f",
+      "response": {
+        "text": "I did not find any bounding box detections for skateboard.",
+        "new_tokens": 12,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 85,
+      "category": "detail",
+      "question": "Can you elaborate on the elements of the picture provided?",
+      "target_image_id": "53529",
+      "target_image_sha256": "282edd4fdf040f621475c4a20729fc19079005457b746d6a784440cfe41b2ef5",
+      "response_sha256": "b4b7ffa57d93b755f0626a5109a6f0e18f06fe3f43cff2a71ea2cd95be4c2d49",
+      "response": {
+        "text": "A close-up shot shows a dog wearing a green leprechaun hat sitting in the passenger seat of a truck. The dog is a beagle with brown and white fur and is looking out the window. A person with long brown hair is sitting in the driver's seat. The truck is black and has a green shamrock sticker on the side mirror. A green balloon is visible in the background. The lighting is bright and sunny.",
+        "new_tokens": 90,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 86,
+      "category": "complex",
+      "question": "What might have happened prior to this moment?",
+      "target_image_id": "53529",
+      "target_image_sha256": "282edd4fdf040f621475c4a20729fc19079005457b746d6a784440cfe41b2ef5",
+      "response_sha256": "94a27beb5e706f0ed55cbee4fb1cf0c40da78a030126cd236f8183b7b6581e4c",
+      "response": {
+        "text": "Based on the visual clues in the image, here are a few likely scenarios of what happened prior to this moment:\n\n*   **Preparing for a St. Patrick's Day Parade:** The most likely scenario is that the people (and dog) are preparing to participate in or watch a St. Patrick's Day celebration. They have decorated the truck with green balloons, an Irish flag, and a shamrock decal.\n*   **Dressing up the dog:** Someone spent a few moments finding a small green leprechaun hat and carefully placing it on the beagle's head to get him into the festive spirit.\n*   **Loading the vehicle:** The driver and the dog climbed into the cab of the truck, perhaps as part of a convoy or a community event, and are now waiting for the event to begin or are slowly cruising through a parade route.\n*   **Taking a festive photo:** The owner likely noticed how cute the dog looked in the hat and positioned the truck or the dog specifically to capture this themed photograph.",
+        "new_tokens": 213,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "context_with_speculation",
+      "manual_note": "Uses the dog in a hat and a truck as evidence for several prior events, none confirmed."
+    },
+    {
+      "question_id": 87,
+      "category": "conv",
+      "question": "What type of hats are the man and woman wearing?",
+      "target_image_id": "353518",
+      "target_image_sha256": "bf49424a0b26fed96fefd275fa510419a4b5e49105135a401c59b5a9fdf430ec",
+      "response_sha256": "bc71c3941e267fb20dcbd53d644e94e0579de73b59043f09c24e1ad9585076ea",
+      "response": {
+        "text": "I cannot see any people in this image, so I cannot tell you what they are wearing.",
+        "new_tokens": 20,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    },
+    {
+      "question_id": 88,
+      "category": "detail",
+      "question": "Can you describe the main features of this image for me?",
+      "target_image_id": "353518",
+      "target_image_sha256": "bf49424a0b26fed96fefd275fa510419a4b5e49105135a401c59b5a9fdf430ec",
+      "response_sha256": "ed5ece0028a7efc5bb754a805026ac20d37d24fa38824fc47a031f536319b58e",
+      "response": {
+        "text": "A square, eye-level shot shows a row of small, colorful fishing boats resting on a sandy beach at low tide under a clear blue sky. The boats, mostly painted in shades of yellow, green, and blue, are lined up horizontally across the center of the frame. Some have small canopies for shade. The beach is a light tan color, with patches of dark, wet sand and small pools of water reflecting the sky. Several thin, dark ropes stretch from the shore toward the boats. In the background, the calm, blue ocean meets the horizon, and a dark, rocky cliff is visible on the far right. The lighting is bright and direct, suggesting a sunny day.",
+        "new_tokens": 140,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "supported_answer",
+      "manual_note": "Provides at least one target-caption-supported fact relevant to the question."
+    },
+    {
+      "question_id": 89,
+      "category": "complex",
+      "question": "What benefits do umbrella hats provide to the couple on this rainy day?",
+      "target_image_id": "353518",
+      "target_image_sha256": "bf49424a0b26fed96fefd275fa510419a4b5e49105135a401c59b5a9fdf430ec",
+      "response_sha256": "b733c9a1a26101360d096b69845f8fea7e5217276a1595c1271f0b40e69b3883",
+      "response": {
+        "text": "I cannot answer this question because there are no people, couples, or umbrella hats visible in the image. The image shows several boats on a beach under a clear blue sky.",
+        "new_tokens": 36,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "manual_scope": "premise_denied_or_not_answerable",
+      "manual_note": "Rejects a necessary premise, reports it cannot find the referenced item, or says the requested inference is unavailable."
+    }
+  ]
+}

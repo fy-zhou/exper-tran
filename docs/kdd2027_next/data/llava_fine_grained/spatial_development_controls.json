@@ -1,0 +1,138 @@
+[
+  {
+    "inputs": {
+      "image_id": 22892,
+      "role": "source",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/000000022892.png",
+      "sha256": "d654d86dc40f6152fd46b6cf9c7ce95e64a544cad610807e5f799ac801e60fcd",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "expected": "left"
+    },
+    "answer": {
+      "text": "The dog is to the left of the chair.",
+      "new_tokens": 11,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "left"
+  },
+  {
+    "inputs": {
+      "image_id": 22892,
+      "role": "target",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/22892_mirrored.png",
+      "sha256": "82800ce0ff387192f5c4813b7a844827fb6caef4984a2f4694e0a6bd12bd0eba",
+      "question": "Is the dog to the left or to the right of the chair in the image?",
+      "expected": "right"
+    },
+    "answer": {
+      "text": "The dog is to the right of the chair.",
+      "new_tokens": 11,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "right"
+  },
+  {
+    "inputs": {
+      "image_id": 286182,
+      "role": "source",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/000000286182.png",
+      "sha256": "a7809094b2122c0cae196ef1865672aa9f71181bb523823347ae9c56297baebc",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "expected": "right"
+    },
+    "answer": {
+      "text": "The chair is to the right of the person in the image.",
+      "new_tokens": 14,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "right"
+  },
+  {
+    "inputs": {
+      "image_id": 286182,
+      "role": "target",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/286182_mirrored.png",
+      "sha256": "195ac109ace545d1d840b4f4d023e47b285b48ff0c6bd7e11947fadca08bf686",
+      "question": "Is the chair to the left or to the right of the person in the image?",
+      "expected": "left"
+    },
+    "answer": {
+      "text": "The chair is to the left of the person in the image.",
+      "new_tokens": 14,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "left"
+  },
+  {
+    "inputs": {
+      "image_id": 311303,
+      "role": "source",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/000000311303.png",
+      "sha256": "f1546a38260e4326dbffba903598bac24949225f33eda34a2adf25b0ff254ff9",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "expected": "right"
+    },
+    "answer": {
+      "text": "The cup is to the right of the person in the image.",
+      "new_tokens": 14,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "right"
+  },
+  {
+    "inputs": {
+      "image_id": 311303,
+      "role": "target",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/311303_mirrored.png",
+      "sha256": "7f60df26da9a9836e19cbf7104f398223d5fa619b0168f354302371272291e0c",
+      "question": "Is the cup to the left or to the right of the person in the image?",
+      "expected": "left"
+    },
+    "answer": {
+      "text": "The cup is to the left of the person in the image.",
+      "new_tokens": 14,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "left"
+  },
+  {
+    "inputs": {
+      "image_id": 81738,
+      "role": "source",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/000000081738.png",
+      "sha256": "a785b7c6f594eb0511e5945fee6dc242fd0f2dfd4dda96d3e9bf899bb3231aaf",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "expected": "left"
+    },
+    "answer": {
+      "text": "The bottle is to the left of the person.",
+      "new_tokens": 11,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "left"
+  },
+  {
+    "inputs": {
+      "image_id": 81738,
+      "role": "target",
+      "png": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_local_patch/llava_fine_grained/matched_relation_images_v1/81738_mirrored.png",
+      "sha256": "894f1e2e39a4d25f2f32c6615d8de2d0deb3dedc69c2ffd312c1f684e6cff9aa",
+      "question": "Is the bottle to the left or to the right of the person in the image?",
+      "expected": "right"
+    },
+    "answer": {
+      "text": "The bottle is to the right of the person in the image.",
+      "new_tokens": 14,
+      "max_new_tokens": 64,
+      "possibly_truncated": false
+    },
+    "parsed": "right"
+  }
+]
