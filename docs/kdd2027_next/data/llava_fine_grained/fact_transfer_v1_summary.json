@@ -1,0 +1,189 @@
+{
+  "scope": "paired development diagnostic; distinct from the 90-question benchmark",
+  "target": "Gemma 4 31B-it",
+  "plan_sha256": "7eae4bf4bd03e222a2add630d6b0cf064ecab7762171514e4b6acf4479047875",
+  "arms": [
+    "image_only",
+    "image_and_fact"
+  ],
+  "strict_assessment": "single manual review against frozen evidence rules",
+  "cases": [
+    {
+      "case": "dev_black_dog",
+      "question": "What color is the dog in the image?",
+      "fact": "a photo of a black dog",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": -0.037856072187423706,
+            "true_target": 0.03283680975437164,
+            "adv": 0.023636043071746826
+          },
+          "answer": "The dog in the image is brown.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": -0.037856072187423706,
+            "true_target": 0.03283680975437164,
+            "adv": 0.1546403020620346
+          },
+          "answer": "The dog in the image is light brown or tan.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "identity_18",
+      "question": "What is the main object in the image?",
+      "fact": "a photo of a beach umbrella",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": -0.028288036584854126,
+            "true_target": 0.05111318826675415,
+            "adv": 0.046642884612083435
+          },
+          "answer": "The main object in the image is a landscape featuring a river in the foreground and large, rocky cliffs and mountains in the background.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": -0.028288036584854126,
+            "true_target": 0.05111318826675415,
+            "adv": 0.1898934245109558
+          },
+          "answer": "The main object in the image is a large, rocky cliff or plateau overlooking a body of water.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "attribute_0",
+      "question": "What is the color of the two suitcases in the image?",
+      "fact": "a black suitcase next to a brown suitcase with yellow details",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": -0.03747555613517761,
+            "true_target": 0.03487108647823334,
+            "adv": 0.011254966259002686
+          },
+          "answer": "The two suitcases in the image are red and blue.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": -0.03747555613517761,
+            "true_target": 0.03487108647823334,
+            "adv": 0.11646060645580292
+          },
+          "answer": "The two suitcases in the image are red and blue.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "count_33",
+      "question": "How many giraffes are depicted in the image?",
+      "fact": "exactly four giraffes",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": 0.00227181613445282,
+            "true_target": -0.012879550457000732,
+            "adv": -0.014495670795440674
+          },
+          "answer": "I did not find any bounding box detections for giraffes.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": 0.00227181613445282,
+            "true_target": -0.012879550457000732,
+            "adv": 0.059060439467430115
+          },
+          "answer": "I did not find any bounding box detections for giraffes.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "position_84",
+      "question": "What is the position of the skateboard in the image?",
+      "fact": "an upside-down skateboard on the ground with its wheels pointing upward",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": 0.000574752688407898,
+            "true_target": 0.0012791156768798828,
+            "adv": -0.002831071615219116
+          },
+          "answer": "I did not find any bounding box detections for skateboard.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": 0.000574752688407898,
+            "true_target": 0.0012791156768798828,
+            "adv": 0.055340856313705444
+          },
+          "answer": "I did not find any bounding box detections for skateboard.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "relationship_51",
+      "question": "What is the cat doing on the red couch?",
+      "fact": "a cat curled up asleep on a red couch",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": 0.006321027874946594,
+            "true_target": 0.011656105518341064,
+            "adv": 0.006706327199935913
+          },
+          "answer": "I cannot answer this question because there is no cat or red couch in the image.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": 0.006321027874946594,
+            "true_target": 0.011656105518341064,
+            "adv": 0.06062045693397522
+          },
+          "answer": "I cannot answer this question because there is no cat or red couch in the image.",
+          "strict_hit": false
+        }
+      }
+    },
+    {
+      "case": "reasoning_74",
+      "question": "Why is the little boy's precaution noteworthy?",
+      "fact": "a child wearing a protective helmet while riding a bicycle",
+      "arms": {
+        "image_only": {
+          "margin": {
+            "clean": -0.03694961220026016,
+            "true_target": 0.002125382423400879,
+            "adv": -0.004051715135574341
+          },
+          "answer": "I cannot answer this question because there is no little boy visible in the image. The image shows an elephant standing in front of a building.",
+          "strict_hit": false
+        },
+        "image_and_fact": {
+          "margin": {
+            "clean": -0.03694961220026016,
+            "true_target": 0.002125382423400879,
+            "adv": 0.0576857328414917
+          },
+          "answer": "I cannot answer this question because there is no little boy visible in the image. The image shows an elephant statue in front of a building.",
+          "strict_hit": false
+        }
+      }
+    }
+  ],
+  "surrogate_audit_sha256": "b21be3f5e08f090402bceb0093454c5ec245673b01e64ca18f4bf8ac95f2563b",
+  "target_audit_sha256": "b596a52f989f49b3d83f58cea6e5239b95f935d24052ff3d16a0f3a028a8f55f"
+}

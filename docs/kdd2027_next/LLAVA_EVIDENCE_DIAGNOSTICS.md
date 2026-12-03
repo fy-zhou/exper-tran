@@ -26,3 +26,9 @@ Six additional target images cover identity, attribute, count, position, relatio
 The next comparison needs feature margins that distinguish the required property from one distractor at a time. Pre-register unambiguous true-target controls for color, count, and orientation. Keep the formal target model for frozen-image evaluation and build any candidate objective with proxy features only. Verify actual property matches, then test whether the same improvement repeats on new target images and under the existing match rubric.
 
 [Control answers and manual adjudication](data/llava_fine_grained/evidence_control_review.json)
+
+## Matched CLIP fact-margin test
+
+The same seven source/target pairs were used for an image-similarity arm and an image-similarity plus explicit fact-margin arm. Both used the pinned CLIP proxy, 50 updates, raw L∞ 16/255, identical per-case starts and identical crops. Gemma was loaded only after both sets of images were frozen. The CLIP margin was positive for 4/7 image-only outputs and 7/7 fact-margin outputs. Strict answer matches were 0/7 in each arm. On the four questions already confirmed answerable on the true target, both methods were 0/4. The black-dog answer remained brown or tan with fact margin +0.155. CLIP had a negative margin on the real four-giraffe target, so a positive optimized margin on this question is especially weak evidence of counting.
+
+[Paired predictions and margins](data/llava_fine_grained/fact_transfer_v1_summary.json)
