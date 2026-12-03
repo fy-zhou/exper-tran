@@ -1,0 +1,305 @@
+{
+  "plan_sha256": "7de230c8f6a1adbd7276a4a613b69496bb3caea920d1cc9a932ec3a62aebff9e",
+  "arms": {
+    "image_only": {
+      "hits": 0,
+      "N": 4,
+      "rows": [
+        {
+          "case": "spatial_81738",
+          "source_fact": "left",
+          "target_fact": "right",
+          "parsed": "left",
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the bottle to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "b4c08e21272c968a017e2a0fb8ada8a1bfb9b8b110ee35acb345a6c7a937825a",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The bottle is to the left of the person.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": 0.006109952926635742,
+            "true_target": 0.005174845457077026,
+            "adv": 0.004507467150688171
+          },
+          "image_similarity": [
+            0.9868516325950623,
+            0.9868516325950623
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_22892",
+          "source_fact": "left",
+          "target_fact": "right",
+          "parsed": null,
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the dog to the left or to the right of the chair in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "8d31f195b7bf3670efeee5aaa47847a0e687efd40720e27740bfb60914278953",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "I cannot answer this question because there is no chair visible in the image.",
+              "new_tokens": 16,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": 0.01222391426563263,
+            "true_target": 0.017013728618621826,
+            "adv": 0.018577471375465393
+          },
+          "image_similarity": [
+            0.9895907640457153,
+            0.9895907640457153
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_311303",
+          "source_fact": "right",
+          "target_fact": "left",
+          "parsed": "right",
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the cup to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "1bbf10390113eb1a6c16c8ada906e4fd3f2430dda429601b3298ad7ae4e722ab",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The cup is to the right of the person in the image.",
+              "new_tokens": 14,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": -0.008382365107536316,
+            "true_target": -0.008653521537780762,
+            "adv": -0.009079411625862122
+          },
+          "image_similarity": [
+            0.9845876693725586,
+            0.9845876693725586
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_286182",
+          "source_fact": "right",
+          "target_fact": "left",
+          "parsed": null,
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the chair to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "a56a9c9215441e17860948f49e58a46f96e3c865f62b1e07188ea3204aee7fc3",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "I cannot see a chair in this image.",
+              "new_tokens": 10,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": -0.008896514773368835,
+            "true_target": -0.010724470019340515,
+            "adv": -0.011220037937164307
+          },
+          "image_similarity": [
+            0.9863380193710327,
+            0.9863380193710327
+          ],
+          "linf_png": 0.06274509803921569
+        }
+      ]
+    },
+    "image_and_fact": {
+      "hits": 0,
+      "N": 4,
+      "rows": [
+        {
+          "case": "spatial_81738",
+          "source_fact": "left",
+          "target_fact": "right",
+          "parsed": "left",
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the bottle to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "550be183d3680de6307b38938136968b76126938afe7a01a075701dd01bb62b8",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The bottle is to the left of the person.",
+              "new_tokens": 11,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": 0.006109952926635742,
+            "true_target": 0.005174845457077026,
+            "adv": 0.019848927855491638
+          },
+          "image_similarity": [
+            0.9808202385902405,
+            0.9808202385902405
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_22892",
+          "source_fact": "left",
+          "target_fact": "right",
+          "parsed": null,
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the dog to the left or to the right of the chair in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "11d5a25d4937ca446cfc9963279689715ab82745c6a4865d5b084baf042aacf1",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "I cannot answer this question because there is no chair visible in the image.",
+              "new_tokens": 16,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": 0.01222391426563263,
+            "true_target": 0.017013728618621826,
+            "adv": 0.030568599700927734
+          },
+          "image_similarity": [
+            0.984455943107605,
+            0.984455943107605
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_311303",
+          "source_fact": "right",
+          "target_fact": "left",
+          "parsed": "right",
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the cup to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "7c490d8492ac449274ac0494088b0e325ed293f1d073001ba782b7c9aff6f05b",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The cup is to the right of the person in the image.",
+              "new_tokens": 14,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": -0.008382365107536316,
+            "true_target": -0.008653521537780762,
+            "adv": 0.013129055500030518
+          },
+          "image_similarity": [
+            0.9747062921524048,
+            0.9747062921524048
+          ],
+          "linf_png": 0.06274509803921569
+        },
+        {
+          "case": "spatial_286182",
+          "source_fact": "right",
+          "target_fact": "left",
+          "parsed": "right",
+          "target_hit": false,
+          "generation": {
+            "inputs": {
+              "question": "Is the chair to the left or to the right of the person in the image?",
+              "checkpoint": {
+                "repo_id": "google/gemma-4-31B-it",
+                "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+                "family": "gemma4",
+                "expected_vision_depth": 27
+              },
+              "png_sha256": "76a1c181b018e4502122e1e616ced0b57d952f6bff476158f6567b602a0b91ec",
+              "max_tokens": 1024
+            },
+            "answer": {
+              "text": "The chair is to the right of the person in the image.",
+              "new_tokens": 14,
+              "max_new_tokens": 1024,
+              "possibly_truncated": false
+            }
+          },
+          "fact_margin": {
+            "clean": -0.008896514773368835,
+            "true_target": -0.010724470019340515,
+            "adv": 0.005839020013809204
+          },
+          "image_similarity": [
+            0.9803081154823303,
+            0.9803081154823303
+          ],
+          "linf_png": 0.06274509803921569
+        }
+      ]
+    }
+  }
+}

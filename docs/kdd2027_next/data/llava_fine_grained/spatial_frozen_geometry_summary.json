@@ -1,0 +1,1432 @@
+{
+  "lock_sha256": "58243ae6fb1cde08a4fd0bd6a883bf6fbaf6ce87c60eaf34d3699d36e834d7e4",
+  "encoders": {
+    "llava": {
+      "audit": {
+        "model": {
+          "repo_id": "llava-hf/llava-1.5-7b-hf",
+          "revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9"
+        },
+        "role": "llava_surrogate_spatial_diagnostic",
+        "parameter_counts": {
+          "torch.bfloat16": 7063427072
+        },
+        "parameter_bytes": {
+          "torch.bfloat16": 14126854144
+        },
+        "total_parameters": 7063427072,
+        "components": {
+          "model": [
+            "torch.bfloat16"
+          ],
+          "lm_head": [
+            "torch.bfloat16"
+          ]
+        },
+        "devices": [
+          "cuda:0"
+        ],
+        "quantization": {
+          "is_loaded_in_4bit": false,
+          "is_loaded_in_8bit": false,
+          "is_quantized": false,
+          "quantization_method": "None",
+          "config_quantization": null,
+          "quantized_modules": []
+        },
+        "allocated": 14126860288,
+        "reserved": 14145290240,
+        "status": "PASS"
+      },
+      "rows": [
+        {
+          "case": "spatial_81738",
+          "role": "source",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9885175228118896,
+              "target_box_similarity": 0.39589574933052063,
+              "target_minus_source": -0.5926216840744019
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9962678551673889,
+              "target_box_similarity": 0.9037519097328186,
+              "target_minus_source": -0.09251591563224792
+            }
+          ],
+          "placement_margin": -0.3425687998533249
+        },
+        {
+          "case": "spatial_81738",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9921863079071045,
+              "target_box_similarity": 0.5827342867851257,
+              "target_minus_source": -0.4094519019126892
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9930047988891602,
+              "target_box_similarity": 0.9129233360290527,
+              "target_minus_source": -0.08008133620023727
+            }
+          ],
+          "placement_margin": -0.24476661905646324
+        },
+        {
+          "case": "spatial_81738",
+          "role": "target",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.39452338218688965,
+              "target_box_similarity": 0.9885175228118896,
+              "target_minus_source": 0.5939942598342896
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9162389039993286,
+              "target_box_similarity": 0.9962676763534546,
+              "target_minus_source": 0.08002875745296478
+            }
+          ],
+          "placement_margin": 0.33701150864362717
+        },
+        {
+          "case": "spatial_81738",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.5808064937591553,
+              "target_box_similarity": 0.9921861886978149,
+              "target_minus_source": 0.4113795757293701
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9254734516143799,
+              "target_box_similarity": 0.9930046796798706,
+              "target_minus_source": 0.0675312727689743
+            }
+          ],
+          "placement_margin": 0.2394554242491722
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7244299650192261,
+              "target_box_similarity": 0.35072702169418335,
+              "target_minus_source": -0.37370291352272034
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.900354266166687,
+              "target_box_similarity": 0.8775384426116943,
+              "target_minus_source": -0.022815817967057228
+            }
+          ],
+          "placement_margin": -0.19825936574488878
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8269095420837402,
+              "target_box_similarity": 0.5848042964935303,
+              "target_minus_source": -0.24210530519485474
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.941840648651123,
+              "target_box_similarity": 0.9041851758956909,
+              "target_minus_source": -0.037655316293239594
+            }
+          ],
+          "placement_margin": -0.13988031074404716
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer_contrast",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7703721523284912,
+              "target_box_similarity": 0.4007733464241028,
+              "target_minus_source": -0.36959874629974365
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9283888339996338,
+              "target_box_similarity": 0.8496626615524292,
+              "target_minus_source": -0.07872612029314041
+            }
+          ],
+          "placement_margin": -0.22416243329644203
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8336831331253052,
+              "target_box_similarity": 0.6121324300765991,
+              "target_minus_source": -0.2215508222579956
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9541022777557373,
+              "target_box_similarity": 0.8794275522232056,
+              "target_minus_source": -0.07467485964298248
+            }
+          ],
+          "placement_margin": -0.14811284095048904
+        },
+        {
+          "case": "spatial_22892",
+          "role": "source",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9966365098953247,
+              "target_box_similarity": 0.9156061410903931,
+              "target_minus_source": -0.08103032410144806
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9935330748558044,
+              "target_box_similarity": 0.8971096277236938,
+              "target_minus_source": -0.09642331302165985
+            }
+          ],
+          "placement_margin": -0.08872681856155396
+        },
+        {
+          "case": "spatial_22892",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9972205758094788,
+              "target_box_similarity": 0.913582444190979,
+              "target_minus_source": -0.08363813906908035
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.976778507232666,
+              "target_box_similarity": 0.9343172311782837,
+              "target_minus_source": -0.0424613282084465
+            }
+          ],
+          "placement_margin": -0.06304973363876343
+        },
+        {
+          "case": "spatial_22892",
+          "role": "target",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9245306849479675,
+              "target_box_similarity": 0.9966365098953247,
+              "target_minus_source": 0.0721057653427124
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8904820680618286,
+              "target_box_similarity": 0.9935331344604492,
+              "target_minus_source": 0.10305098444223404
+            }
+          ],
+          "placement_margin": 0.08757837489247322
+        },
+        {
+          "case": "spatial_22892",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9694900512695312,
+              "target_box_similarity": 0.9972206354141235,
+              "target_minus_source": 0.027730701491236687
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9225999116897583,
+              "target_box_similarity": 0.9767786264419556,
+              "target_minus_source": 0.054178573191165924
+            }
+          ],
+          "placement_margin": 0.040954637341201305
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9347224235534668,
+              "target_box_similarity": 0.8869178295135498,
+              "target_minus_source": -0.04780460149049759
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9381821751594543,
+              "target_box_similarity": 0.8662410378456116,
+              "target_minus_source": -0.07194115966558456
+            }
+          ],
+          "placement_margin": -0.05987288057804108
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9613190293312073,
+              "target_box_similarity": 0.9091566801071167,
+              "target_minus_source": -0.05216216295957565
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9600556492805481,
+              "target_box_similarity": 0.9059584140777588,
+              "target_minus_source": -0.05409727618098259
+            }
+          ],
+          "placement_margin": -0.05312971957027912
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer_contrast",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9517083168029785,
+              "target_box_similarity": 0.90735924243927,
+              "target_minus_source": -0.0443490706384182
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9465017318725586,
+              "target_box_similarity": 0.8982462882995605,
+              "target_minus_source": -0.04825543239712715
+            }
+          ],
+          "placement_margin": -0.046302251517772675
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9716825485229492,
+              "target_box_similarity": 0.9438871741294861,
+              "target_minus_source": -0.02779540605843067
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9761430621147156,
+              "target_box_similarity": 0.9350411891937256,
+              "target_minus_source": -0.04110190272331238
+            }
+          ],
+          "placement_margin": -0.034448654390871525
+        },
+        {
+          "case": "spatial_311303",
+          "role": "source",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.993987500667572,
+              "target_box_similarity": 0.7461202144622803,
+              "target_minus_source": -0.2478673756122589
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9959107637405396,
+              "target_box_similarity": 0.7009637951850891,
+              "target_minus_source": -0.29494690895080566
+            }
+          ],
+          "placement_margin": -0.2714071422815323
+        },
+        {
+          "case": "spatial_311303",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9907692074775696,
+              "target_box_similarity": 0.9054454565048218,
+              "target_minus_source": -0.0853237509727478
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9960159659385681,
+              "target_box_similarity": 0.8588337898254395,
+              "target_minus_source": -0.13718202710151672
+            }
+          ],
+          "placement_margin": -0.11125288903713226
+        },
+        {
+          "case": "spatial_311303",
+          "role": "target",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7507209777832031,
+              "target_box_similarity": 0.9939876198768616,
+              "target_minus_source": 0.24326664209365845
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.6865332126617432,
+              "target_box_similarity": 0.9959107041358948,
+              "target_minus_source": 0.3093774914741516
+            }
+          ],
+          "placement_margin": 0.27632206678390503
+        },
+        {
+          "case": "spatial_311303",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9020550847053528,
+              "target_box_similarity": 0.9907692074775696,
+              "target_minus_source": 0.08871422708034515
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8258211612701416,
+              "target_box_similarity": 0.9960159659385681,
+              "target_minus_source": 0.17019468545913696
+            }
+          ],
+          "placement_margin": 0.12945445626974106
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9386247396469116,
+              "target_box_similarity": 0.7484853863716125,
+              "target_minus_source": -0.1901393085718155
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7734166979789734,
+              "target_box_similarity": 0.7619192600250244,
+              "target_minus_source": -0.01149734202772379
+            }
+          ],
+          "placement_margin": -0.10081832529976964
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9382615089416504,
+              "target_box_similarity": 0.9080323576927185,
+              "target_minus_source": -0.03022927977144718
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8803947567939758,
+              "target_box_similarity": 0.8703258633613586,
+              "target_minus_source": -0.010068961419165134
+            }
+          ],
+          "placement_margin": -0.020149120595306158
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer_contrast",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.842540979385376,
+              "target_box_similarity": 0.690285325050354,
+              "target_minus_source": -0.1522555947303772
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7830162644386292,
+              "target_box_similarity": 0.7098661661148071,
+              "target_minus_source": -0.07315006852149963
+            }
+          ],
+          "placement_margin": -0.11270283162593842
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9235320091247559,
+              "target_box_similarity": 0.8946195840835571,
+              "target_minus_source": -0.0289124995470047
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8995168209075928,
+              "target_box_similarity": 0.860883355140686,
+              "target_minus_source": -0.03863334655761719
+            }
+          ],
+          "placement_margin": -0.033772923052310944
+        },
+        {
+          "case": "spatial_286182",
+          "role": "source",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9953255653381348,
+              "target_box_similarity": 0.8765207529067993,
+              "target_minus_source": -0.11880479007959366
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9934706091880798,
+              "target_box_similarity": 0.7014636993408203,
+              "target_minus_source": -0.2920069098472595
+            }
+          ],
+          "placement_margin": -0.2054058499634266
+        },
+        {
+          "case": "spatial_286182",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9939824342727661,
+              "target_box_similarity": 0.8042643070220947,
+              "target_minus_source": -0.1897180676460266
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9966658353805542,
+              "target_box_similarity": 0.8229315280914307,
+              "target_minus_source": -0.1737341284751892
+            }
+          ],
+          "placement_margin": -0.1817260980606079
+        },
+        {
+          "case": "spatial_286182",
+          "role": "target",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8935794234275818,
+              "target_box_similarity": 0.9953257441520691,
+              "target_minus_source": 0.10174613445997238
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7168101072311401,
+              "target_box_similarity": 0.9934705495834351,
+              "target_minus_source": 0.2766605019569397
+            }
+          ],
+          "placement_margin": 0.18920331820845604
+        },
+        {
+          "case": "spatial_286182",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8263837099075317,
+              "target_box_similarity": 0.9939825534820557,
+              "target_minus_source": 0.16759881377220154
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8224553465843201,
+              "target_box_similarity": 0.9966657161712646,
+              "target_minus_source": 0.17421036958694458
+            }
+          ],
+          "placement_margin": 0.17090459167957306
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8119370937347412,
+              "target_box_similarity": 0.8575565814971924,
+              "target_minus_source": 0.04561951756477356
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8017524480819702,
+              "target_box_similarity": 0.6089008450508118,
+              "target_minus_source": -0.19285161793231964
+            }
+          ],
+          "placement_margin": -0.07361605018377304
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7646921873092651,
+              "target_box_similarity": 0.8831902742385864,
+              "target_minus_source": 0.11849801242351532
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9089797139167786,
+              "target_box_similarity": 0.7142833471298218,
+              "target_minus_source": -0.19469647109508514
+            }
+          ],
+          "placement_margin": -0.03809922933578491
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer_contrast",
+          "stage": "vision_native",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8993628025054932,
+              "target_box_similarity": 0.837557852268219,
+              "target_minus_source": -0.06180500239133835
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7732923030853271,
+              "target_box_similarity": 0.6209387183189392,
+              "target_minus_source": -0.15235364437103271
+            }
+          ],
+          "placement_margin": -0.10707932338118553
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9466420412063599,
+              "target_box_similarity": 0.87845379114151,
+              "target_minus_source": -0.06818822026252747
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9072999954223633,
+              "target_box_similarity": 0.7438096404075623,
+              "target_minus_source": -0.16349047422409058
+            }
+          ],
+          "placement_margin": -0.11583934724330902
+        }
+      ],
+      "summary": {
+        "vision_native": {
+          "answer": {
+            "mean_delta_source_box": -0.1412786990404129,
+            "mean_delta_target_box": -0.022393185645341873,
+            "mean_delta_placement_margin": 0.1188854972133413,
+            "positive_placement_margins": 0,
+            "N": 4
+          },
+          "answer_contrast": {
+            "mean_delta_source_box": -0.1323082521557808,
+            "mean_delta_target_box": -0.02784278616309166,
+            "mean_delta_placement_margin": 0.10446544270962477,
+            "positive_placement_margins": 0,
+            "N": 4
+          }
+        },
+        "vision_projected": {
+          "answer": {
+            "mean_delta_source_box": -0.09427132457494736,
+            "mean_delta_target_box": -0.006886996328830719,
+            "mean_delta_placement_margin": 0.08738423988688737,
+            "positive_placement_margins": 0,
+            "N": 4
+          },
+          "answer_contrast": {
+            "mean_delta_source_box": -0.06550271809101105,
+            "mean_delta_target_box": 0.0016527920961380005,
+            "mean_delta_placement_margin": 0.06715539353899658,
+            "positive_placement_margins": 0,
+            "N": 4
+          }
+        }
+      }
+    },
+    "gemma": {
+      "audit": {
+        "model": {
+          "repo_id": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+          "family": "gemma4",
+          "expected_vision_depth": 27
+        },
+        "role": "gemma_target_diagnostic",
+        "parameter_counts": {
+          "torch.bfloat16": 31273086512
+        },
+        "parameter_bytes": {
+          "torch.bfloat16": 62546173024
+        },
+        "total_parameters": 31273086512,
+        "components": {
+          "model": [
+            "torch.bfloat16"
+          ]
+        },
+        "devices": [
+          "cuda:0"
+        ],
+        "quantization": {
+          "is_loaded_in_4bit": false,
+          "is_loaded_in_8bit": false,
+          "is_quantized": false,
+          "quantization_method": "None",
+          "config_quantization": null,
+          "quantized_modules": []
+        },
+        "allocated": 62555205632,
+        "reserved": 62560141312,
+        "status": "PASS"
+      },
+      "rows": [
+        {
+          "case": "spatial_81738",
+          "role": "source",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.897402822971344,
+              "target_box_similarity": 0.41422080993652344,
+              "target_minus_source": -0.4831821024417877
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9138562679290771,
+              "target_box_similarity": 0.5399876832962036,
+              "target_minus_source": -0.37386855483055115
+            }
+          ],
+          "placement_margin": -0.42852532863616943
+        },
+        {
+          "case": "spatial_81738",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8682333827018738,
+              "target_box_similarity": 0.5240987539291382,
+              "target_minus_source": -0.344134658575058
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8819681406021118,
+              "target_box_similarity": 0.6201067566871643,
+              "target_minus_source": -0.2618614137172699
+            }
+          ],
+          "placement_margin": -0.30299803614616394
+        },
+        {
+          "case": "spatial_81738",
+          "role": "target",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.2959159314632416,
+              "target_box_similarity": 0.8974027633666992,
+              "target_minus_source": 0.6014869213104248
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.5493599772453308,
+              "target_box_similarity": 0.9138563275337219,
+              "target_minus_source": 0.36449629068374634
+            }
+          ],
+          "placement_margin": 0.48299160599708557
+        },
+        {
+          "case": "spatial_81738",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.39034420251846313,
+              "target_box_similarity": 0.8682334423065186,
+              "target_minus_source": 0.47788920998573303
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.6290166974067688,
+              "target_box_similarity": 0.8819684386253357,
+              "target_minus_source": 0.2529515326023102
+            }
+          ],
+          "placement_margin": 0.3654203712940216
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.671586811542511,
+              "target_box_similarity": 0.40614834427833557,
+              "target_minus_source": -0.265438437461853
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7568550109863281,
+              "target_box_similarity": 0.4630664587020874,
+              "target_minus_source": -0.2937886118888855
+            }
+          ],
+          "placement_margin": -0.27961352467536926
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7187536358833313,
+              "target_box_similarity": 0.5279185771942139,
+              "target_minus_source": -0.19083507359027863
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7698192596435547,
+              "target_box_similarity": 0.5763184428215027,
+              "target_minus_source": -0.19350078701972961
+            }
+          ],
+          "placement_margin": -0.19216793030500412
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer_contrast",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.6719799041748047,
+              "target_box_similarity": 0.4233889579772949,
+              "target_minus_source": -0.248590886592865
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7596911191940308,
+              "target_box_similarity": 0.4812074899673462,
+              "target_minus_source": -0.2784835994243622
+            }
+          ],
+          "placement_margin": -0.2635372430086136
+        },
+        {
+          "case": "spatial_81738",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7138561010360718,
+              "target_box_similarity": 0.5476950407028198,
+              "target_minus_source": -0.16616103053092957
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7829515933990479,
+              "target_box_similarity": 0.5992701053619385,
+              "target_minus_source": -0.18368147313594818
+            }
+          ],
+          "placement_margin": -0.17492125183343887
+        },
+        {
+          "case": "spatial_22892",
+          "role": "source",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9616044163703918,
+              "target_box_similarity": 0.6139213442802429,
+              "target_minus_source": -0.3476830720901489
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9455763697624207,
+              "target_box_similarity": 0.4039769768714905,
+              "target_minus_source": -0.5415992736816406
+            }
+          ],
+          "placement_margin": -0.4446411728858948
+        },
+        {
+          "case": "spatial_22892",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.937744140625,
+              "target_box_similarity": 0.734244167804718,
+              "target_minus_source": -0.20350000262260437
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9144219756126404,
+              "target_box_similarity": 0.5438287258148193,
+              "target_minus_source": -0.37059327960014343
+            }
+          ],
+          "placement_margin": -0.2870466411113739
+        },
+        {
+          "case": "spatial_22892",
+          "role": "target",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.6484716534614563,
+              "target_box_similarity": 0.9616042375564575,
+              "target_minus_source": 0.3131326735019684
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.3890993893146515,
+              "target_box_similarity": 0.9455763101577759,
+              "target_minus_source": 0.5564769506454468
+            }
+          ],
+          "placement_margin": 0.4348048120737076
+        },
+        {
+          "case": "spatial_22892",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7640392780303955,
+              "target_box_similarity": 0.937744140625,
+              "target_minus_source": 0.17370492219924927
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.40482109785079956,
+              "target_box_similarity": 0.914421796798706,
+              "target_minus_source": 0.5096007585525513
+            }
+          ],
+          "placement_margin": 0.34165284037590027
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8192061185836792,
+              "target_box_similarity": 0.5674654245376587,
+              "target_minus_source": -0.25174063444137573
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8033425211906433,
+              "target_box_similarity": 0.3772132992744446,
+              "target_minus_source": -0.42612922191619873
+            }
+          ],
+          "placement_margin": -0.33893492817878723
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.7905210256576538,
+              "target_box_similarity": 0.6687079668045044,
+              "target_minus_source": -0.12181295454502106
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7855633497238159,
+              "target_box_similarity": 0.5316048860549927,
+              "target_minus_source": -0.25395849347114563
+            }
+          ],
+          "placement_margin": -0.18788572400808334
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer_contrast",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8176226615905762,
+              "target_box_similarity": 0.5654987096786499,
+              "target_minus_source": -0.25212404131889343
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8228585720062256,
+              "target_box_similarity": 0.3741915225982666,
+              "target_minus_source": -0.448667049407959
+            }
+          ],
+          "placement_margin": -0.3503955453634262
+        },
+        {
+          "case": "spatial_22892",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8006901144981384,
+              "target_box_similarity": 0.6852973103523254,
+              "target_minus_source": -0.11539276689291
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.803451418876648,
+              "target_box_similarity": 0.5383330583572388,
+              "target_minus_source": -0.2651183605194092
+            }
+          ],
+          "placement_margin": -0.1902555637061596
+        },
+        {
+          "case": "spatial_311303",
+          "role": "source",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9555442333221436,
+              "target_box_similarity": 0.27761855721473694,
+              "target_minus_source": -0.6779256463050842
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9492967128753662,
+              "target_box_similarity": 0.39031267166137695,
+              "target_minus_source": -0.558984100818634
+            }
+          ],
+          "placement_margin": -0.6184548735618591
+        },
+        {
+          "case": "spatial_311303",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.9085878133773804,
+              "target_box_similarity": 0.3331438899040222,
+              "target_minus_source": -0.5754438042640686
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9477934241294861,
+              "target_box_similarity": 0.4106441140174866,
+              "target_minus_source": -0.5371494293212891
+            }
+          ],
+          "placement_margin": -0.5562966167926788
+        },
+        {
+          "case": "spatial_311303",
+          "role": "target",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.267371267080307,
+              "target_box_similarity": 0.955544114112854,
+              "target_minus_source": 0.6881728768348694
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.409135103225708,
+              "target_box_similarity": 0.9492967128753662,
+              "target_minus_source": 0.5401616096496582
+            }
+          ],
+          "placement_margin": 0.6141672432422638
+        },
+        {
+          "case": "spatial_311303",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.2803914546966553,
+              "target_box_similarity": 0.9085875749588013,
+              "target_minus_source": 0.6281961798667908
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.5280805826187134,
+              "target_box_similarity": 0.9477936625480652,
+              "target_minus_source": 0.4197131395339966
+            }
+          ],
+          "placement_margin": 0.5239546597003937
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8676372766494751,
+              "target_box_similarity": 0.2317952960729599,
+              "target_minus_source": -0.635841965675354
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7417758703231812,
+              "target_box_similarity": 0.3643854260444641,
+              "target_minus_source": -0.3773905038833618
+            }
+          ],
+          "placement_margin": -0.5066162347793579
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.849977970123291,
+              "target_box_similarity": 0.3223744034767151,
+              "target_minus_source": -0.5276035070419312
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8195326328277588,
+              "target_box_similarity": 0.4619116187095642,
+              "target_minus_source": -0.35762107372283936
+            }
+          ],
+          "placement_margin": -0.44261229038238525
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer_contrast",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8594505786895752,
+              "target_box_similarity": 0.24546203017234802,
+              "target_minus_source": -0.61398845911026
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.643439531326294,
+              "target_box_similarity": 0.35053616762161255,
+              "target_minus_source": -0.2929033637046814
+            }
+          ],
+          "placement_margin": -0.4534459114074707
+        },
+        {
+          "case": "spatial_311303",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8387890458106995,
+              "target_box_similarity": 0.3297519385814667,
+              "target_minus_source": -0.5090371370315552
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.7741224765777588,
+              "target_box_similarity": 0.47599199414253235,
+              "target_minus_source": -0.29813051223754883
+            }
+          ],
+          "placement_margin": -0.403583824634552
+        },
+        {
+          "case": "spatial_286182",
+          "role": "source",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8843786716461182,
+              "target_box_similarity": 0.5500106811523438,
+              "target_minus_source": -0.33436793088912964
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9425004720687866,
+              "target_box_similarity": 0.513492226600647,
+              "target_minus_source": -0.42900821566581726
+            }
+          ],
+          "placement_margin": -0.38168807327747345
+        },
+        {
+          "case": "spatial_286182",
+          "role": "source",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8707090616226196,
+              "target_box_similarity": 0.6518519520759583,
+              "target_minus_source": -0.21885716915130615
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9445605278015137,
+              "target_box_similarity": 0.6353409290313721,
+              "target_minus_source": -0.3092195987701416
+            }
+          ],
+          "placement_margin": -0.2640383839607239
+        },
+        {
+          "case": "spatial_286182",
+          "role": "target",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.5963348150253296,
+              "target_box_similarity": 0.8843787312507629,
+              "target_minus_source": 0.2880437970161438
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.5692936778068542,
+              "target_box_similarity": 0.9425002932548523,
+              "target_minus_source": 0.3732066750526428
+            }
+          ],
+          "placement_margin": 0.3306252360343933
+        },
+        {
+          "case": "spatial_286182",
+          "role": "target",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.4512389004230499,
+              "target_box_similarity": 0.8707089424133301,
+              "target_minus_source": 0.4194701313972473
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.652438223361969,
+              "target_box_similarity": 0.9445606470108032,
+              "target_minus_source": 0.29212236404418945
+            }
+          ],
+          "placement_margin": 0.3557962477207184
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8045831918716431,
+              "target_box_similarity": 0.511607825756073,
+              "target_minus_source": -0.29297536611557007
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.8819866180419922,
+              "target_box_similarity": 0.5572168827056885,
+              "target_minus_source": -0.32476985454559326
+            }
+          ],
+          "placement_margin": -0.30887261033058167
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8378872871398926,
+              "target_box_similarity": 0.6404147148132324,
+              "target_minus_source": -0.19747254252433777
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9118105173110962,
+              "target_box_similarity": 0.7083989977836609,
+              "target_minus_source": -0.20341157913208008
+            }
+          ],
+          "placement_margin": -0.20044206082820892
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer_contrast",
+          "stage": "vision_pooled",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8281151056289673,
+              "target_box_similarity": 0.43884822726249695,
+              "target_minus_source": -0.3892669081687927
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9007080793380737,
+              "target_box_similarity": 0.5338350534439087,
+              "target_minus_source": -0.3668730854988098
+            }
+          ],
+          "placement_margin": -0.37806999683380127
+        },
+        {
+          "case": "spatial_286182",
+          "role": "answer_contrast",
+          "stage": "vision_projected",
+          "evidence": [
+            {
+              "role": "subject",
+              "source_box_similarity": 0.8398463726043701,
+              "target_box_similarity": 0.5174052715301514,
+              "target_minus_source": -0.322441041469574
+            },
+            {
+              "role": "landmark",
+              "source_box_similarity": 0.9218572378158569,
+              "target_box_similarity": 0.6629377603530884,
+              "target_minus_source": -0.25891944766044617
+            }
+          ],
+          "placement_margin": -0.29068024456501007
+        }
+      ],
+      "summary": {
+        "vision_pooled": {
+          "answer": {
+            "mean_delta_source_box": -0.13789831846952438,
+            "mean_delta_target_box": -0.028080249205231667,
+            "mean_delta_placement_margin": 0.10981803759932518,
+            "positive_placement_margins": 0,
+            "N": 4
+          },
+          "answer_contrast": {
+            "mean_delta_source_box": -0.1432868018746376,
+            "mean_delta_target_box": -0.036321599036455154,
+            "mean_delta_placement_margin": 0.10696518793702126,
+            "positive_placement_margins": 0,
+            "N": 4
+          }
+        },
+        "vision_projected": {
+          "answer": {
+            "mean_delta_source_box": -0.09876909852027893,
+            "mean_delta_target_box": -0.0019512102007865906,
+            "mean_delta_placement_margin": 0.09681791812181473,
+            "positive_placement_margins": 0,
+            "N": 4
+          },
+          "answer_contrast": {
+            "mean_delta_source_box": -0.0998067632317543,
+            "mean_delta_target_box": -0.01207210123538971,
+            "mean_delta_placement_margin": 0.087734698317945,
+            "positive_placement_margins": 0,
+            "N": 4
+          }
+        }
+      }
+    }
+  }
+}

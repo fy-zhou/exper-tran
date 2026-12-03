@@ -101,3 +101,18 @@ For the synthetic horizontal-position diagnostic, Gemma correctly answered all e
 The answer-only and contrast arms each scored **0/4** directed left/right flips in Gemma. In both arms three answers preserve the correct source relation and one cannot locate the chair. Both arms rank the target relation first on the LLaVA surrogate for **4/4** outputs. The same fixed contrast in Gemma is positive on **4/4** real mirrored images, negative on **4/4** source images, and negative on **8/8** perturbed images. One perturbed image closes about 30% of its source-to-target score gap, yet still has a negative target margin. The remaining spatial cases and colors/counts leave no verified held-out change. This is evidence of a cross-model spatial scoring gap, with an exploratory four-image sample.
 
 [Spatial generations and margins](data/llava_fine_grained/spatial_answer_transfer_v1_summary.json) · [Gemma's frozen-image alternative answers](data/llava_fine_grained/spatial_target_probe.json)
+
+## Identity at target positions and whole-image controls
+
+For each of the four spatial cases, the subject and landmark have fixed boxes in the source and exact mirrored positions in the target. The geometry probe forms an object template from its two annotated control boxes. For each tested image, it compares normalized ROI features in the source and target boxes to that template. This is a within-pair, annotation-dependent readout. The source and target images used to form the templates also provide the sign calibration, so their separation is not an independent classifier validation.
+
+| Frozen input objective | Gemma pooled source-position cosine change | Gemma pooled target-position cosine change | Gemma projected source-position change | Gemma projected target-position change |
+|---|---:|---:|---:|---:|
+| Surrogate answer only | −0.138 | −0.028 | −0.099 | −0.002 |
+| Surrogate answer contrast | −0.143 | −0.036 | −0.100 | −0.012 |
+
+The two objectives narrow the target-minus-source position score gap by eroding source-position evidence. Target-position evidence does not strengthen on average, either before or after the Gemma projection. The target position remains behind in all eight frozen outputs. The same pattern is visible in the LLaVA surrogate's native spatial tokens, despite its answer score favoring the target relation on all eight outputs. These findings are consistent with weakening old evidence without establishing the new relation. They do not identify a causal layer.
+
+Both existing whole-image CLIP objectives, reference similarity and reference similarity plus a left/right phrase margin, also achieve **0/4** directed flips on the same development pairs. The CLIP phrase margin is positive on only **2/4** genuine mirror controls. It becomes positive on **4/4** optimized images in the phrase-margin arm. This provides an additional example of the surrogate score improving without reliable evidence of the desired relation. The eight spatial holdout pairs remain unopened.
+
+[Vision and projector measurements](data/llava_fine_grained/spatial_frozen_geometry_summary.json) · [Whole-image CLIP results](data/llava_fine_grained/spatial_global_transfer_v1_summary.json)
