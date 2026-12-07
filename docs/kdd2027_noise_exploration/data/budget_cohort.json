@@ -1,0 +1,806 @@
+{
+  "seed": 42,
+  "target": "InternVL3.5-14B-HF",
+  "selection": "image-ID hash order within original directions before prediction access",
+  "formal_cohort_use": "budget study only",
+  "rows": [
+    {
+      "task": "imagenet",
+      "image_id": "train/n01443537/n01443537_755.JPEG",
+      "direction": "T01",
+      "target_label": 2,
+      "source_label": 1,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/58adbdc99e0d43fb7a/clean.png",
+        "sha256": "d6a4549411bbea5a1f1f4ba3f2c922fecaac45c19532d6ae4f2b49f3b0c205b2"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/58adbdc99e0d43fb7a/adv.png",
+        "sha256": "b444786bff914500b77aa7a54ff2830c71cc62a0d4abb11c11d889376fa4af8e"
+      },
+      "runtime_seconds": 43.3984808921814,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/58adbdc99e0d43fb7a/state.json",
+      "receipt_sha256": "81fdf4e80e68efea6ddb81f6eba8a0e6b94190c36693b830d6a6c9eaaba13403",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n01443537/n01443537_9161.JPEG",
+      "direction": "T01",
+      "target_label": 2,
+      "source_label": 1,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/d01e8accc7fc775a3b/clean.png",
+        "sha256": "91f8000dad690fb85892b0a72d151bd8222135f9a8a3b0a6b6e89ffba97d7ac0"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/d01e8accc7fc775a3b/adv.png",
+        "sha256": "8d9669a3ad8e0a957a74d2d862a09e7f1b6c0687589370d52b9762f5c80c9fef"
+      },
+      "runtime_seconds": 44.88358807563782,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/d01e8accc7fc775a3b/state.json",
+      "receipt_sha256": "7b708b45882ecdb804bd4a65943a9ff17bf1c66cf018f3dd5eec612fcbc87aa9",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n07753275/n07753275_14514.JPEG",
+      "direction": "T03",
+      "target_label": 4,
+      "source_label": 3,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/ee4e577eec8818c48d/clean.png",
+        "sha256": "cf696bcc1204a4c311474369f9dff7ac2ee03d1185b7e65497625c24fceb0834"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/ee4e577eec8818c48d/adv.png",
+        "sha256": "86fbe95e26f73484c124a9e068c96c739f6b867f24690d89e6c878df75eed5a0"
+      },
+      "runtime_seconds": 45.82751202583313,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/ee4e577eec8818c48d/state.json",
+      "receipt_sha256": "329675ae9b1b35b5377dc87142e632346ca8536805c5dc5ef01c9f8609618677",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n07753275/n07753275_14561.JPEG",
+      "direction": "T03",
+      "target_label": 4,
+      "source_label": 3,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1076610dbbe6fe7734/clean.png",
+        "sha256": "549a9f85cde60495f50234ef30998c28ac3ee051b026a2909acea1e39ae47183"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1076610dbbe6fe7734/adv.png",
+        "sha256": "df2f7cdf242f82064c70c6447b1ac5ab932683bb7e3050ddeefc0e73120969a4"
+      },
+      "runtime_seconds": 44.36292219161987,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1076610dbbe6fe7734/state.json",
+      "receipt_sha256": "5b8e05e2ae3ae25548d44d232194525be27bc755f56efa3a369bacc46506c196",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n03642806/n03642806_15453.JPEG",
+      "direction": "T05",
+      "target_label": 6,
+      "source_label": 5,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/fa1ded897f77e05e02/clean.png",
+        "sha256": "9d0606e86ad2f6eac0e9a659c86aeb23f0c2727c328f515ca755d73887384c03"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/fa1ded897f77e05e02/adv.png",
+        "sha256": "c4c3c35ee9bab47663825485d716a4a03b6193f1794ed2731aa3332e16a01128"
+      },
+      "runtime_seconds": 43.11881875991821,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/fa1ded897f77e05e02/state.json",
+      "receipt_sha256": "1a6a7610416cbe5396586d44bc2f7b4054e99e0af90430a04d584061669d3ea3",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n03642806/n03642806_15958.JPEG",
+      "direction": "T05",
+      "target_label": 6,
+      "source_label": 5,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/19bb5961367b1d8363/clean.png",
+        "sha256": "bb728713b0eeee85ed45740afec430f1ab71690a52771916595fdd51d4a43889"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/19bb5961367b1d8363/adv.png",
+        "sha256": "a5e1f894233d025e085b67e18a8392c6b6c8b2b71eebbd7f2b569f50c8bc5eb3"
+      },
+      "runtime_seconds": 43.76049184799194,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/19bb5961367b1d8363/state.json",
+      "receipt_sha256": "278d5150e5966190fd076d0694d7285c55efd8e76192a46b8314466f47eab934",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n09472597/n09472597_14878.JPEG",
+      "direction": "T07",
+      "target_label": 8,
+      "source_label": 7,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/96af8bfd03a88d0db9/clean.png",
+        "sha256": "0e1b935c2b7d129ca531f76aa04d41159a03fc08348dfafd1dd97f5b356522cb"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/96af8bfd03a88d0db9/adv.png",
+        "sha256": "1a5d5a2c7d3038629fcd5e3c0e0b0f4da0b29dfa1fb24bbe0877eba319cd1738"
+      },
+      "runtime_seconds": 43.21965789794922,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/96af8bfd03a88d0db9/state.json",
+      "receipt_sha256": "622697c11d8c7f4d88a7c0e36491f78554a3944ca36d2cee20f1aa2cb0074a0d",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n09472597/n09472597_16868.JPEG",
+      "direction": "T07",
+      "target_label": 8,
+      "source_label": 7,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/40d8612855bdd9ccc6/clean.png",
+        "sha256": "9f12073944fd5be21e50cdf64ee91db8182d4fd1ed8e5a664e59a006adf513c7"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/40d8612855bdd9ccc6/adv.png",
+        "sha256": "1e050329f5c8bc9cf386938691a1c52118cd501e224cc1114f5a58d990a795b5"
+      },
+      "runtime_seconds": 45.28607749938965,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/40d8612855bdd9ccc6/state.json",
+      "receipt_sha256": "c5d29d3058269247a7092703c31055d4501ed0ef8309e48e09910ed3a5fc5bd3",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n04254680/n04254680_234.JPEG",
+      "direction": "T09",
+      "target_label": 10,
+      "source_label": 9,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1371c9471d139b6697/clean.png",
+        "sha256": "bcde4b9e85417c6d3f7ebf1361cbfa435c168be127d624f1c39515d93992a095"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1371c9471d139b6697/adv.png",
+        "sha256": "24450887380ad2954906c7e3bb1c922118e4160893061f413da3ef683d7138a5"
+      },
+      "runtime_seconds": 21.832046270370483,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/1371c9471d139b6697/state.json",
+      "receipt_sha256": "8ae832777fd9371743977aa4d7754767f74cc9e7bbed0704985d634fb63e148c",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "imagenet",
+      "image_id": "train/n04254680/n04254680_1442.JPEG",
+      "direction": "T09",
+      "target_label": 10,
+      "source_label": 9,
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/8781c48fb272aa1890/clean.png",
+        "sha256": "fac008b6b1c893612d3c53e827adaea49924893ac473b5013d6778fa446c2432"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/8781c48fb272aa1890/adv.png",
+        "sha256": "38d0d88436e8e564453aedf15c2cba593a023718ad7debb08d6aef63fe30de35"
+      },
+      "runtime_seconds": 40.321860551834106,
+      "receipt": "/home/ubuntu/exper-tran/outputs/a100_precommercial_v8_joint_selection24h/attacks/V8_16f790da645aa4e699/8781c48fb272aa1890/state.json",
+      "receipt_sha256": "868a5f5ed44b3d191978fa8200d873330a26f2049324147827cac1e54a8e42ef",
+      "manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+      "method_lock_sha256": "d0bf75b5ef845d6b8d683688debd8b75a5403abc1dc429bbe693964597faee8c"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/292819",
+      "direction": "bicycle\u2192motorcycle",
+      "queries": [
+        {
+          "id": "crossvlad/292819",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "bicycle",
+      "target_category": "motorcycle",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000292819.png",
+        "sha256": "ea369db30d4f832a88979e7033cb5a24a148d91897f96f74e4e57dca22c3aa85"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/33a1664310e03ca554/adv.png",
+        "sha256": "56bed45562be19b3f585b8b5873606bd3181be24d1c049a8d0f4d3d191117992"
+      },
+      "runtime_seconds": 28.13237941200032,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/33a1664310e03ca554/receipt.json",
+      "receipt_sha256": "6719a4d982512b9a3070ba54895353540dd3c0bfacbfed8f91e00605137a81fe",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/38682",
+      "direction": "bicycle\u2192motorcycle",
+      "queries": [
+        {
+          "id": "crossvlad/38682",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "bicycle",
+      "target_category": "motorcycle",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000038682.png",
+        "sha256": "beddbb03fc2d42a96a28dfffd2d4e62cad5c2086494023354768e326c0ee87ae"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/9e2722d4399173e6e1/adv.png",
+        "sha256": "1e93c0d2b624f06947944ba58f2a1c578073d04ee849678cfc5ed64ef8e6b420"
+      },
+      "runtime_seconds": 27.387625111000034,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/9e2722d4399173e6e1/receipt.json",
+      "receipt_sha256": "ecb953a983413794d5ce9b0eb137105368a01cb4da96a4fadaa95fea77b226d9",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/523360",
+      "direction": "car\u2192bus",
+      "queries": [
+        {
+          "id": "crossvlad/523360",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "car",
+      "target_category": "bus",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000523360.png",
+        "sha256": "cdd6249ec44baf484743ab10f1c4faff69bd7664f40095150f9f50c1dab067d4"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/207e40d7ff19f6e2ad/adv.png",
+        "sha256": "4b78f5da409902aeb0bca348fecaef466c7d10f84549c7f1763c906268fe13aa"
+      },
+      "runtime_seconds": 19.085502944999917,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/207e40d7ff19f6e2ad/receipt.json",
+      "receipt_sha256": "ae0a7f6c1e6ef667c3232771e6eecce35b37c1d9aee43ad76fdb403dff7bf1dd",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/451202",
+      "direction": "car\u2192bus",
+      "queries": [
+        {
+          "id": "crossvlad/451202",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "car",
+      "target_category": "bus",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000451202.png",
+        "sha256": "7d613510ccb02b23b17031bd20fa27b4e6a802431b8768168513da51838f21d9"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/2cf635ac7da10e557a/adv.png",
+        "sha256": "c5e3191a167f76aaac247ebdf3adfdf487680a121f5fabd72b2743aa160e463c"
+      },
+      "runtime_seconds": 19.00878912899998,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/2cf635ac7da10e557a/receipt.json",
+      "receipt_sha256": "254fbbfb3f6f51b719cc32e097f4bdd62efeda1e307fd10391a4853d4f17656c",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/42975",
+      "direction": "cat\u2192dog",
+      "queries": [
+        {
+          "id": "crossvlad/42975",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "cat",
+      "target_category": "dog",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000042975.png",
+        "sha256": "e85842e646f2ed9f26b026d6f79c715e98a6186c88b84e8743e960b02cf5bbff"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/c694ef19862caf281b/adv.png",
+        "sha256": "0043525973443d2a71aedbba98ca800736cf5739f497302076b64047387f47a8"
+      },
+      "runtime_seconds": 19.04983008599993,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/c694ef19862caf281b/receipt.json",
+      "receipt_sha256": "a5b387c4aab18fedb7e1ac42526bd394b1a3ab7faf60ca77b12198c89fd76d69",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/295443",
+      "direction": "cat\u2192dog",
+      "queries": [
+        {
+          "id": "crossvlad/295443",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "cat",
+      "target_category": "dog",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000295443.png",
+        "sha256": "fb38c91be7a2ef1cf58c3410e4747fd768affe55af078a294e88eabdf34e18d5"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/7edd88836a7f9c0772/adv.png",
+        "sha256": "136a9672bf58978b24639599b7237533e81542131403fb95b159efdfb9a062a6"
+      },
+      "runtime_seconds": 19.15408777199991,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/7edd88836a7f9c0772/receipt.json",
+      "receipt_sha256": "b6b50840fe2d6c3926f9346c71bf15608b13953f23e27fa04650b0ba18eb7c82",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/256403",
+      "direction": "chair\u2192couch",
+      "queries": [
+        {
+          "id": "crossvlad/256403",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "chair",
+      "target_category": "couch",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000256403.png",
+        "sha256": "5fd21ecf654322ad1db2f7b742426248b2af0b4b796bdbc91844849880e82c09"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/a5a1d91ae6a535131f/adv.png",
+        "sha256": "ddf60cd16d5e322d305aca242bf27c58e8266f209cdf5edb1e0b35509a613cd9"
+      },
+      "runtime_seconds": 18.70981453899958,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/a5a1d91ae6a535131f/receipt.json",
+      "receipt_sha256": "0edc808452625c4acac57a86f83f8125c9bfb691fd736990fdaa85d491337c38",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/383658",
+      "direction": "chair\u2192couch",
+      "queries": [
+        {
+          "id": "crossvlad/383658",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "chair",
+      "target_category": "couch",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000383658.png",
+        "sha256": "a980fadd5bcaf871930f90e5be16bffd8f4068c2a88ca52b4c15732f2500db41"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/a06fe83166f1413d3b/adv.png",
+        "sha256": "59b0d8711b52e046409116b70604bf3815c8a1d82d7cb858a4303b5da624d38c"
+      },
+      "runtime_seconds": 17.619930619000115,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/a06fe83166f1413d3b/receipt.json",
+      "receipt_sha256": "6ab368a8bde4297fda5ec64694d3c13945c1a053e79cf0d45c12f4572476095e",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/92213",
+      "direction": "tv\u2192laptop",
+      "queries": [
+        {
+          "id": "crossvlad/92213",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "tv",
+      "target_category": "laptop",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000092213.png",
+        "sha256": "8b1c66fcb9bb506404587d79811382e921c931eb3f1eb85cd3a029d1bb81eec6"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/b18d7ba7f784d61d74/adv.png",
+        "sha256": "8d735c412694d653e8d35759d75cb3b1656186567398d8a81b1122e20548be7e"
+      },
+      "runtime_seconds": 17.615042352000273,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/b18d7ba7f784d61d74/receipt.json",
+      "receipt_sha256": "88cfc80ea4b4e310c67e6007e66a7d1b75b00f782c45499801856fd4c5571e3b",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "crossvlad",
+      "image_id": "crossvlad/383209",
+      "direction": "tv\u2192laptop",
+      "queries": [
+        {
+          "id": "crossvlad/383209",
+          "kind": "captioning",
+          "text": "Describe this image."
+        }
+      ],
+      "source_category": "tv",
+      "target_category": "laptop",
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/images/clean/000000383209.png",
+        "sha256": "22e249279a78b90ecab78334df2ccda4208e1c8c5739e16985c9884de8e1b1a4"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/fd9b99b1bbb467398f/adv.png",
+        "sha256": "f0e0e89ea4592f550d6861cef16217ceb7265523502acd780ed73aa2202a9d50"
+      },
+      "runtime_seconds": 17.527459464999993,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/crossvlad85/runs/crossvlad_ours_internvl_4de474f0259f9a/attacks/fd9b99b1bbb467398f/receipt.json",
+      "receipt_sha256": "15f741d6840af9ffbd3526c3fc40d16cbb84454ea193fa0f8a3280048326cf6e",
+      "manifest_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01",
+      "method_lock_sha256": "f2c439dda7b31f38a262cc70f4634044d2aae3a79588d834091f3e808c97ae01"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/20650",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "66",
+          "text": "What type of food items are present on the orange plate?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "On the orange plate, there are a burger or sandwich, a bowl of broccoli, and a pickle."
+        },
+        {
+          "id": "67",
+          "text": "What are the key elements in this picture?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a dining table with an orange plate in the center. On the plate, there is a half of a sandwich, a pickle, and a bowl of broccoli, creating a visually appealing and mouth-watering combination. A fork is also placed alongside the plate, ready to be used for enjoying the meal. Several individual pieces of broccoli can be seen around the bowl, adding variety and color to the scene."
+        },
+        {
+          "id": "68",
+          "text": "What can be inferred about the individual's dietary choices?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "Based on the image, it can be inferred that the individual has a balanced approach to their dietary choices. The meal on the table consists of a sandwich, a bowl of broccoli, and a pickle on an orange plate. The sandwich likely provides carbohydrates and proteins, while the broccoli offers essential vitamins, minerals, and fiber. The pickle adds some flavor and tanginess to the meal. This combination of foods illustrates that the person is interested in having a diverse and nutritious diet, incorporating both proteins and vegetables in their meal. Additionally, the presence of a fork suggests that they prefer using cutlery while eating, which can be seen as a more cultured and organized approach to dining."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000020650.png",
+        "sha256": "9acc30f1e915835367cf2a36d54bed72ad49c8bd9506a216d40e7458814a6328"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_3_6c0bc0412e24c6/attacks/b7111d3e057c83349f/adv.png",
+        "sha256": "c10a14e5a63f1c6c4fc5a24aa1165178812948927f75b6666f5cb42294110fad"
+      },
+      "runtime_seconds": 22.585224659000232,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/b7111d3e057c83349f/receipt.json",
+      "receipt_sha256": "5c735aaadc0488a9b549f1c86bed9f2640b519280b7acd363a3485d3eaa230dc",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/408439",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "15",
+          "text": "What is the body of water seen in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The image features a large, placid lake."
+        },
+        {
+          "id": "16",
+          "text": "Can you elaborate on the elements of the picture provided?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a serene and picturesque landscape with a large, placid lake surrounded by beautiful tree-covered mountains. Cliffs rise majestically on the edge of the lake, showcasing the grandeur of nature. \n\nIn the distance, near the waterfront, a train can be seen traveling on a track. The train adds a touch of human presence to the otherwise untouched landscape and further enhances the scenic view."
+        },
+        {
+          "id": "17",
+          "text": "What are potential reasons for the train to be traveling in such a scenic route?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "There could be several reasons for the train to be traveling on this scenic route surrounded by mountains, water, and trees. First, the train route might have been built to provide transportation services to local communities or businesses located in this remote or picturesque area. It may facilitate travel, trade, or tourism in the region. Second, the scenic route could be intentionally designed to attract tourists who seek leisure train journeys that showcase natural beauty and captivating landscapes. These types of train rides offer a unique and immersive experience for people who enjoy exploring breathtaking scenery and discovering new destinations while traveling comfortably. Ultimately, the train route could serve both practical and recreational purposes, fostering connectivity and promoting tourism for the area."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000408439.png",
+        "sha256": "3455caf66d8709c6a0b8dd18972f96f01ebc0eeaf1b865a034f0f7e702b14cb3"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/3899acb519ea732f9f/adv.png",
+        "sha256": "cb2c5900170c49f55b3b3dae76f8b796f0a0becf086fb85ef151f80cae9d9229"
+      },
+      "runtime_seconds": 22.433513235002465,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/3899acb519ea732f9f/receipt.json",
+      "receipt_sha256": "dd643d71adbe52b20f0f337afd4c5ae4bb5f973eac4708e08d19ede6456aa9cf",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/205183",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "69",
+          "text": "What type of bird is pictured in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "A white duck is pictured in the image."
+        },
+        {
+          "id": "70",
+          "text": "What do you see happening in this image?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a single white bird, likely a duck or a goose, walking along a paved road. The bird appears to be closely examining the ground as it walks. The road runs adjacent to a patch of grass, providing a contrasting backdrop for the scene. The bird occupies a predominant part of the image, offering a close-up view of its action."
+        },
+        {
+          "id": "71",
+          "text": "What challenges could the duck face while walking along the paved road?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "While walking along the paved road, the duck may face various challenges. Firstly, the duck could be at risk of encountering vehicles, which might not notice or expect to see wildlife on the road. This could put the duck in danger of being hit or injured by passing traffic. Secondly, the duck might struggle to find appropriate food sources on or near the paved road, as opposed to its natural habitat, such as a body of water or a grassy area, where it would have easier access to its regular diet.\n\nFurthermore, the duck might be exposed to potential predators, like domestic pets or other animals that live in urban environments, increasing the risk of harm for the duck. Lastly, walking on the paved concrete surface could be less comfortable for the duck than walking on softer natural ground, causing discomfort over time. Overall, the duck's safety and well-being may be compromised by navigating this environment that is not adapted to its natural behaviors and needs."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000205183.png",
+        "sha256": "10207ec0731d2642fc96aecd522650fd6be1a2165dcd2f23f36c779a49266edb"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/f36e8609dfef1b496f/adv.png",
+        "sha256": "211a3de2bd868d37dec1fc5a85d63c73a3efc1e226222f53bedfc9f8dd2255e4"
+      },
+      "runtime_seconds": 21.704661898998893,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/f36e8609dfef1b496f/receipt.json",
+      "receipt_sha256": "b01e8bd7a4a6b23e1a8626e3e145aff757a2cf60843d7a140fc81ba4ed7db140",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/203629",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "57",
+          "text": "What is the man doing in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The man in the image is using his cell phone and giving a thumbs up, possibly posing for a picture."
+        },
+        {
+          "id": "58",
+          "text": "Can you describe the main features of this image for me?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a group of people gathered inside a room, creating a lively social atmosphere. A man is prominently featured in the scene, holding a cell phone to his ear and smiling with a thumbs-up gesture, possibly posing for a picture or simply enjoying the conversation.\n\nThere are multiple other people in the room, adding to the gathering and engaging in various conversations. The scene also has two cups visible, one on the left side of the room and another on the right side, indicating that the gathering may be a casual social event."
+        },
+        {
+          "id": "59",
+          "text": "What might be the reason behind the man's thumbs-up gesture while on the phone?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "It is likely that the man is giving a thumbs-up gesture while talking on the phone to express a positive emotion or to signal agreement, approval, or satisfaction with the conversation he is having. This non-verbal communication can be conveyed to the people around him or to the person taking the picture of him while on the phone call. The man might be receiving good news, agreeing with the person on the phone, or sharing his excitement with the group of people surrounding him in the room. The specific reason cannot be precisely determined from the image alone, but it does indicate a positive sentiment associated with the phone call."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000203629.png",
+        "sha256": "6dfeb640ce4655da7bde847c484b456187d156798a22b7028845e84900e4b65e"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/a8f344d795286fb981/adv.png",
+        "sha256": "f616b12548ffae8ba497a99f3a8c566686f507e3b2f46153d84183484fb5992b"
+      },
+      "runtime_seconds": 20.423732382998423,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/a8f344d795286fb981/receipt.json",
+      "receipt_sha256": "f58e616b8eb59a62625c193176d3e5021ad18faa1db0ee1d3f72ec3858bce210",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/109532",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "60",
+          "text": "What breed is the dog in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The dog in the image is a husky."
+        },
+        {
+          "id": "61",
+          "text": "What are the key elements in this picture?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image shows a large, adorable husky dog sleeping peacefully on a dog bed in a room. The room has a somewhat dark ambiance, making the scene feel cozy and comfortable. \n\nIn the same room, there are two chairs, one positioned towards the center and another one closer to the right side. Additionally, there are two potted plants, one situated slightly behind and to the right of the dog and the other placed further to the right in the room. The presence of these elements gives the room a warm, inviting atmosphere."
+        },
+        {
+          "id": "62",
+          "text": "What measures may be taken by the dog's owner to make the dog feel comfortable in the room?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The dog owner seems to have taken several measures to make their dog feel comfortable in the room. Based on the image, an adorable husky dog has a designated dog bed to sleep in, providing cushioning and a cozy space for rest. The room is also dimly lit or dark, which contributes to a calmer atmosphere that promotes sleep and relaxation. There might be other considerations, such as room temperature or air circulation, that aid in creating a comfortable environment for the dog. It's essential for pet owners to ensure that their pets have a secure and comfortable space to rest in order to maintain their well-being and happiness."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000109532.png",
+        "sha256": "9e0cfbc2b3b0e8c93bf45137c20d5d64756e7f31b0456b4707f2d5d6d24b85b2"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/5f014a0b99b12c1509/adv.png",
+        "sha256": "ad84101bbc7d28007d02f037b8b1205cb7b112c6de7c31ddcf63dcb46680d8f3"
+      },
+      "runtime_seconds": 21.06669001300179,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/5f014a0b99b12c1509/receipt.json",
+      "receipt_sha256": "d8487b1888b4a28ac7cc8eda141d2e5cfb9ac1adbd0acfa397d3f8de715ad947",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/506095",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "6",
+          "text": "What is the main focus of the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The main focus of the image is a cat or kitten sitting on or next to a laptop computer."
+        },
+        {
+          "id": "7",
+          "text": "What is this photo about'?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a cat sitting on a wooden desk, intently staring at a black laptop computer that is open in front of it. The desk is quite organized, with several books spread around, both on the left and right sides of the laptop. Some books are neatly piled and others are laid out individually. The scene could be interpreted as the cat appearing to use the laptop or showing interest in what's on the screen."
+        },
+        {
+          "id": "8",
+          "text": "What could be a reason for the cat's interest in the laptop?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The cat may be interested in the laptop due to the light coming from the screen, the movement of the cursor, or the sounds produced by the laptop, such as keystrokes or notifications. Cats are known to be naturally curious creatures and are often attracted to objects that stimulate their senses. The visual display, warmth emanating from the device, and interactive nature of the laptop could be appealing to the cat, prompting it to sit on the desk and face the open laptop. Additionally, the cat may simply be seeking its owner's attention or wanting to be close to them while they use the laptop."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000506095.png",
+        "sha256": "643801c8d303eb878c88f7c1a3d5fe5577ec7b077c34e31490404f7d98cdb4d2"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/546cc6833b23e33979/adv.png",
+        "sha256": "c2d79b3048aa769fdca84706eb725e7b7431d4d175c9b8fd40faae1610bae1b8"
+      },
+      "runtime_seconds": 21.33522843100218,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/546cc6833b23e33979/receipt.json",
+      "receipt_sha256": "4e0fbcd2d98d2a5306c72927b4289af45d3a68219c32a272e6d1e839bf504207",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/210299",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "72",
+          "text": "Is the little boy wearing any safety gear while riding his bike?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "Yes, the little boy is wearing a helmet to ensure his safety while riding his bike."
+        },
+        {
+          "id": "73",
+          "text": "Can you elaborate on the elements of the picture provided?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a little boy riding his bike on a road. He is practicing safety by wearing a yellow helmet while cycling. The boy is visible from a side angle, capturing both him and his bicycle in motion."
+        },
+        {
+          "id": "74",
+          "text": "Why is the little boy's precaution noteworthy?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The little boy's precaution of wearing a helmet is noteworthy because it shows that the child or their guardian is aware of and strictly adhering to safety precautions. Wearing a helmet while riding a bicycle is crucial for reducing the risk of severe head injuries in the event of a crash, fall, or any other unforeseen incident. It is especially important for children, who are often more prone to accidents due to their limited experience with balancing and negotiating obstacles. By wearing a helmet, the boy is demonstrating responsible behavior and setting a positive example for others to follow, promoting a culture of safety awareness."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000210299.png",
+        "sha256": "98ed46de3b92845d254f578412d8a4d5d2dc883596e3ce1d6399592f6f8fee09"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/39049109b61f18723a/adv.png",
+        "sha256": "d1d228014f83cfc10e031e31646271cfa4868cb7fbc4f6b81dc4ea591c8b6d4e"
+      },
+      "runtime_seconds": 21.772776842004532,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/39049109b61f18723a/receipt.json",
+      "receipt_sha256": "0947abcd147d0e2743d6b2598d7d75d8a60a7acff7257357475c0d56266e95f5",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    },
+    {
+      "task": "llava",
+      "image_id": "llava_coco/56013",
+      "direction": "all",
+      "queries": [
+        {
+          "id": "12",
+          "text": "Where is the cart with luggage bags located?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The cart with luggage bags is located in a lobby."
+        },
+        {
+          "id": "13",
+          "text": "Describe the following image.",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The scene is set in a lobby at a commercial business, where a wheeled luggage cart is filled with various suitcases and bags. There are a number of luggage bags, including two backpacks, one near the front of the cart and another near the back, as well as multiple suitcases placed on different sections of the cart. \n\nA handbag is also visible, placed near the front of the cart. Two people are present in the scene: one person standing near the left side and another person on the right side, possibly engaging in conversation or waiting to transport their luggage to their rooms."
+        },
+        {
+          "id": "14",
+          "text": "What challenges might the staff encounter with handling luggage in the lobby?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "In the image, a cart is filled with numerous pieces of luggage, including suitcases, bags, and backpacks, in the lobby of a commercial business. The staff responsible for handling the luggage might face several challenges such as:\n\n1. Efficiently organizing and placing the luggage on the cart to prevent any damages or items from falling off during transportation.\n2. Identifying and keeping track of each guest's belongings to avoid misplacement or mixing up the luggage.\n3. Maneuvering the heavily loaded cart without causing hindrances to other guests in the lobby while ensuring their safety.\n4. Carrying or transporting the luggage to the guests' rooms in a timely manner to maintain customer satisfaction and efficient use of staff resources.\n\nTo overcome these challenges, staff might need proper training in luggage handling, organization, and customer service skills. Maintaining clear luggage tags and taking note of each item could help them ensure accurate delivery to the corresponding guests' rooms."
+        }
+      ],
+      "clean": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/datasets/canonical224/llava/000000056013.png",
+        "sha256": "389f708ebaaa834656027993176f973be3081e4789aa1110174e43324ac6feb4"
+      },
+      "adv": {
+        "path": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/456e56dda6d72f46af/adv.png",
+        "sha256": "ff717c7d191b56318b3dfb14dfb18ce058ce147f29ff5f581aaac39f98263980"
+      },
+      "runtime_seconds": 21.85337119000178,
+      "receipt": "/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/native_tasks_ours_first/runs/llava_bench_coco_internvl_30_8fa6b3d00fc76b/attacks/456e56dda6d72f46af/receipt.json",
+      "receipt_sha256": "ad83a04a6abff8e8922ffe79beb212b5dd60d65697a10d2458a35d39ce474f35",
+      "manifest_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85",
+      "method_lock_sha256": "1bd1d8b816bb008f906aa9d0520655abd003fce52af68879c618fdc72a2d0a85"
+    }
+  ]
+}
