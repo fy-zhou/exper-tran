@@ -1,0 +1,58 @@
+{
+  "source_sha256": "aafef5f857e3de2489e6f812aa26baeb623104c74f5325e6be4e5d290be599c3",
+  "existing_control": {
+    "version": "8.1",
+    "model_order": [
+      "CLIP ViT-L/14",
+      "Qwen3.5-2B",
+      "Gemma 4 E2B-it"
+    ],
+    "family": "internvl",
+    "validator": "InternVL3.5-8B-HF",
+    "layers": {
+      "CLIP ViT-L/14": [
+        5,
+        11,
+        17,
+        23
+      ],
+      "Qwen3.5-2B": [
+        5,
+        11,
+        17,
+        23
+      ],
+      "Gemma 4 E2B-it": [
+        3,
+        7,
+        11,
+        15
+      ]
+    },
+    "split": "smoke",
+    "steps": 50,
+    "seed": 42,
+    "epsilon": 0.03137254901960784,
+    "alpha": 0.00392156862745098,
+    "momentum": 1.0,
+    "pull": 0.5,
+    "push": 0.5,
+    "DI": true,
+    "CLS": 0,
+    "patch": 0,
+    "parameter_dtype": "bfloat16",
+    "fusion": "equal_per_image_L1_proxy_gradient_mean",
+    "layer_reduction": "mean_before_proxy_normalization",
+    "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+    "id": "step8_smoke_control_71912db4d04f",
+    "label": "control"
+  },
+  "existing_cohort_sha256": "fd2d186b8e13b2cbf439dbd367573e2e95598aafe73374c2eb703a3697869a2b",
+  "scope": "Only CLIP pooling changes. Other proxies and all class reference means are unchanged.",
+  "mask": "Fixed raw-clean-grid positions reused through input diversity on the same output canvas. CLS excluded.",
+  "token_count": "128/256 per CLIP layer in each masked arm",
+  "arms": [
+    "low_clean_norm",
+    "random"
+  ]
+}

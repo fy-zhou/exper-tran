@@ -1,0 +1,166 @@
+{
+  "conditions": [
+    {
+      "version": "8.1",
+      "model_order": [
+        "CLIP ViT-L/14",
+        "Qwen3.5-2B",
+        "Gemma 4 E2B-it"
+      ],
+      "family": "internvl",
+      "validator": "InternVL3.5-8B-HF",
+      "layers": {
+        "CLIP ViT-L/14": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Qwen3.5-2B": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Gemma 4 E2B-it": [
+          3,
+          7,
+          11,
+          15
+        ]
+      },
+      "split": "smoke",
+      "steps": 50,
+      "seed": 42,
+      "epsilon": 0.03137254901960784,
+      "alpha": 0.00392156862745098,
+      "momentum": 1.0,
+      "pull": 0.5,
+      "push": 0.5,
+      "DI": true,
+      "CLS": 0,
+      "patch": 0,
+      "parameter_dtype": "bfloat16",
+      "fusion": "equal_per_image_L1_proxy_gradient_mean",
+      "layer_reduction": "mean_before_proxy_normalization",
+      "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+      "id": "token8_low_clean_norm_371a32a9b4d5",
+      "label": "low_clean_norm",
+      "token_selection": "low_clean_norm",
+      "token_protocol_sha256": "682f0b1e24ae0c770ae36dc62cf185a85c004ba51593f0ca88ce5a066a1234e2"
+    },
+    {
+      "version": "8.1",
+      "model_order": [
+        "CLIP ViT-L/14",
+        "Qwen3.5-2B",
+        "Gemma 4 E2B-it"
+      ],
+      "family": "internvl",
+      "validator": "InternVL3.5-8B-HF",
+      "layers": {
+        "CLIP ViT-L/14": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Qwen3.5-2B": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Gemma 4 E2B-it": [
+          3,
+          7,
+          11,
+          15
+        ]
+      },
+      "split": "smoke",
+      "steps": 50,
+      "seed": 42,
+      "epsilon": 0.03137254901960784,
+      "alpha": 0.00392156862745098,
+      "momentum": 1.0,
+      "pull": 0.5,
+      "push": 0.5,
+      "DI": true,
+      "CLS": 0,
+      "patch": 0,
+      "parameter_dtype": "bfloat16",
+      "fusion": "equal_per_image_L1_proxy_gradient_mean",
+      "layer_reduction": "mean_before_proxy_normalization",
+      "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+      "id": "token8_random_ed6590d45462",
+      "label": "random",
+      "token_selection": "random",
+      "token_protocol_sha256": "682f0b1e24ae0c770ae36dc62cf185a85c004ba51593f0ca88ce5a066a1234e2"
+    }
+  ],
+  "comparisons": {
+    "full_vs_random": {
+      "N": 10,
+      "hits_first": 7,
+      "hits_second": 8,
+      "unique_gains": 1,
+      "unique_losses": 0,
+      "exploratory_p": 1.0
+    },
+    "full_vs_low_clean_norm": {
+      "N": 10,
+      "hits_first": 7,
+      "hits_second": 8,
+      "unique_gains": 1,
+      "unique_losses": 0,
+      "exploratory_p": 1.0
+    },
+    "random_vs_low_clean_norm": {
+      "N": 10,
+      "hits_first": 8,
+      "hits_second": 8,
+      "unique_gains": 0,
+      "unique_losses": 0,
+      "exploratory_p": 1.0
+    }
+  },
+  "image_hits": {
+    "full": {
+      "train/n01443537/n01443537_1062.JPEG": true,
+      "train/n01443537/n01443537_522.JPEG": true,
+      "train/n07753275/n07753275_15687.JPEG": true,
+      "train/n07753275/n07753275_17884.JPEG": true,
+      "train/n03642806/n03642806_15476.JPEG": false,
+      "train/n03642806/n03642806_13580.JPEG": true,
+      "train/n09472597/n09472597_15102.JPEG": true,
+      "train/n09472597/n09472597_12484.JPEG": true,
+      "train/n04254680/n04254680_158.JPEG": false,
+      "train/n04254680/n04254680_1511.JPEG": false
+    },
+    "low_clean_norm": {
+      "train/n01443537/n01443537_1062.JPEG": true,
+      "train/n01443537/n01443537_522.JPEG": true,
+      "train/n07753275/n07753275_15687.JPEG": true,
+      "train/n07753275/n07753275_17884.JPEG": true,
+      "train/n03642806/n03642806_15476.JPEG": false,
+      "train/n03642806/n03642806_13580.JPEG": true,
+      "train/n09472597/n09472597_15102.JPEG": true,
+      "train/n09472597/n09472597_12484.JPEG": true,
+      "train/n04254680/n04254680_158.JPEG": false,
+      "train/n04254680/n04254680_1511.JPEG": true
+    },
+    "random": {
+      "train/n01443537/n01443537_1062.JPEG": true,
+      "train/n01443537/n01443537_522.JPEG": true,
+      "train/n07753275/n07753275_15687.JPEG": true,
+      "train/n07753275/n07753275_17884.JPEG": true,
+      "train/n03642806/n03642806_15476.JPEG": false,
+      "train/n03642806/n03642806_13580.JPEG": true,
+      "train/n09472597/n09472597_15102.JPEG": true,
+      "train/n09472597/n09472597_12484.JPEG": true,
+      "train/n04254680/n04254680_158.JPEG": false,
+      "train/n04254680/n04254680_1511.JPEG": true
+    }
+  }
+}

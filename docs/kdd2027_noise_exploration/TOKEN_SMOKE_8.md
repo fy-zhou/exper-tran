@@ -7,3 +7,15 @@ The diagnostic concerns selection of visual tokens for surrogate pooling. The he
 The isolated runtime is under `outputs/kdd2027_noise_method_exploration/token_smoke_8_v1/` on persistent storage. It records per-image attack and inference provenance and reuses completed PNGs on resumption. The worker yields between updates while baseline work is active.
 
 [Related literature](LITERATURE_REVIEW.md) · [Frozen diagnostic](MECHANISM_ANALYSIS.md)
+
+## Completed comparison
+
+| CLIP pooling | Hits on matched smoke | Paired gains versus full | Paired losses versus full |
+| --- | ---: | ---: | ---: |
+| Full | 7/10 | — | — |
+| Random 128 tokens | 8/10 | 1 | 0 |
+| Low clean norm, 128 tokens | 8/10 | 1 | 0 |
+
+Both masks gained the same image. Every matched targeted outcome is identical between the two masked conditions. The fixed-count control therefore gives no support for selecting low-norm tokens. The net gain over full pooling is one image and paired exact p is 1.0. This result remains exploratory.
+
+[Per-image outcomes](data/token_smoke_8/summary.json) · [Protocol](data/token_smoke_8/token_protocol.json) · [BF16 validator audit](data/token_smoke_8/validator_bf16.json)

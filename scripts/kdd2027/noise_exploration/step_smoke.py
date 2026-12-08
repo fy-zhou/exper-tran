@@ -79,8 +79,11 @@ def use_gpu(cap_gib):
         # The baseline owner is allowed three workers capped at 20 GiB each.
         # Admit only if the observed phase and this slot fit under its next-phase
         # worst-case budget, or when evaluation has priority and owns the GPU.
-        state = OUT / "direct8"
-        if any(p.exists() for p in state.glob("remaining_attempt.*/evaluation_status")):
+        evaluator = subprocess.run(
+            ["pgrep", "-f", r"python([^ ]*) .*[/](direct_evaluate|resume_evaluation)\.py "],
+            capture_output=True,
+        )
+        if evaluator.returncode == 0:
             raise RuntimeError("Baseline target evaluation has priority")
         # Refuse to hold a second large model when a baseline target has loaded.
         if total - free > 32 * 2**30:
@@ -88,7 +91,7 @@ def use_gpu(cap_gib):
     torch.cuda.set_per_process_memory_fraction(cap_gib * 2**30 / total)
 
 
-def attack(conditions_list, cohort):
+def attack(conditions_list, cohort, *, step_size=None):
     import torch
     from attack_optimizers import differentiable_resize_pad, normalize_pixel_gradients
     from primary_ml_cka.artifacts.png import assert_png_linf, save_png_tensor
@@ -125,7 +128,7 @@ def attack(conditions_list, cohort):
             torch.cuda.reset_peak_memory_stats()
             started = time.monotonic()
             sharing = baseline_running()
-            for _ in range(c["steps"]):
+            for step in range(c["steps"]):
                 tick = time.monotonic()
                 adv = adv.detach().requires_grad_(True)
                 rng_state = di.get_state()
@@ -147,7 +150,8 @@ def attack(conditions_list, cohort):
                     if not model._v8resident:
                         model.to("cpu")
                 momentum += normalize_pixel_gradients(torch.stack(gradients)).mean(0)
-                adv = torch.maximum(torch.minimum(adv - momentum.sign() * c["alpha"], clean + RADIUS), clean - RADIUS).clamp(0, 1)
+                alpha = c["alpha"] if step_size is None else step_size(c, step)
+                adv = torch.maximum(torch.minimum(adv - momentum.sign() * alpha, clean + RADIUS), clean - RADIUS).clamp(0, 1)
                 trace.append(losses)
                 if sharing:
                     time.sleep(3 * (time.monotonic() - tick))
