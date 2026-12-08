@@ -1,0 +1,28 @@
+{
+  "source_sha256": "c0af2e4e66a494cc5d1bc34600b12075bd849d53c5409aeddc074c42dd7d6d6f",
+  "matched_records": 44,
+  "summary": {
+    "crossvlad": {
+      "N": 10,
+      "identical_answers": 0,
+      "archived_16": 8,
+      "scaled_8": 7,
+      "direct_8": 5,
+      "direct_only": 0,
+      "scaled_only": 2
+    },
+    "imagenet": {
+      "N": 10,
+      "identical_answers": 7,
+      "archived_16": 9,
+      "scaled_8": 5,
+      "direct_8": 8,
+      "direct_only": 3,
+      "scaled_only": 0
+    },
+    "llava": {
+      "N": 24,
+      "identical_answers": 0
+    }
+  }
+}
