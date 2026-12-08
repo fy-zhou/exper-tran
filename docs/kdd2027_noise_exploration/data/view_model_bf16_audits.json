@@ -1,0 +1,253 @@
+[
+  {
+    "model_name": "CLIP ViT-L/14",
+    "repo_id": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "role": "frozen_view_diagnostic",
+    "audited_utc": "2026-12-08T02:18:59.394225+00:00",
+    "total_parameter_count": 427616513,
+    "floating_parameter_count": 427616513,
+    "parameter_counts_by_dtype": {
+      "bfloat16": 427616513
+    },
+    "parameter_bytes_by_dtype": {
+      "bfloat16": 855233026
+    },
+    "parameter_counts_by_device": {
+      "cuda:0": 427616513
+    },
+    "vision_encoder_parameter_counts_by_dtype": {
+      "bfloat16": 303966208
+    },
+    "vision_encoder_parameter_bytes_by_dtype": {
+      "bfloat16": 607932416
+    },
+    "language_backbone_parameter_counts_by_dtype": {
+      "bfloat16": 123060480
+    },
+    "language_backbone_parameter_bytes_by_dtype": {
+      "bfloat16": 246120960
+    },
+    "multimodal_projector_parameter_counts_by_dtype": {},
+    "multimodal_projector_parameter_bytes_by_dtype": {},
+    "other_parameter_counts_by_dtype": {
+      "bfloat16": 589825
+    },
+    "sample_parameter_names_by_dtype": {
+      "bfloat16": [
+        "logit_scale",
+        "text_model.embeddings.token_embedding.weight",
+        "text_model.embeddings.position_embedding.weight",
+        "text_model.encoder.layers.0.self_attn.k_proj.weight",
+        "text_model.encoder.layers.0.self_attn.k_proj.bias",
+        "text_model.encoder.layers.0.self_attn.v_proj.weight",
+        "text_model.encoder.layers.0.self_attn.v_proj.bias",
+        "text_model.encoder.layers.0.self_attn.q_proj.weight",
+        "text_model.encoder.layers.0.self_attn.q_proj.bias",
+        "text_model.encoder.layers.0.self_attn.out_proj.weight",
+        "text_model.encoder.layers.0.self_attn.out_proj.bias",
+        "text_model.encoder.layers.0.layer_norm1.weight",
+        "text_model.encoder.layers.0.layer_norm1.bias",
+        "text_model.encoder.layers.0.mlp.fc1.weight",
+        "text_model.encoder.layers.0.mlp.fc1.bias",
+        "text_model.encoder.layers.0.mlp.fc2.weight",
+        "text_model.encoder.layers.0.mlp.fc2.bias",
+        "text_model.encoder.layers.0.layer_norm2.weight",
+        "text_model.encoder.layers.0.layer_norm2.bias",
+        "text_model.encoder.layers.1.self_attn.k_proj.weight"
+      ]
+    },
+    "vision_depth": 24,
+    "quantization": {
+      "is_loaded_in_4bit": false,
+      "is_loaded_in_8bit": false,
+      "is_quantized": false,
+      "quantization_method": "None",
+      "config_quantization": null,
+      "quantized_modules": []
+    },
+    "device_placement": {
+      "parameter_counts_by_device": {
+        "cuda:0": 427616513
+      },
+      "hf_device_map": null
+    },
+    "cuda_memory": {
+      "cuda_allocated_bytes": 873200128,
+      "cuda_reserved_bytes": 905969664,
+      "cuda_allocated_gib": 0.8132309913635254,
+      "cuda_reserved_gib": 0.84375
+    },
+    "all_floating_parameters_bf16": true,
+    "status": "pass",
+    "load_sequence": 7
+  },
+  {
+    "model_name": "Qwen3.5-2B",
+    "repo_id": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "role": "frozen_view_diagnostic",
+    "audited_utc": "2026-12-08T02:19:00.430893+00:00",
+    "total_parameter_count": 2213241664,
+    "floating_parameter_count": 2213241664,
+    "parameter_counts_by_dtype": {
+      "bfloat16": 2213241664
+    },
+    "parameter_bytes_by_dtype": {
+      "bfloat16": 4426483328
+    },
+    "parameter_counts_by_device": {
+      "cuda:0": 2213241664
+    },
+    "vision_encoder_parameter_counts_by_dtype": {
+      "bfloat16": 306242560
+    },
+    "vision_encoder_parameter_bytes_by_dtype": {
+      "bfloat16": 612485120
+    },
+    "language_backbone_parameter_counts_by_dtype": {
+      "bfloat16": 1881825088
+    },
+    "language_backbone_parameter_bytes_by_dtype": {
+      "bfloat16": 3763650176
+    },
+    "multimodal_projector_parameter_counts_by_dtype": {
+      "bfloat16": 25174016
+    },
+    "multimodal_projector_parameter_bytes_by_dtype": {
+      "bfloat16": 50348032
+    },
+    "other_parameter_counts_by_dtype": {},
+    "sample_parameter_names_by_dtype": {
+      "bfloat16": [
+        "model.visual.patch_embed.proj.weight",
+        "model.visual.patch_embed.proj.bias",
+        "model.visual.pos_embed.weight",
+        "model.visual.blocks.0.norm1.weight",
+        "model.visual.blocks.0.norm1.bias",
+        "model.visual.blocks.0.norm2.weight",
+        "model.visual.blocks.0.norm2.bias",
+        "model.visual.blocks.0.attn.qkv.weight",
+        "model.visual.blocks.0.attn.qkv.bias",
+        "model.visual.blocks.0.attn.proj.weight",
+        "model.visual.blocks.0.attn.proj.bias",
+        "model.visual.blocks.0.mlp.linear_fc1.weight",
+        "model.visual.blocks.0.mlp.linear_fc1.bias",
+        "model.visual.blocks.0.mlp.linear_fc2.weight",
+        "model.visual.blocks.0.mlp.linear_fc2.bias",
+        "model.visual.blocks.1.norm1.weight",
+        "model.visual.blocks.1.norm1.bias",
+        "model.visual.blocks.1.norm2.weight",
+        "model.visual.blocks.1.norm2.bias",
+        "model.visual.blocks.1.attn.qkv.weight"
+      ]
+    },
+    "vision_depth": 24,
+    "quantization": {
+      "is_loaded_in_4bit": false,
+      "is_loaded_in_8bit": false,
+      "is_quantized": false,
+      "quantization_method": "None",
+      "config_quantization": null,
+      "quantized_modules": []
+    },
+    "device_placement": {
+      "parameter_counts_by_device": {
+        "cuda:0": 2213241664
+      },
+      "hf_device_map": null
+    },
+    "cuda_memory": {
+      "cuda_allocated_bytes": 4426506752,
+      "cuda_reserved_bytes": 4431282176,
+      "cuda_allocated_gib": 4.1225056648254395,
+      "cuda_reserved_gib": 4.126953125
+    },
+    "all_floating_parameters_bf16": true,
+    "status": "pass",
+    "load_sequence": 8
+  },
+  {
+    "model_name": "Gemma 4 E2B-it",
+    "repo_id": "google/gemma-4-E2B-it",
+    "revision": "3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+    "role": "frozen_view_diagnostic",
+    "audited_utc": "2026-12-08T02:19:05.113965+00:00",
+    "total_parameter_count": 5104297504,
+    "floating_parameter_count": 5104297504,
+    "parameter_counts_by_dtype": {
+      "bfloat16": 5104297504
+    },
+    "parameter_bytes_by_dtype": {
+      "bfloat16": 10208595008
+    },
+    "parameter_counts_by_device": {
+      "cuda:0": 5104297504
+    },
+    "vision_encoder_parameter_counts_by_dtype": {
+      "bfloat16": 168544256
+    },
+    "vision_encoder_parameter_bytes_by_dtype": {
+      "bfloat16": 337088512
+    },
+    "language_backbone_parameter_counts_by_dtype": {
+      "bfloat16": 4628569344
+    },
+    "language_backbone_parameter_bytes_by_dtype": {
+      "bfloat16": 9257138688
+    },
+    "multimodal_projector_parameter_counts_by_dtype": {},
+    "multimodal_projector_parameter_bytes_by_dtype": {},
+    "other_parameter_counts_by_dtype": {
+      "bfloat16": 307183904
+    },
+    "sample_parameter_names_by_dtype": {
+      "bfloat16": [
+        "model.vision_tower.patch_embedder.position_embedding_table",
+        "model.vision_tower.patch_embedder.input_proj.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.q_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.k_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.v_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.o_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.q_norm.weight",
+        "model.vision_tower.encoder.layers.0.self_attn.k_norm.weight",
+        "model.vision_tower.encoder.layers.0.mlp.gate_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.mlp.up_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.mlp.down_proj.linear.weight",
+        "model.vision_tower.encoder.layers.0.input_layernorm.weight",
+        "model.vision_tower.encoder.layers.0.post_attention_layernorm.weight",
+        "model.vision_tower.encoder.layers.0.pre_feedforward_layernorm.weight",
+        "model.vision_tower.encoder.layers.0.post_feedforward_layernorm.weight",
+        "model.vision_tower.encoder.layers.1.self_attn.q_proj.linear.weight",
+        "model.vision_tower.encoder.layers.1.self_attn.k_proj.linear.weight",
+        "model.vision_tower.encoder.layers.1.self_attn.v_proj.linear.weight",
+        "model.vision_tower.encoder.layers.1.self_attn.o_proj.linear.weight",
+        "model.vision_tower.encoder.layers.1.self_attn.q_norm.weight"
+      ]
+    },
+    "vision_depth": 16,
+    "quantization": {
+      "is_loaded_in_4bit": false,
+      "is_loaded_in_8bit": false,
+      "is_quantized": false,
+      "quantization_method": "None",
+      "config_quantization": null,
+      "quantized_modules": []
+    },
+    "device_placement": {
+      "parameter_counts_by_device": {
+        "cuda:0": 5104297504
+      },
+      "hf_device_map": null
+    },
+    "cuda_memory": {
+      "cuda_allocated_bytes": 10209115648,
+      "cuda_reserved_bytes": 10309599232,
+      "cuda_allocated_gib": 9.50797986984253,
+      "cuda_reserved_gib": 9.6015625
+    },
+    "all_floating_parameters_bf16": true,
+    "status": "pass",
+    "load_sequence": 9
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "attempt": 1,
+    "worker": "clip",
+    "exit_status": 1,
+    "reason": "AttributeError: 'tuple' object has no attribute 'detach'"
+  },
+  {
+    "attempt": 1,
+    "worker": "qwen",
+    "exit_status": 1,
+    "reason": "AttributeError: 'tuple' object has no attribute 'detach'"
+  },
+  {
+    "attempt": 1,
+    "worker": "gemma",
+    "exit_status": 1,
+    "reason": "AttributeError: 'tuple' object has no attribute 'detach'"
+  },
+  {
+    "attempt": 2,
+    "worker": "clip",
+    "exit_status": 1,
+    "reason": "AttributeError: 'str' object has no attribute 'with_suffix'"
+  },
+  {
+    "attempt": 2,
+    "worker": "qwen",
+    "exit_status": 1,
+    "reason": "AttributeError: 'str' object has no attribute 'with_suffix'"
+  },
+  {
+    "attempt": 2,
+    "worker": "gemma",
+    "exit_status": 1,
+    "reason": "AttributeError: 'str' object has no attribute 'with_suffix'"
+  }
+]

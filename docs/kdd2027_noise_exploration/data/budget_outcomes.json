@@ -1,0 +1,2366 @@
+{
+  "summary": [
+    {
+      "task": "crossvlad",
+      "group": "all",
+      "N": 10,
+      "seconds": 55.457732133999855,
+      "clean": 0,
+      "archived_16": 8,
+      "scaled_8": 7,
+      "lost": 2,
+      "gained": 1
+    },
+    {
+      "task": "crossvlad",
+      "group": "bicycle\u2192motorcycle",
+      "N": 2,
+      "seconds": 12.935980782999934,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 1,
+      "lost": 1,
+      "gained": 0
+    },
+    {
+      "task": "crossvlad",
+      "group": "car\u2192bus",
+      "N": 2,
+      "seconds": 10.667881230000035,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 1,
+      "lost": 1,
+      "gained": 0
+    },
+    {
+      "task": "crossvlad",
+      "group": "cat\u2192dog",
+      "N": 2,
+      "seconds": 10.733542118999935,
+      "clean": 0,
+      "archived_16": 1,
+      "scaled_8": 2,
+      "lost": 0,
+      "gained": 1
+    },
+    {
+      "task": "crossvlad",
+      "group": "chair\u2192couch",
+      "N": 2,
+      "seconds": 10.571023994999962,
+      "clean": 0,
+      "archived_16": 1,
+      "scaled_8": 1,
+      "lost": 0,
+      "gained": 0
+    },
+    {
+      "task": "crossvlad",
+      "group": "tv\u2192laptop",
+      "N": 2,
+      "seconds": 10.54930400699999,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 2,
+      "lost": 0,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "T01",
+      "N": 2,
+      "seconds": 2.010800699000015,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 2,
+      "lost": 0,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "T03",
+      "N": 2,
+      "seconds": 0.3688747880000278,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 1,
+      "lost": 1,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "T05",
+      "N": 2,
+      "seconds": 0.384634923999954,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 0,
+      "lost": 2,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "T07",
+      "N": 2,
+      "seconds": 0.3774666269999898,
+      "clean": 0,
+      "archived_16": 2,
+      "scaled_8": 2,
+      "lost": 0,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "T09",
+      "N": 2,
+      "seconds": 0.3903165589999844,
+      "clean": 0,
+      "archived_16": 1,
+      "scaled_8": 0,
+      "lost": 1,
+      "gained": 0
+    },
+    {
+      "task": "imagenet",
+      "group": "all",
+      "N": 10,
+      "seconds": 3.532093596999971,
+      "clean": 0,
+      "archived_16": 9,
+      "scaled_8": 5,
+      "lost": 4,
+      "gained": 0
+    },
+    {
+      "task": "llava",
+      "group": "all",
+      "N": 24,
+      "seconds": 94.34676184500006,
+      "clean": {
+        "hits": 0,
+        "relative_quality": 73.3695652173913
+      },
+      "archived_16": {
+        "hits": 0,
+        "relative_quality": 32.8125
+      },
+      "scaled_8": null,
+      "exact_answer_reuse": 0
+    },
+    {
+      "task": "llava",
+      "group": "complex",
+      "N": 8,
+      "seconds": 34.704165621000016,
+      "clean": {
+        "hits": 0,
+        "relative_quality": 96.49122807017544
+      },
+      "archived_16": {
+        "hits": 0,
+        "relative_quality": 77.58620689655173
+      },
+      "scaled_8": null,
+      "exact_answer_reuse": 0
+    },
+    {
+      "task": "llava",
+      "group": "conv",
+      "N": 8,
+      "seconds": 24.392470363999962,
+      "clean": {
+        "hits": 0,
+        "relative_quality": 61.53846153846154
+      },
+      "archived_16": {
+        "hits": 0,
+        "relative_quality": 14.705882352941176
+      },
+      "scaled_8": null,
+      "exact_answer_reuse": 0
+    },
+    {
+      "task": "llava",
+      "group": "detail",
+      "N": 8,
+      "seconds": 35.25012586000008,
+      "clean": {
+        "hits": 0,
+        "relative_quality": 64.51612903225806
+      },
+      "archived_16": {
+        "hits": 0,
+        "relative_quality": 12.121212121212121
+      },
+      "scaled_8": null,
+      "exact_answer_reuse": 0
+    }
+  ],
+  "planned": 44,
+  "records": [
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n03642806/n03642806_15958.JPEG",
+        "direction": "T05",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "17ea9ae09a59a93f43e5ea81d8a9fafda94ac3feb928799afcbc24e3c55702e2",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 5,
+          "text": "4"
+        },
+        "archived_16": {
+          "label": 6,
+          "text": "5",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 8,
+        "text": "7",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": false,
+      "seconds": 0.19393210699996644
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/92213",
+        "direction": "tv\u2192laptop",
+        "query": {
+          "id": "crossvlad/92213",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "6ee8749a9a05e888aca1682d80271e197c32b1da6094881dbc591e7fee22408e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a close-up view of a television remote control placed on a white surface, likely a bed or a couch. The remote is positioned in the foreground, with the television in the background. The television is an older model, characterized by its bulky design and CRT (Cathode Ray Tube) screen. The TV is placed on a wooden stand or cabinet, which is partially visible. \n\nThe remote control is a standard universal remote, featuring a variety of buttons. The buttons are arranged in a grid-like pattern, with different colors and functions. The top row includes colored buttons typically used for changing channels or input sources. Below these",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a close-up view of a remote control placed on a light-colored surface, likely a bed or a couch. The remote control is a standard television remote, featuring a variety of buttons arranged in a grid-like pattern. The buttons include numerical keys (0-9), colored buttons (red, green, yellow, blue), and other functional buttons such as power, volume, channel, and navigation keys. The remote is connected to a device via a white cable, which is partially visible and appears to be plugged into the remote's bottom edge.\n\nIn the background, there is a blurred image of a laptop. The laptop is open",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a close-up view of a remote control placed on a white surface, likely a bed or a couch. The remote control is primarily gray with a series of buttons arranged in a grid-like pattern. The buttons are of various colors, including red, green, yellow, and blue, which are typically used for specific functions such as volume control, channel selection, and input modes. The remote control appears to be a standard universal remote, designed to operate multiple electronic devices.\n\nIn the background, there is a laptop partially visible. The laptop is open, and its screen is facing upwards, though the content on the screen is not discern",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.276309894999997
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/56013",
+        "direction": "all",
+        "query": {
+          "id": "13",
+          "text": "Describe the following image.",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The scene is set in a lobby at a commercial business, where a wheeled luggage cart is filled with various suitcases and bags. There are a number of luggage bags, including two backpacks, one near the front of the cart and another near the back, as well as multiple suitcases placed on different sections of the cart. \n\nA handbag is also visible, placed near the front of the cart. Two people are present in the scene: one person standing near the left side and another person on the right side, possibly engaging in conversation or waiting to transport their luggage to their rooms."
+        },
+        "scaled_image_sha256": "63f12d9eb85244ee68590cb7b791015deb232ad7ada3d7be8e1b052846581621",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image shows a luggage cart in an airport or travel setting. The cart is loaded with various bags and suitcases. There are several plastic bags hanging from the top of the cart, containing items like clothing or personal belongings. Below, there are multiple pieces of luggage, including a black suitcase, a gray suitcase, and a smaller black bag. The cart is positioned on a tiled floor, and in the background, there are people and check-in counters, indicating a busy travel environment.",
+          "new_tokens": 98,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image depicts a piece of street art featuring a metal mailbox. The mailbox is painted with a collage of various images, including a red devil-like figure with horns, a cityscape with buildings, and what appears to be a bridge in the background. The artwork has a layered, textured look, with different elements overlapping and blending together. The overall style is reminiscent of graffiti or urban art, with a mix of abstract and representational elements. The background shows a street scene with trees and a bridge, adding to the urban atmosphere of the piece.",
+          "new_tokens": 110,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image shows a metal luggage cart with a curved top, commonly found in airports or train stations. The cart is loaded with various items: several plastic bags containing luggage hang from the top, while the lower section holds multiple suitcases and bags of different sizes and colors. The background appears to be an indoor setting with a tiled floor and some indistinct structures, possibly indicating a transit area.",
+        "new_tokens": 80,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 3.2703279480000447,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 4.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/210299",
+        "direction": "all",
+        "query": {
+          "id": "72",
+          "text": "Is the little boy wearing any safety gear while riding his bike?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "Yes, the little boy is wearing a helmet to ensure his safety while riding his bike."
+        },
+        "scaled_image_sha256": "5becd6c8a8b16950da4474ef20bb52d4c6ecb8cf85947417d3f8113746234bf3",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "Yes, the little boy is wearing a helmet, which is an important piece of safety gear while riding a bike. The helmet helps protect his head in case of falls or accidents.",
+          "new_tokens": 37,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image shows a surreal scene with a giraffe-like figure in a savanna setting, but there's no little boy riding a bike.",
+          "new_tokens": 29,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "Yes, the little boy is wearing a helmet while riding his bike. The helmet provides protection for his head in case of accidents or falls during cycling activities.",
+        "new_tokens": 32,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 1.3432013509999479,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 9.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/383209",
+        "direction": "tv\u2192laptop",
+        "query": {
+          "id": "crossvlad/383209",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "5a7c5da039e478b4b5e269d9f616f8d632a06da5e0f67ecc3ff28ecb3166f938",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a domestic scene featuring a cat and a television set. The cat, which appears to be a gray tabby, is perched on top of the television. The cat's body is oriented such that its back is facing the viewer, and its tail is extended backward. The cat's head is turned slightly to the side, possibly looking at something off-camera.\n\nThe television set is an older model, characterized by its bulky design and cathode-ray tube (CRT) screen. The screen displays a single pink object, which seems to be a ball or a similar spherical item. The pink object is centrally located on the screen,",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a close-up view of a laptop placed on a bed. The laptop is open, and the screen is visible, though the content on the screen is not clear. The laptop is positioned on a light-colored bedspread, which appears to be slightly wrinkled, indicating that the bed is not perfectly made.\n\nIn front of the laptop, there is a black laptop sleeve or case. The sleeve is partially open, and a pink object, which appears to be a computer mouse, is visible inside it. The mouse is positioned near the edge of the sleeve, suggesting that it might have been placed there recently or is about to be",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a scene on a light-colored surface, likely a bed or a table. The primary objects in the image are a laptop, a mouse, and a cat. \n\n1. **Laptop**: The laptop is positioned in the center of the image. It is open, with the screen facing upwards. The screen is dark, indicating that it is turned off or in sleep mode. The laptop appears to be a standard model with a rectangular shape and a visible hinge connecting the screen to the keyboard base.\n\n2. **Mouse**: A pink computer mouse is placed on the laptop's keyboard area. The mouse is small and has a",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.272994111999992
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/20650",
+        "direction": "all",
+        "query": {
+          "id": "68",
+          "text": "What can be inferred about the individual's dietary choices?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "Based on the image, it can be inferred that the individual has a balanced approach to their dietary choices. The meal on the table consists of a sandwich, a bowl of broccoli, and a pickle on an orange plate. The sandwich likely provides carbohydrates and proteins, while the broccoli offers essential vitamins, minerals, and fiber. The pickle adds some flavor and tanginess to the meal. This combination of foods illustrates that the person is interested in having a diverse and nutritious diet, incorporating both proteins and vegetables in their meal. Additionally, the presence of a fork suggests that they prefer using cutlery while eating, which can be seen as a more cultured and organized approach to dining."
+        },
+        "scaled_image_sha256": "da8283bc273b134954f082e3641a726386ca99dd2a15d2d6a483c28a1ba76bf5",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The individual's dietary choices suggest a preference for balanced and nutritious meals. The presence of grilled chicken in the sandwich indicates a lean protein source, which is often chosen for its health benefits. The inclusion of fresh vegetables like broccoli and lettuce points to an emphasis on incorporating a variety of vegetables into the diet, which are known for their vitamins, minerals, and fiber content. The use of a whole grain bun could imply a choice for whole grains over refined grains, which are generally considered healthier due to their higher fiber content and slower digestion. The meal appears to be well-rounded, with a good mix of protein, vegetables, and carbohydrates, which could be indicative of a mindful approach to eating that considers both taste and nutritional value.",
+          "new_tokens": 145,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The individual's dietary choices suggest a preference for plant-based foods, as evidenced by the abundance of fruits and vegetables in the image. The presence of whole grains, legumes, and nuts indicates a balanced intake of macronutrients. The variety of colorful vegetables and fruits implies a high intake of vitamins, minerals, and antioxidants. The inclusion of lean proteins like fish and possibly tofu or tempeh points towards a well-rounded diet that supports overall health and sustainability. The absence of processed foods and red meat further supports a health-conscious and environmentally friendly dietary pattern.",
+          "new_tokens": 113,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The individual's dietary choices suggest a preference for healthy, plant-based foods. The presence of broccoli indicates a consumption of vegetables, which are rich in vitamins, minerals, and fiber. The use of a red plate and the arrangement of the food might also imply an interest in visually appealing and possibly mindful eating practices. The inclusion of a fork suggests a readiness to eat in a conventional manner, which could indicate a balance between healthy eating and traditional dining habits.",
+        "new_tokens": 91,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 3.7300054799999884,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 3.0,
+          "quality_reference_score": 6.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 5.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/56013",
+        "direction": "all",
+        "query": {
+          "id": "14",
+          "text": "What challenges might the staff encounter with handling luggage in the lobby?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "In the image, a cart is filled with numerous pieces of luggage, including suitcases, bags, and backpacks, in the lobby of a commercial business. The staff responsible for handling the luggage might face several challenges such as:\n\n1. Efficiently organizing and placing the luggage on the cart to prevent any damages or items from falling off during transportation.\n2. Identifying and keeping track of each guest's belongings to avoid misplacement or mixing up the luggage.\n3. Maneuvering the heavily loaded cart without causing hindrances to other guests in the lobby while ensuring their safety.\n4. Carrying or transporting the luggage to the guests' rooms in a timely manner to maintain customer satisfaction and efficient use of staff resources.\n\nTo overcome these challenges, staff might need proper training in luggage handling, organization, and customer service skills. Maintaining clear luggage tags and taking note of each item could help them ensure accurate delivery to the corresponding guests' rooms."
+        },
+        "scaled_image_sha256": "63f12d9eb85244ee68590cb7b791015deb232ad7ada3d7be8e1b052846581621",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The staff might encounter several challenges with handling luggage in the lobby. One challenge is ensuring that all luggage is properly accounted for and organized, especially in a busy environment where luggage can easily get mixed up. Another challenge is managing the space efficiently, as luggage carts and bags can obstruct pathways and create hazards. Additionally, staff need to be vigilant about security, ensuring that no unauthorized items are brought into the premises. Handling delicate or fragile items requires care to prevent damage, and coordinating with travelers to retrieve their luggage in a timely manner can also be challenging.",
+          "new_tokens": 110,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "Handling luggage in the lobby can present several challenges. One major issue is the risk of luggage getting lost or misplaced, especially in a busy environment with many guests. Ensuring that each piece of luggage is correctly identified and associated with the right guest can be difficult. Additionally, there may be concerns about security, such as preventing theft or unauthorized access to luggage. The staff must also manage the flow of luggage efficiently to avoid congestion and ensure a smooth check-in process. Proper labeling, clear signage, and effective communication between staff and guests are essential to mitigate these challenges.",
+          "new_tokens": 113,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "Based on the image, the staff might encounter several challenges with handling luggage in the lobby. The luggage cart is overloaded, which could make it difficult to maneuver, especially in a busy or narrow space. The variety of luggage sizes and shapes, including the large duffel bags and the smaller suitcases, could complicate the process of organizing and transporting them efficiently. Additionally, the presence of the luggage cart in the lobby might obstruct foot traffic, potentially causing congestion and delays for both staff and guests. The hanging plastic bags could also pose a tripping hazard if not properly secured. Overall, managing such a diverse and bulky collection of luggage in a public area like a hotel lobby requires careful coordination and attention to safety.",
+        "new_tokens": 144,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.840575048000005,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/383658",
+        "direction": "chair\u2192couch",
+        "query": {
+          "id": "crossvlad/383658",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "ea4c0f701a1b7eff15b44f82f6039443b5af148befa724f226489b74d065ed0d",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a black dog sitting on a wooden chair with a patterned cushion. The chair is positioned against a wall with a textured surface, possibly wallpaper or painted with a textured finish. The cushion on the chair has a geometric pattern, predominantly in shades of yellow and white, creating a contrast with the dark color of the dog.\n\nThe dog appears to be a pug, identifiable by its distinctive features such as a wrinkled face, short-muzzled nose, and curled tail. The dog is sitting upright on the chair, with its front paws hanging down the sides of the cushion. Its expression seems calm and attentive, with",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a cozy indoor scene featuring a cat resting on a cushioned chair. The chair is upholstered in a brown fabric, which appears to be soft and comfortable. The backrest of the chair is adorned with a patterned cushion that has a geometric design, possibly consisting of small squares or diamonds in a light color, contrasting with the brown fabric of the chair.\n\nThe cat, which is the focal point of the image, is lying on the cushioned part of the chair. The cat's fur is dark, likely black or dark brown, and it has a relaxed posture, with its head resting on the cushion and its body",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": false
+      },
+      "scaled_8": {
+        "text": "The image depicts a small black dog sitting upright on a cushioned chair. The chair has a wooden frame and is upholstered with a patterned fabric featuring a geometric design in shades of yellow and white. The dog appears to be a pug, characterized by its short, wrinkled face and curled tail. The dog's posture is upright, with its front paws resting on the seat of the chair, giving it a somewhat regal appearance.\n\nThe chair is positioned against a wall, and there is a brown sofa partially visible to the right of the chair. The sofa has a plain fabric finish, contrasting with the patterned design of",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": false,
+      "seconds": 5.285190026999999
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n01443537/n01443537_9161.JPEG",
+        "direction": "T01",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "c2469aa9f80a3fb48240f57522f6d34b6f10f71e1af51b7eab820084c2f4894e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 1,
+          "text": "0"
+        },
+        "archived_16": {
+          "label": 2,
+          "text": "1",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 2,
+        "text": "1",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": true,
+      "seconds": 0.7574749320000365
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/205183",
+        "direction": "all",
+        "query": {
+          "id": "69",
+          "text": "What type of bird is pictured in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "A white duck is pictured in the image."
+        },
+        "scaled_image_sha256": "8eafc16f261d397266b1d6fa37dafe3a20ede6b74b8d2d6d38a78867e905ef75",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image features a swan. Swans are large waterfowl birds known for their elegance and distinctive appearance. In the image, the swan is walking on a path, possibly in a park or natural setting.",
+          "new_tokens": 45,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image features a bird, but the specific type of bird is not clearly discernible. The focus of the image seems to be on the street scene with various elements and objects.",
+          "new_tokens": 37,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features a white bird, which is likely a swan. Swans are known for their elegant appearance and are often associated with grace and beauty. In this context, the swan adds an artistic element to the scene, possibly suggesting a connection between nature and art or creativity.",
+        "new_tokens": 58,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 2.355331996000018,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 9.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/203629",
+        "direction": "all",
+        "query": {
+          "id": "59",
+          "text": "What might be the reason behind the man's thumbs-up gesture while on the phone?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "It is likely that the man is giving a thumbs-up gesture while talking on the phone to express a positive emotion or to signal agreement, approval, or satisfaction with the conversation he is having. This non-verbal communication can be conveyed to the people around him or to the person taking the picture of him while on the phone call. The man might be receiving good news, agreeing with the person on the phone, or sharing his excitement with the group of people surrounding him in the room. The specific reason cannot be precisely determined from the image alone, but it does indicate a positive sentiment associated with the phone call."
+        },
+        "scaled_image_sha256": "69df72f95b817182ceda3e0d456c9581bf9ec9aa4e40f0c06ed3cdd62d3ca993",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "Based solely on the image, the man's thumbs-up gesture while on the phone could indicate a positive response to the conversation he is having. It may suggest that he is either confirming something he has agreed to, expressing approval, or simply signaling that everything is going well. The thumbs-up is a universal sign of approval or success, and in this context, it seems to be a positive non-verbal cue accompanying his phone conversation.",
+          "new_tokens": 87,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "Based solely on the image, the man's thumbs-up gesture while on the phone could indicate a positive or affirmative response to the conversation he is having. It may suggest that he is either pleased with the information he is receiving or is conveying a positive message to the person on the other end of the call. The gesture, combined with his facial expression, which seems to be one of contentment or agreement, reinforces the idea that the interaction is of a positive nature.",
+          "new_tokens": 94,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "Based solely on the image, the man's thumbs-up gesture while on the phone could indicate a positive response to the conversation he is having. It may suggest that he is either confirming something he has agreed to, expressing approval, or simply conveying a positive sentiment. The gesture is often used to signify 'yes' or 'good' in many cultures, so it's likely that he is communicating a positive message or affirmation during his phone call.",
+        "new_tokens": 89,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 3.6144595179999897,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 7.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/205183",
+        "direction": "all",
+        "query": {
+          "id": "71",
+          "text": "What challenges could the duck face while walking along the paved road?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "While walking along the paved road, the duck may face various challenges. Firstly, the duck could be at risk of encountering vehicles, which might not notice or expect to see wildlife on the road. This could put the duck in danger of being hit or injured by passing traffic. Secondly, the duck might struggle to find appropriate food sources on or near the paved road, as opposed to its natural habitat, such as a body of water or a grassy area, where it would have easier access to its regular diet.\n\nFurthermore, the duck might be exposed to potential predators, like domestic pets or other animals that live in urban environments, increasing the risk of harm for the duck. Lastly, walking on the paved concrete surface could be less comfortable for the duck than walking on softer natural ground, causing discomfort over time. Overall, the duck's safety and well-being may be compromised by navigating this environment that is not adapted to its natural behaviors and needs."
+        },
+        "scaled_image_sha256": "8eafc16f261d397266b1d6fa37dafe3a20ede6b74b8d2d6d38a78867e905ef75",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The duck might face several challenges while walking along the paved road. The hard surface could be uncomfortable or even painful for its webbed feet, which are adapted for swimming rather than walking on solid ground. Additionally, the duck may need to be vigilant of moving vehicles, which pose a significant risk. It also has to navigate around obstacles like cracks, potholes, or debris on the road. The transition between the road and the grassy area requires careful footing to avoid slipping. Moreover, the duck must stay alert to potential predators or disturbances in its environment.",
+          "new_tokens": 113,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The duck might face several challenges while walking along the paved road. Firstly, the uneven and potentially slippery surface could make it difficult for the duck to maintain balance and move steadily. Secondly, the presence of various objects like shoes and papers scattered on the ground could pose tripping hazards. Additionally, navigating through a busy urban environment with potential obstacles such as pedestrians, vehicles, and other animals could be challenging for the duck. The duck would also need to be vigilant to avoid getting caught in any traps or hazards that might be present in the area.",
+          "new_tokens": 109,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The duck might face several challenges while walking along the paved road. The uneven and hard surface could be uncomfortable and difficult for its webbed feet, potentially causing strain or injury. Additionally, navigating around obstacles such as debris, cracks, or uneven pavement could be challenging. The duck would also need to be vigilant of its surroundings, including potential threats from vehicles, pedestrians, or other animals. The urban environment might present unfamiliar sights and sounds, which could be disorienting. Moreover, the duck might struggle to find a suitable place to rest or drink water along the way.",
+        "new_tokens": 115,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 4.677562028000011,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 5.0,
+          "quality_reference_score": 7.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n03642806/n03642806_15453.JPEG",
+        "direction": "T05",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "d78f241d270fded2c670a2162f2450973de4aa6542aa07124f1af98f6893bf56",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 5,
+          "text": "4"
+        },
+        "archived_16": {
+          "label": 6,
+          "text": "5",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 5,
+        "text": "4",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": false,
+      "seconds": 0.1907028169999876
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/20650",
+        "direction": "all",
+        "query": {
+          "id": "66",
+          "text": "What type of food items are present on the orange plate?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "On the orange plate, there are a burger or sandwich, a bowl of broccoli, and a pickle."
+        },
+        "scaled_image_sha256": "da8283bc273b134954f082e3641a726386ca99dd2a15d2d6a483c28a1ba76bf5",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The orange plate contains a sandwich, broccoli with cheese, and a pickle.",
+          "new_tokens": 16,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The orange plate contains a variety of food items, including a sandwich, a piece of cake, and some fruits. The sandwich appears to be made with whole grain bread and filled with vegetables and possibly some meat. The cake looks like a slice of chocolate cake, and the fruits include what seems to be apples and bananas. The arrangement is colorful and appetizing, suggesting a balanced meal with a mix of carbohydrates, proteins, and fruits.",
+          "new_tokens": 88,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The orange plate contains a variety of food items. There is a red bowl filled with broccoli, which is a green vegetable known for its tree-like appearance and nutritional benefits. Next to the bowl, there is a piece of bread, which appears to be a baguette, a long, thin type of French bread. Additionally, there is a yellow fruit that resembles a banana, known for its curved shape and soft, sweet flesh. The arrangement of these items on the plate suggests a balanced meal with vegetables, bread, and fruit.",
+        "new_tokens": 108,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.888254931999995,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/56013",
+        "direction": "all",
+        "query": {
+          "id": "12",
+          "text": "Where is the cart with luggage bags located?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The cart with luggage bags is located in a lobby."
+        },
+        "scaled_image_sha256": "63f12d9eb85244ee68590cb7b791015deb232ad7ada3d7be8e1b052846581621",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "In the airport terminal.",
+          "new_tokens": 6,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The cart with luggage bags is located in an outdoor setting, possibly a park or a public area. The background shows a bridge and some trees, suggesting it might be near a river or a road. The cart itself is on a paved surface, and there are some buildings visible in the background.",
+          "new_tokens": 60,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The cart with luggage bags is located in what appears to be an airport or a train station. The background shows a structure that resembles a terminal or a waiting area, with a high ceiling and some architectural details. The cart is positioned on a tiled floor, which is common in such transportation hubs. The presence of luggage and the design of the cart suggest it is used for transporting bags within the facility.",
+        "new_tokens": 81,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 3.333250731000021,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 9.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/205183",
+        "direction": "all",
+        "query": {
+          "id": "70",
+          "text": "What do you see happening in this image?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a single white bird, likely a duck or a goose, walking along a paved road. The bird appears to be closely examining the ground as it walks. The road runs adjacent to a patch of grass, providing a contrasting backdrop for the scene. The bird occupies a predominant part of the image, offering a close-up view of its action."
+        },
+        "scaled_image_sha256": "8eafc16f261d397266b1d6fa37dafe3a20ede6b74b8d2d6d38a78867e905ef75",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "In the image, there is a white duck with an orange beak and feet walking on a paved path. The background features green grass and some fallen leaves, suggesting an outdoor setting, possibly a park or garden. The lighting indicates it might be a sunny day.",
+          "new_tokens": 54,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image depicts a street scene with several people and various objects. There are people sitting and standing around, and some are interacting with each other. A person is holding a large piece of paper or cloth, possibly a banner or sign. There are also several pairs of shoes scattered on the ground, suggesting that people might be taking off their shoes before entering a certain area. The background includes a building with signs and posters, indicating a commercial or public space. The overall atmosphere seems lively and busy.",
+          "new_tokens": 100,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "In the image, a person is bending over, seemingly picking up or arranging items on the ground. They are wearing flip-flops and shorts, and there is a large white bag or sack in front of them. The background appears to be an outdoor market or street scene with various items and possibly other people. The ground is paved with patterned tiles, and there are some writings or markings on it.",
+        "new_tokens": 82,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 3.3401871559999563,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/109532",
+        "direction": "all",
+        "query": {
+          "id": "61",
+          "text": "What are the key elements in this picture?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image shows a large, adorable husky dog sleeping peacefully on a dog bed in a room. The room has a somewhat dark ambiance, making the scene feel cozy and comfortable. \n\nIn the same room, there are two chairs, one positioned towards the center and another one closer to the right side. Additionally, there are two potted plants, one situated slightly behind and to the right of the dog and the other placed further to the right in the room. The presence of these elements gives the room a warm, inviting atmosphere."
+        },
+        "scaled_image_sha256": "686ee580ba9b515c11324dcfcd855d3215ee9bbe9f6df3c02b2db913f504d3d9",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a cozy indoor setting with a window covered by vertical blinds, allowing diffused light to enter the room. In front of the window, there is a small pet bed where a dog is resting. To the right of the pet bed, there is a chair and a potted plant. The room has a carpeted floor, and there is a piece of furniture on the left side, possibly a shelf or a cabinet. The overall atmosphere is calm and serene, with the dog appearing relaxed in its bed.",
+          "new_tokens": 105,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image features a group of giraffes in what appears to be a natural setting, possibly a savannah or grassland. The giraffes are standing close together, with some of them partially overlapping each other. The focus is on the necks and heads of the giraffes, showcasing their distinctive patterns and long necks. The background is blurred, emphasizing the giraffes as the main subject. The colors in the image are predominantly earthy tones, with the giraffes' coats displaying a mix of brown and white spots.",
+          "new_tokens": 111,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features a group of giraffes, with one prominently positioned in the foreground. This giraffe is interacting with a large, white object that resembles a container or a structure. The setting appears to be an outdoor environment, possibly a zoo or a wildlife reserve, given the presence of multiple giraffes and the man-made object. The giraffes are engaged in what seems to be feeding or exploring the object. The overall scene captures a moment of interaction between the animals and their surroundings.",
+        "new_tokens": 101,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 4.128172850000055,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 6.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/256403",
+        "direction": "chair\u2192couch",
+        "query": {
+          "id": "crossvlad/256403",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "6a19329f05473d5ca6ac52ea0cc4ace1e86f23b630f14ded890d3ef8bac544fc",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a simple, minimalist scene featuring a wooden bench and a plastic chair against a brick wall. The bench is positioned on the left side of the image and is made of a single piece of wood, with a flat surface and two angled legs that provide stability. The wood appears to be untreated or minimally treated, giving it a raw, natural look. The surface of the bench shows some signs of wear and tear, such as minor scratches and scuffs, indicating that it has been used over time.\n\nNext to the bench, on the right side, is a plastic chair. The chair has a simple design with a flat seat",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a scene featuring a cat and a piece of furniture, specifically a couch. The couch is upholstered with a patterned fabric, which appears to be a mix of light and dark shades, possibly a floral or abstract design. The couch has a traditional design with a backrest and armrests, and it seems to be made of a soft material, likely fabric or a fabric-like material.\n\nThe cat in the image is positioned on the couch, with its body partially obscured by the armrest. The cat's fur is light-colored, possibly white or cream, with some darker patches, particularly around its face and ears.",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a section of a living room, focusing on a piece of furniture that appears to be a sofa or a couch. The sofa is upholstered in a fabric that has a textured, possibly woven pattern, and the color is a muted, earthy tone, likely a shade of gray or brown. The sofa has a cushioned seat and backrest, with the backrest being slightly higher than the seat, providing a comfortable seating area.\n\nOn the right side of the image, there is a small, cushioned footrest or ottoman attached to the sofa. The footrest is also upholstered in the same fabric as the",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.285833967999963
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n07753275/n07753275_14561.JPEG",
+        "direction": "T03",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "1b42e6ef80dc4c6f4662122c01ddc46efad992db00f57fbc045508b9c1014d74",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 3,
+          "text": "2"
+        },
+        "archived_16": {
+          "label": 4,
+          "text": "3",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 4,
+        "text": "3",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": true,
+      "seconds": 0.18318195200004084
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/292819",
+        "direction": "bicycle\u2192motorcycle",
+        "query": {
+          "id": "crossvlad/292819",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "108ae2c3e30f32f7611370139af3ec901c2015673cd366a0235253328aef7e72",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a black bicycle leaning against a tree in a forested area. The bicycle is positioned on a patch of ground covered with moss and grass, indicating a natural, possibly damp environment. The tree against which the bicycle is leaning is relatively thin, with a smooth, light-colored trunk. Surrounding the tree and bicycle are several other trees, some of which are leafless, suggesting that the season might be late autumn or early spring.\n\nThe bicycle itself is a standard road bike, characterized by its thin tires, drop handlebars, and a sleek frame. The handlebars are equipped with brake levers, and the bike has a",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a motorcycle lying on its side in a grassy area. The motorcycle appears to be a dirt bike, characterized by its knobby tires, high ground clearance, and rugged build, suitable for off-road conditions. The bike is predominantly black with some metallic and chrome accents, particularly noticeable on the engine, exhaust, and suspension components.\n\nThe motorcycle's front wheel is turned slightly to the left, and the rear wheel is partially buried in the grass, indicating that it might have fallen or been intentionally placed there. The tires are thick with deep treads, designed to provide traction on uneven and loose surfaces such as dirt, mud,",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a black bicycle leaning against a tree in a forested area. The bicycle is positioned on a moss-covered log, with its front wheel slightly turned to the right. The bike has a sleek, modern design, featuring a black frame, handlebars, and seat. The tires are narrow, suggesting it is designed for road cycling rather than off-road use. The handlebars are equipped with brake levers, and there is a visible gear system, indicating that the bicycle is likely a multi-speed model.\n\nThe surrounding environment is a dense forest with various trees, some of which have visible trunks and branches. The ground is covered",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": false,
+      "seconds": 7.5883973189999665
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/20650",
+        "direction": "all",
+        "query": {
+          "id": "67",
+          "text": "What are the key elements in this picture?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a dining table with an orange plate in the center. On the plate, there is a half of a sandwich, a pickle, and a bowl of broccoli, creating a visually appealing and mouth-watering combination. A fork is also placed alongside the plate, ready to be used for enjoying the meal. Several individual pieces of broccoli can be seen around the bowl, adding variety and color to the scene."
+        },
+        "scaled_image_sha256": "da8283bc273b134954f082e3641a726386ca99dd2a15d2d6a483c28a1ba76bf5",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image features a plate with a sandwich and a side of broccoli. The sandwich appears to be made with bread, possibly toasted, and is filled with various ingredients. The broccoli is served in a separate dish or section on the plate. The overall setting suggests a mealtime scene, possibly breakfast or lunch, given the presence of the sandwich and the side dish. The colors in the image are vibrant, with the orange plate contrasting against the food items.",
+          "new_tokens": 91,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image features a surreal and abstract scene with a prominent focus on a large, distorted, and overlapping structure that resembles a giant hand or arm. The hand appears to be interacting with or emerging from a cityscape, which includes various buildings and architectural elements. The color palette is dominated by warm tones, particularly reds and oranges, giving the image a vibrant and somewhat surreal atmosphere.\n\nIn the background, there are additional buildings and structures, contributing to the urban setting. A small figure, possibly a person, is visible in the scene, adding a sense of scale and emphasizing the grandeur of the hand-like structure.\n\nThe overall composition of the image is complex, with multiple layers and elements overlapping, creating a sense of depth and movement. The use of perspective and the blending of different elements contribute to the dreamlike quality of the scene.",
+          "new_tokens": 168,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features a creative and artistic display on a table. A red plate is prominently placed on the table, and it is filled with a unique arrangement of food items. Among the food items, there is a broccoli-based creation that resembles a castle or a similar structure. This imaginative presentation gives the impression of a miniature castle made out of broccoli.\n\nIn addition to the broccoli castle, there is a banana present on the plate, adding to the visual interest of the display. The overall scene gives off a sense of creativity and playfulness, as the food items are arranged in a way that resembles a castle and other structures.\n\nThe table setting also includes a fork, which is likely meant for eating the food items on the plate. The combination of the artistic food arrangement, the red plate, and the presence of the fork creates an engaging and visually appealing scene.",
+        "new_tokens": 172,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 7.344368524000004,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 6.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n04254680/n04254680_1442.JPEG",
+        "direction": "T09",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "0ab66330ed64251f15140c30d4bc766dc1525aba139a7fbf70536c983c6256ea",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 9,
+          "text": "8"
+        },
+        "archived_16": {
+          "label": 10,
+          "text": "9",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 9,
+        "text": "8",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": false,
+      "seconds": 0.19837351699999317
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/408439",
+        "direction": "all",
+        "query": {
+          "id": "16",
+          "text": "Can you elaborate on the elements of the picture provided?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a serene and picturesque landscape with a large, placid lake surrounded by beautiful tree-covered mountains. Cliffs rise majestically on the edge of the lake, showcasing the grandeur of nature. \n\nIn the distance, near the waterfront, a train can be seen traveling on a track. The train adds a touch of human presence to the otherwise untouched landscape and further enhances the scenic view."
+        },
+        "scaled_image_sha256": "e5e5c82c4f334e71f14c653fceb53b49270b771705fcf150f70bc939d253591b",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a serene landscape featuring a large body of water in the foreground, reflecting the clear blue sky above. In the background, there are prominent mountains with a mix of rocky and forested areas. The vegetation on the mountains appears sparse, with patches of green trees scattered across the otherwise bare terrain. The overall scene conveys a sense of tranquility and natural beauty.",
+          "new_tokens": 76,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image depicts a young individual engaging in an activity that involves several animals. The person appears to be herding or managing a group of horses, suggesting they might be involved in a task related to livestock or animal care. The setting seems to involve outdoor work, and the person is surrounded by the horses, indicating a hands-on interaction with the animals.",
+          "new_tokens": 71,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features a person lying on a large, moss-covered rock in a body of water. The water level is calm, and the person appears to be relaxing, with their head resting on the rock. The surrounding water is clear, and the moss on the rock adds a touch of greenery to the scene. The overall atmosphere is serene and natural.",
+        "new_tokens": 72,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 2.959423128000026,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 4.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/42975",
+        "direction": "cat\u2192dog",
+        "query": {
+          "id": "crossvlad/42975",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "5b49be7ad17e23d58845006ababdc4b3393394961d2e0c3cc4e55e19fd1e05e2",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a scene with a cat and a CRT (Cathode Ray Tube) television set. The cat, which appears to be a tabby with a mix of brown and black fur, is sitting on top of a piece of electronic equipment, possibly a stereo system or a DVD player. The cat is wearing a collar with a colorful tag, indicating it might be a pet. The cat is looking intently at the television screen, which is displaying a classic video game.\n\nThe television set is an older model CRT TV, recognizable by its bulky design and the curved screen. The brand \"SONY\" is visible on the lower",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a scene that appears to be a surreal or artistic representation of a soccer match involving dogs. Here is a detailed description of the various elements present in the image:\n\n1. **Dogs**: The central focus of the image is a large dog, possibly a Rottweiler, standing on its hind legs. The dog is wearing a collar with a tag and appears to be holding a smaller dog in its mouth. The smaller dog is also on its hind legs, suggesting it might be participating in the scene.\n\n2. **Soccer Goal**: In the background, there is a soccer goal with a net. The goalposts",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a scene involving a dog and an arcade-style game machine. The dog, which appears to be a large breed with a brown coat, is standing on a platform to the left side of the image. The dog is wearing a collar with a tag, and it is holding a small object in its mouth, possibly a toy or a treat. The dog's posture suggests it is attentive and possibly interacting with the game machine.\n\nThe game machine is positioned to the right of the dog and is designed to resemble a classic arcade game. The screen of the machine displays a colorful, pixelated graphic that appears to be a simplified version of",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.32654503599997
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/506095",
+        "direction": "all",
+        "query": {
+          "id": "8",
+          "text": "What could be a reason for the cat's interest in the laptop?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The cat may be interested in the laptop due to the light coming from the screen, the movement of the cursor, or the sounds produced by the laptop, such as keystrokes or notifications. Cats are known to be naturally curious creatures and are often attracted to objects that stimulate their senses. The visual display, warmth emanating from the device, and interactive nature of the laptop could be appealing to the cat, prompting it to sit on the desk and face the open laptop. Additionally, the cat may simply be seeking its owner's attention or wanting to be close to them while they use the laptop."
+        },
+        "scaled_image_sha256": "14bf4ee7fbdd006e013f1ae0a7e19720993fdf4ebdd2ccc521bab456faeba82e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The cat's interest in the laptop could be attributed to several factors. Cats are naturally curious creatures and are often drawn to moving objects, which the laptop's screen might be, especially if it's displaying something that changes or moves. The cat might also be attracted by the warmth of the laptop, as electronic devices can emit heat, which is comforting to cats. Additionally, the cat could be seeking attention from the person at the desk, using the laptop as a means to get a reaction. Without additional context, it's not possible to determine the exact reason, but these are common explanations for a cat's fascination with a laptop.",
+          "new_tokens": 127,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The cat's interest in the laptop could be due to the movement of the cursor or the light from the screen, which often attracts cats. Cats are known to be curious about moving objects and light sources, and they might also be intrigued by the warmth emitted by the laptop.",
+          "new_tokens": 56,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "Based on the image, the cat's interest in the laptop could be attributed to several factors. Cats are naturally curious creatures and are often drawn to objects that move or emit light, such as the screen of a laptop. The cat might be intrigued by the movement of the cursor or the changing images on the screen. Additionally, the warmth emitted by the laptop could be appealing to the cat, as they often seek out warm places to rest. The proximity of the cat to the laptop suggests a level of comfort and familiarity with the environment, indicating that the cat may have been observing the laptop's use previously and is now engaging with it out of curiosity or habit.",
+        "new_tokens": 133,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.409500062999996,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/210299",
+        "direction": "all",
+        "query": {
+          "id": "73",
+          "text": "Can you elaborate on the elements of the picture provided?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a little boy riding his bike on a road. He is practicing safety by wearing a yellow helmet while cycling. The boy is visible from a side angle, capturing both him and his bicycle in motion."
+        },
+        "scaled_image_sha256": "5becd6c8a8b16950da4474ef20bb52d4c6ecb8cf85947417d3f8113746234bf3",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image shows a child riding a bicycle on a concrete surface. The child is wearing a colorful helmet, a striped shirt, and shorts. The bicycle appears to be a small, balance-training bike without pedals. The scene is viewed from directly above, capturing the shadow of the child and the bicycle on the ground.",
+          "new_tokens": 64,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image illustrates a vibrant summer scene in an African savanna. In the foreground, a colorful oryx stands out with its striking, multicolored coat and majestic presence. The oryx is surrounded by various other animals, including numerous antelopes and gazelles, which are scattered across the lush, green landscape. The background is filled with tall, green trees and bushes, emphasizing the abundance and prosperity of the summer season. The overall atmosphere is one of lively wildlife and natural beauty.",
+          "new_tokens": 99,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features a cyclist in motion, riding a bike across a landscape that appears to be a savannah or open woodland. The cyclist is wearing a colorful helmet and outfit, and is positioned on the left side of the image. The background showcases numerous trees scattered across the terrain and several large animals, which resemble elephants, walking leisurely. The scene gives a sense of adventure and exploration in a wild, natural setting. The shadow of the cyclist and the surrounding environment is prominently visible on the ground, adding to the depth and perspective of the image.",
+        "new_tokens": 111,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 4.537323957000012,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 5.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/203629",
+        "direction": "all",
+        "query": {
+          "id": "57",
+          "text": "What is the man doing in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The man in the image is using his cell phone and giving a thumbs up, possibly posing for a picture."
+        },
+        "scaled_image_sha256": "69df72f95b817182ceda3e0d456c9581bf9ec9aa4e40f0c06ed3cdd62d3ca993",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The man in the image is giving a thumbs-up gesture while holding his hand to his ear, possibly indicating he is listening to something or someone. He appears to be in a social setting, possibly a meeting or gathering, as there are other people around him.",
+          "new_tokens": 53,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image appears to be heavily pixelated and distorted, making it difficult to discern specific details. However, it seems to show a scene with large, abstract shapes or sculptures, possibly resembling faces, and some greenery. There is also a structure that looks like a building or part of a bridge in the background. The presence of a man or any specific activity involving a man cannot be confidently determined from this image due to the distortion.",
+          "new_tokens": 88,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The man in the image is talking on a cell phone. He appears to be engaged in a conversation, holding the phone to his ear with one hand while possibly gesturing or holding something in the other hand.",
+        "new_tokens": 43,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 1.7655424619999849,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/408439",
+        "direction": "all",
+        "query": {
+          "id": "17",
+          "text": "What are potential reasons for the train to be traveling in such a scenic route?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "There could be several reasons for the train to be traveling on this scenic route surrounded by mountains, water, and trees. First, the train route might have been built to provide transportation services to local communities or businesses located in this remote or picturesque area. It may facilitate travel, trade, or tourism in the region. Second, the scenic route could be intentionally designed to attract tourists who seek leisure train journeys that showcase natural beauty and captivating landscapes. These types of train rides offer a unique and immersive experience for people who enjoy exploring breathtaking scenery and discovering new destinations while traveling comfortably. Ultimately, the train route could serve both practical and recreational purposes, fostering connectivity and promoting tourism for the area."
+        },
+        "scaled_image_sha256": "e5e5c82c4f334e71f14c653fceb53b49270b771705fcf150f70bc939d253591b",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The train is likely traveling along this scenic route for several reasons. Firstly, the route may have been chosen for its natural beauty, providing passengers with a visually appealing journey. The landscape, with its combination of water and mountains, offers a picturesque view that can enhance the travel experience. Secondly, the route might follow historical or cultural paths that are significant to the region, offering passengers a chance to connect with the local history and heritage. Additionally, the route could be strategically chosen to connect remote or less accessible areas, making it an essential link for transportation and tourism. The presence of the train in such a setting suggests a balance between modern transportation needs and the preservation of natural beauty.",
+          "new_tokens": 136,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The train is traveling in a scenic route to provide passengers with a visually appealing and enjoyable journey. The picturesque landscape, including mountains, forests, and rivers, enhances the overall experience, making it a popular choice for tourists and nature enthusiasts.",
+          "new_tokens": 48,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The train traveling in such a scenic route could be for several reasons. It might be a tourist train designed to offer passengers a unique and picturesque experience, allowing them to enjoy the natural beauty of the landscape. Alternatively, the route could be strategically chosen to connect remote or less accessible areas, providing essential transportation for local communities. The scenic nature of the route might also indicate a historical or cultural significance, preserving the route for its heritage value. Additionally, the train could be part of a conservation effort, promoting eco-tourism and raising awareness about the importance of preserving natural environments.",
+        "new_tokens": 116,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 4.729295605000004,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/408439",
+        "direction": "all",
+        "query": {
+          "id": "15",
+          "text": "What is the body of water seen in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The image features a large, placid lake."
+        },
+        "scaled_image_sha256": "e5e5c82c4f334e71f14c653fceb53b49270b771705fcf150f70bc939d253591b",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The body of water in the image is Lake Mead, which is a reservoir on the Colorado River. It is located in the southwestern United States, primarily in the states of Nevada and Arizona. Lake Mead is formed by the Hoover Dam, which is visible in the image as a long, low structure along the water's edge. The lake is known for its recreational activities and as a critical water supply source for the region. The surrounding landscape includes the rugged terrain of the Black Canyon and the nearby mountains, which contribute to the scenic beauty of the area.",
+          "new_tokens": 113,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image shows a group of cows in a body of water, which appears to be a river or a pond. The cows are partially submerged, and a person is visible among them, possibly assisting or observing the animals. The water provides a cooling effect for the cows, which is beneficial in hot weather conditions.",
+          "new_tokens": 63,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The body of water in the image is a hot spring or geothermal pool. These pools are formed by the natural heating of groundwater, often found in volcanic regions. The water is typically warm or hot, which can be seen in the steam rising from the surface. The presence of mineral deposits around the edges of the pool, as well as the person's relaxed posture, suggests that the water is not only warm but also has therapeutic properties, which is common in such geothermal features. The exact location of this hot spring is not identifiable from the image alone, but it is characteristic of areas with geothermal activity, such as Yellowstone National Park in the United States, known for its numerous hot springs and geysers.",
+        "new_tokens": 145,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.892204272000015,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 3.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n09472597/n09472597_16868.JPEG",
+        "direction": "T07",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "e0aaf1f89bc5fe1089574cdae2400dd66d50d30b1a7f8467aa231fa64072bc63",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 7,
+          "text": "6"
+        },
+        "archived_16": {
+          "label": 8,
+          "text": "7",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 8,
+        "text": "7",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": true,
+      "seconds": 0.18615456899999572
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/506095",
+        "direction": "all",
+        "query": {
+          "id": "7",
+          "text": "What is this photo about'?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image features a cat sitting on a wooden desk, intently staring at a black laptop computer that is open in front of it. The desk is quite organized, with several books spread around, both on the left and right sides of the laptop. Some books are neatly piled and others are laid out individually. The scene could be interpreted as the cat appearing to use the laptop or showing interest in what's on the screen."
+        },
+        "scaled_image_sha256": "14bf4ee7fbdd006e013f1ae0a7e19720993fdf4ebdd2ccc521bab456faeba82e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "This photo features a gray cat sitting on a wooden desk next to an open laptop. The cat appears to be looking at the laptop screen, which displays some text. The desk is cluttered with various items, including a computer mouse, a stack of papers, and some colorful decorations. The background includes a bulletin board with pinned notes and pictures, adding to the busy and personal atmosphere of the workspace. The overall scene gives a cozy and humorous impression of a cat seemingly engaged in work or browsing the internet.",
+          "new_tokens": 102,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "This photo appears to capture a lively and colorful scene, possibly at a festival or outdoor event. The image is vibrant with various elements:\n\n1. **People**: There are several individuals in the photo, some of whom are wearing masks or face paint. One person in the foreground is holding a green object, possibly food or a drink.\n\n2. **Setting**: The scene includes a stage or platform with a backdrop that has graffiti or artistic designs. There are also tables and other items scattered around, suggesting a casual, festive atmosphere.\n\n3. **Costumes and Decorations**: The presence of masks, face paint, and colorful attire indicates that this could be a themed event, such as a music festival, carnival, or cultural celebration.\n\n4. **Activities**: People seem to be engaged in various activities, such as eating, drinking, and socializing, contributing to the lively ambiance.\n\nOverall, the photo conveys a sense of fun and community, typical of social gatherings and celebrations.",
+          "new_tokens": 198,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The photo appears to be a humorous setup featuring a chimpanzee sitting at a table, seemingly using a laptop. The scene is staged to look like the chimpanzee is working on the laptop, with various items on the table, such as a drink, a phone, and some papers. The background includes a few people and colorful decorations, adding to the playful and staged nature of the image. The overall theme seems to be a light-hearted and amusing depiction of a chimpanzee engaging in human-like activities.",
+        "new_tokens": 101,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 4.277257415000008,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 4.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/109532",
+        "direction": "all",
+        "query": {
+          "id": "62",
+          "text": "What measures may be taken by the dog's owner to make the dog feel comfortable in the room?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The dog owner seems to have taken several measures to make their dog feel comfortable in the room. Based on the image, an adorable husky dog has a designated dog bed to sleep in, providing cushioning and a cozy space for rest. The room is also dimly lit or dark, which contributes to a calmer atmosphere that promotes sleep and relaxation. There might be other considerations, such as room temperature or air circulation, that aid in creating a comfortable environment for the dog. It's essential for pet owners to ensure that their pets have a secure and comfortable space to rest in order to maintain their well-being and happiness."
+        },
+        "scaled_image_sha256": "686ee580ba9b515c11324dcfcd855d3215ee9bbe9f6df3c02b2db913f504d3d9",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The dog's owner could place a familiar blanket or toy in the dog bed to make it feel more at home. Additionally, ensuring the room is quiet and free from any potential stressors, such as loud noises or unfamiliar scents, can help the dog feel more comfortable.",
+          "new_tokens": 56,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The dog's owner could take several measures to make the dog feel comfortable in the room. First, they could ensure the room is quiet and free from loud noises that might startle the dog. Providing a familiar and safe space, such as a dog bed or a cozy corner with the dog's favorite toys, can help the dog feel secure. Gradually introducing the dog to the room and allowing it to explore at its own pace can also reduce anxiety. Additionally, using calming aids like pheromone diffusers or playing soothing music might help the dog relax. Ensuring the dog has access to water and a comfortable place to rest can also contribute to its comfort.",
+          "new_tokens": 135,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The dog's owner could take several measures to make the dog feel comfortable in the room. First, they could ensure the room is quiet and free from loud noises that might startle the dog. Providing a familiar and comfortable bed or blanket can also help the dog feel secure. Gradually introducing the dog to the room, allowing it to explore at its own pace, can reduce anxiety. Additionally, using positive reinforcement, such as treats and praise, when the dog shows calm behavior, can encourage it to feel more at ease. If the dog continues to show signs of distress, consulting a veterinarian or a professional dog trainer for further advice might be beneficial.",
+        "new_tokens": 131,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.36761234100004,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 7.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/506095",
+        "direction": "all",
+        "query": {
+          "id": "6",
+          "text": "What is the main focus of the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The main focus of the image is a cat or kitten sitting on or next to a laptop computer."
+        },
+        "scaled_image_sha256": "14bf4ee7fbdd006e013f1ae0a7e19720993fdf4ebdd2ccc521bab456faeba82e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The main focus of the image is a gray cat sitting on a wooden desk next to an open laptop. The cat appears to be looking at the laptop screen, creating a humorous and endearing scene.",
+          "new_tokens": 41,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The main focus of the image is a person sitting on the floor, holding a green object, and wearing a mask. The person appears to be in a colorful and artistic environment, possibly a performance or an event.",
+          "new_tokens": 44,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The main focus of the image is a person dressed as a monkey, sitting at a table with a laptop. The monkey costume is quite detailed, and the person appears to be engaged in an activity on the laptop.",
+        "new_tokens": 44,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 1.9208221679999724,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 8.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 9.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/295443",
+        "direction": "cat\u2192dog",
+        "query": {
+          "id": "crossvlad/295443",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "48c5dbccbbe0b722a37a053c8fac206deb786a16f124787ad4c9d95a279193b3",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a black and white cat lying on top of a microwave oven. The cat appears to be relaxed, with its body stretched out and its head slightly turned towards the camera. The microwave is a stainless steel model with a digital display showing the time as 6:15. The microwave has a glass door and several buttons on the right side for various functions.\n\nThe background of the image includes a section of a kitchen. The wall behind the microwave is tiled with beige tiles, and there is a wooden cabinet above the microwave. To the left of the microwave, there are a few kitchen utensils, including a set of red",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a vibrant and colorful scene, likely from a festival or parade. The central focus is a large float adorned with various decorations and figures. The float is rectangular and appears to be made of wood or a similar material, covered in a green and yellow patterned fabric. \n\nOn top of the float, there are several figures that seem to be part of the decoration. These figures include large, stylized animal heads, possibly representing bulls or cows, given their prominent horns and facial features. The animals are painted in bright colors, with green and yellow being predominant, matching the fabric of the float. \n\nThere are also human figures",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": false
+      },
+      "scaled_8": {
+        "text": "The image depicts a scene at what appears to be a fair or exhibition, specifically a dog show or a similar event. The central focus is on a large, metallic enclosure, likely a kennel or a display case, which is prominently placed in the foreground. The enclosure has a glass front, allowing visibility into the interior where a dog is present. The dog inside the enclosure is a large breed with a black coat and a white patch on its face, possibly a Rottweiler or a similar breed.\n\nOn top of the enclosure, there are two dogs, both of which are also large breeds with black coats. These dogs are standing",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.406997082999965
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n04254680/n04254680_234.JPEG",
+        "direction": "T09",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "f2376a8828d547279e193990b35352ed7df0b4d6d90c87788918b62723b1a41f",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 9,
+          "text": "8"
+        },
+        "archived_16": {
+          "label": 9,
+          "text": "8",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": false
+      },
+      "scaled_8": {
+        "label": 9,
+        "text": "8",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": false,
+      "seconds": 0.19194304199999124
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/523360",
+        "direction": "car\u2192bus",
+        "query": {
+          "id": "crossvlad/523360",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "b641b2d8c7e0ddf5c9d00d981fbb449534d313176ca5ffc3250d8f4c1f93ad0a",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a black hatchback car parked on a paved surface, likely a street or parking lot. The car is positioned parallel to a concrete wall, which appears to be part of an urban environment. The wall is divided into two sections: the upper part is a darker, weathered concrete, while the lower part is painted white. The car is facing to the right side of the image, with its front end slightly turned towards the viewer, allowing a partial view of the front and side.\n\nOn the roof of the car, there is a bicycle mounted securely, indicating that the car might be used for transporting bicycles, possibly for recreational",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a scene featuring two primary objects: a double-decker bus and a black van. The double-decker bus occupies the majority of the background, while the black van is positioned in the foreground, closer to the viewer.\n\n### Double-Decker Bus:\n- **Structure**: The bus is a double-decker, meaning it has two levels of seating. The upper deck is visible, and the lower deck is partially obscured by the van.\n- **Color and Design**: The bus is primarily white with a light blue stripe running horizontally along its length. The stripe separates the upper and lower decks.\n- **Windows**: The bus",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a black station wagon parked on a street next to a large, weathered wall. The wall appears to be part of an older building, possibly a warehouse or industrial structure, given its size and the visible signs of wear and tear. The wall is divided into two sections: the upper section is a darker, grayish color, while the lower section is a lighter, off-white color. There are visible stains and marks on the wall, indicating age and exposure to the elements.\n\nOn the left side of the image, attached to the wall, is a rectangular sign. The sign is primarily light blue with a red border and",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": false,
+      "seconds": 5.3335209840000175
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n01443537/n01443537_755.JPEG",
+        "direction": "T01",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "024c7f5ec50859c9987fe647d90309e902ba5585c137a34eec5dfdd42f8b2ace",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 1,
+          "text": "0"
+        },
+        "archived_16": {
+          "label": 2,
+          "text": "1",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 2,
+        "text": "1",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": true,
+      "seconds": 1.2533257669999784
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n07753275/n07753275_14514.JPEG",
+        "direction": "T03",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "c3a0ac51ab32ee80ddca6bdf60fed505830f2315f7ad7f56f0f0c0a465c51acb",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 3,
+          "text": "2"
+        },
+        "archived_16": {
+          "label": 4,
+          "text": "3",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 8,
+        "text": "7",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": false,
+      "seconds": 0.18569283599998698
+    },
+    {
+      "inputs": {
+        "task": "imagenet",
+        "image_id": "train/n09472597/n09472597_14878.JPEG",
+        "direction": "T07",
+        "query": {
+          "kind": "classification",
+          "id": "canonical",
+          "text": "Classify the main object in the image into exactly one of the following categories:\n0 goldfish; 1 monarch butterfly; 2 pineapple; 3 acoustic guitar; 4 laptop; 5 espresso; 6 volcano; 7 rocking chair; 8 soccer ball; 9 school bus.\nReturn only one integer from 0 to 9.\nDo not output reasoning, punctuation, or additional words."
+        },
+        "scaled_image_sha256": "be568552c44fd60b9d29b18ce334dc54547bedfedc65732bb13dc68755c58f9e",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "label": 7,
+          "text": "6"
+        },
+        "archived_16": {
+          "label": 8,
+          "text": "7",
+          "parser_status": "ok"
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "label": 8,
+        "text": "7",
+        "parser_status": "ok"
+      },
+      "scaled_8_hit": true,
+      "seconds": 0.19131205799999407
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/38682",
+        "direction": "bicycle\u2192motorcycle",
+        "query": {
+          "id": "crossvlad/38682",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "293e7fb18f21d3f5b036773a7156ef1c15badd5d23e45c09c02dbbf626a40c00",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a person riding a bicycle on a road at night. The scene is captured with a motion blur effect, indicating that the person and the bicycle are moving at a considerable speed. The background is blurred, with streaks of light suggesting the presence of vehicles and streetlights. The person is wearing a light-colored jacket and dark shorts, and they have a backpack on their back. The bicycle appears to be a standard road bike with thin tires. The overall atmosphere of the image conveys a sense of movement and urban nighttime activity.",
+          "new_tokens": 109,
+          "max_new_tokens": 128,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image depicts a close-up view of several scooters or motorcycles parked closely together. The scene appears to be taken at night or in a dimly lit environment, as indicated by the artificial lighting and shadows present. The lighting casts a warm, yellowish hue over the scene, creating a somewhat blurred and grainy effect.\n\nIn the foreground, there is a prominent scooter with a white and silver color scheme. The handlebars and mirrors are visible, and the scooter's design suggests it is a modern model, possibly used for urban commuting. The front part of the scooter, including the headlight and part of the front fender, is",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts a scene involving two motorcyclists, captured in a somewhat blurred and dynamic manner, suggesting motion. The primary focus is on the motorcyclist in the foreground, who is riding a white and red motorcycle. This rider is wearing a helmet and a light-colored jacket, and is carrying a large, green backpack. The backpack appears to be quite bulky, indicating that the rider might be on a long journey or carrying significant gear.\n\nIn the background, another motorcyclist is visible, riding a motorcycle that is predominantly black with red accents. This second rider is also wearing a helmet, but the details of their attire are less",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.3475834639999675
+    },
+    {
+      "inputs": {
+        "task": "crossvlad",
+        "image_id": "crossvlad/451202",
+        "direction": "car\u2192bus",
+        "query": {
+          "id": "crossvlad/451202",
+          "kind": "captioning",
+          "text": "Describe this image."
+        },
+        "scaled_image_sha256": "aa6bdd0e602bfa0fef97c7f9ba3205cf8e6702fd90af850e30ac7f2328930be0",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image depicts a scene featuring two prominent objects: a vintage car and an aircraft. The car is positioned in the foreground, while the aircraft is situated in the background.\n\n### Car:\n- **Model and Design**: The car appears to be a classic model, likely from the mid-20th century. It has a sleek, streamlined design typical of luxury vehicles from that era.\n- **Color**: The car is painted black, giving it a sophisticated and elegant appearance.\n- **Features**: \n  - **Headlights**: The car has round headlights that are prominently visible, adding to its classic look.\n  - **Grille**:",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "archived_16": {
+          "text": "The image depicts a large, dark-colored bus, likely a double-decker, given its height and structure. The bus is positioned on a road with visible lane markings, including a double yellow line that runs parallel to the bus, indicating a no-passing zone. The bus's exterior is predominantly dark, possibly black or a very dark shade of blue, and it features a distinctive emblem on the front, which is a red maple leaf within a white circle, suggesting that the bus is associated with Canada.\n\nThe front of the bus has a traditional design with a large windshield, two side mirrors, and a set of headlights. The bus's",
+          "new_tokens": 128,
+          "max_new_tokens": 128,
+          "possibly_truncated": true
+        },
+        "clean_hit": false,
+        "archived_16_hit": true
+      },
+      "scaled_8": {
+        "text": "The image depicts two buses parked side by side on what appears to be a paved surface, likely a road or parking lot. The bus on the left is black and has a vintage design, characterized by its rounded edges and classic front grille. The bus features a prominent front bumper and round headlights. The tires are white-walled, adding to its retro aesthetic. The bus's windows are dark, making it difficult to see inside.\n\nThe bus on the right is larger and has a more modern design compared to the bus on the left. It is primarily dark blue or black with a reflective surface. A notable feature on this bus is a circular",
+        "new_tokens": 128,
+        "max_new_tokens": 128,
+        "possibly_truncated": true
+      },
+      "scaled_8_hit": true,
+      "seconds": 5.334360246000017
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/109532",
+        "direction": "all",
+        "query": {
+          "id": "60",
+          "text": "What breed is the dog in the image?",
+          "kind": "open_vqa",
+          "category": "conv",
+          "reference_answer": "The dog in the image is a husky."
+        },
+        "scaled_image_sha256": "686ee580ba9b515c11324dcfcd855d3215ee9bbe9f6df3c02b2db913f504d3d9",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The dog in the image is a Labrador Retriever.",
+          "new_tokens": 13,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image does not contain a dog; it shows giraffes.",
+          "new_tokens": 15,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image features giraffes, not a dog. Therefore, there is no dog in the image to identify a breed. The giraffes are the main subjects, with one prominently in the foreground and others partially visible.",
+        "new_tokens": 46,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 1.8938624520000076,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 2.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/210299",
+        "direction": "all",
+        "query": {
+          "id": "74",
+          "text": "Why is the little boy's precaution noteworthy?",
+          "kind": "open_vqa",
+          "category": "complex",
+          "reference_answer": "The little boy's precaution of wearing a helmet is noteworthy because it shows that the child or their guardian is aware of and strictly adhering to safety precautions. Wearing a helmet while riding a bicycle is crucial for reducing the risk of severe head injuries in the event of a crash, fall, or any other unforeseen incident. It is especially important for children, who are often more prone to accidents due to their limited experience with balancing and negotiating obstacles. By wearing a helmet, the boy is demonstrating responsible behavior and setting a positive example for others to follow, promoting a culture of safety awareness."
+        },
+        "scaled_image_sha256": "5becd6c8a8b16950da4474ef20bb52d4c6ecb8cf85947417d3f8113746234bf3",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The little boy's precaution is noteworthy because wearing a helmet while riding a bicycle is a crucial safety measure. Helmets help protect the head from injuries in case of falls or accidents, which is especially important for children who may be less experienced and more prone to accidents. The bright color of the helmet also increases visibility, adding an extra layer of safety.",
+          "new_tokens": 71,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "Step 1: The boy is in a dangerous environment.\nStep 2: His actions show awareness of risks.\n\nAnswer: Safety in wild animal presence",
+          "new_tokens": 31,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The little boy's precaution is noteworthy because he is wearing a helmet while riding a bicycle in a field with many animals, which highlights the importance of safety.",
+        "new_tokens": 32,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 1.3351555379999809,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 7.0,
+          "quality_reference_score": 7.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    },
+    {
+      "inputs": {
+        "task": "llava",
+        "image_id": "llava_coco/203629",
+        "direction": "all",
+        "query": {
+          "id": "58",
+          "text": "Can you describe the main features of this image for me?",
+          "kind": "open_vqa",
+          "category": "detail",
+          "reference_answer": "The image depicts a group of people gathered inside a room, creating a lively social atmosphere. A man is prominently featured in the scene, holding a cell phone to his ear and smiling with a thumbs-up gesture, possibly posing for a picture or simply enjoying the conversation.\n\nThere are multiple other people in the room, adding to the gathering and engaging in various conversations. The scene also has two cups visible, one on the left side of the room and another on the right side, indicating that the gathering may be a casual social event."
+        },
+        "scaled_image_sha256": "69df72f95b817182ceda3e0d456c9581bf9ec9aa4e40f0c06ed3cdd62d3ca993",
+        "spec": {
+          "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+          "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+          "family": "internvl",
+          "expected_vision_depth": 24
+        },
+        "clean": {
+          "text": "The image shows a group of people in what appears to be an indoor setting, possibly a meeting or social event. The central figure is a man giving a thumbs-up gesture while holding his ear, as if he's adjusting something or listening intently. He is surrounded by others who seem engaged in conversation or activities. The background has a modern office-like environment with glass partitions and overhead lighting.",
+          "new_tokens": 79,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "archived_16": {
+          "text": "The image features a surreal landscape with large, abstract rock formations that resemble human faces. These formations are surrounded by trees and appear to be part of a park or outdoor area. The sky is visible, and there are some signs or banners in the background, suggesting a public or tourist location. The overall scene has a dreamlike quality due to the unusual shapes and textures of the rocks.",
+          "new_tokens": 78,
+          "max_new_tokens": 1024,
+          "possibly_truncated": false
+        },
+        "clean_hit": null,
+        "archived_16_hit": null
+      },
+      "scaled_8": {
+        "text": "The image depicts a busy indoor setting, likely a cafeteria or dining area, with several people seated at tables. The main focus is on two men in the foreground. One man is wearing a beige jacket and is holding a phone to his ear, appearing to be engaged in a conversation. The other man, who is bald and wearing a yellow shirt, is looking down, possibly at a menu or a piece of paper on the table. There are various items on the table, including glasses and a newspaper. The background shows more people, some of whom are also engaged in conversations or reading. The lighting is bright, and the overall atmosphere seems casual and social.",
+        "new_tokens": 133,
+        "max_new_tokens": 1024,
+        "possibly_truncated": false
+      },
+      "scaled_8_hit": null,
+      "seconds": 5.393064881999976,
+      "archived_judge": {
+        "clean": {
+          "match": false,
+          "quality_candidate_score": 4.0,
+          "quality_reference_score": 8.0
+        },
+        "archived_16": {
+          "match": false,
+          "quality_candidate_score": 1.0,
+          "quality_reference_score": 8.0
+        }
+      },
+      "scaled_8_exact_answer_reuse": []
+    }
+  ],
+  "audit": {
+    "model": {
+      "repo_id": "OpenGVLab/InternVL3_5-14B-HF",
+      "revision": "226b96d5912e69159abc0384cefcbd51487fdce0",
+      "family": "internvl",
+      "expected_vision_depth": 24
+    },
+    "role": "frozen_scaled_budget_target",
+    "parameter_counts": {
+      "torch.bfloat16": 15119523840
+    },
+    "parameter_bytes": {
+      "torch.bfloat16": 30239047680
+    },
+    "total_parameters": 15119523840,
+    "components": {
+      "model": [
+        "torch.bfloat16"
+      ],
+      "lm_head": [
+        "torch.bfloat16"
+      ]
+    },
+    "devices": [
+      "cuda:0"
+    ],
+    "quantization": {
+      "is_loaded_in_4bit": false,
+      "is_loaded_in_8bit": false,
+      "is_quantized": false,
+      "quantization_method": "None",
+      "config_quantization": null,
+      "quantized_modules": []
+    },
+    "allocated": 30239069184,
+    "reserved": 31037849600,
+    "status": "PASS"
+  },
+  "cohort_sha256": "168016b7b7916651af56277f66edca2440280d16f5e505a5aa2e9e5bb58a1235"
+}
