@@ -1,0 +1,55 @@
+{
+  "source_sha256": "2ab54f36edbc67dcffc78a6c3480fad977630efd1793d5f4f628f477e050c8cf",
+  "runner_sha256": "4bf70903dfc67bc40e74d4c2247ad22111d384a1df28ac6ffe87d7fc66766656",
+  "fixed_manifest_sha256": "fd2d186b8e13b2cbf439dbd367573e2e95598aafe73374c2eb703a3697869a2b",
+  "archived_protocol_sha256": "451458c3eaf7164dc618a81c95a0d8d80a8db0b00ba3259d94401fe921e60f24",
+  "only_change": "steps 26 through 50 use 0.5/255. Steps 1 through 25 use 1/255.",
+  "control": {
+    "version": "8.1",
+    "model_order": [
+      "CLIP ViT-L/14",
+      "Qwen3.5-2B",
+      "Gemma 4 E2B-it"
+    ],
+    "family": "internvl",
+    "validator": "InternVL3.5-8B-HF",
+    "layers": {
+      "CLIP ViT-L/14": [
+        5,
+        11,
+        17,
+        23
+      ],
+      "Qwen3.5-2B": [
+        5,
+        11,
+        17,
+        23
+      ],
+      "Gemma 4 E2B-it": [
+        3,
+        7,
+        11,
+        15
+      ]
+    },
+    "split": "smoke",
+    "steps": 50,
+    "seed": 42,
+    "epsilon": 0.03137254901960784,
+    "alpha": 0.00392156862745098,
+    "momentum": 1.0,
+    "pull": 0.5,
+    "push": 0.5,
+    "DI": true,
+    "CLS": 0,
+    "patch": 0,
+    "parameter_dtype": "bfloat16",
+    "fusion": "equal_per_image_L1_proxy_gradient_mean",
+    "layer_reduction": "mean_before_proxy_normalization",
+    "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+    "id": "step8_smoke_control_71912db4d04f",
+    "label": "control"
+  },
+  "confirm_threshold": "At least 2 net paired targeted hits out of 10. No significance claim on smoke."
+}
