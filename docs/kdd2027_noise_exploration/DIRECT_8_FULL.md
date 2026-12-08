@@ -13,3 +13,21 @@ The three formal targets are InternVL 14B, Qwen 27B and Gemma 31B. The schedule 
 The baseline adapters for ImageNet PGD, MI-FGSM, M-Attack and FOA, CrossVLAD M-Attack and FOA, and LLaVA PGD, MI-FGSM, M-Attack and FOA have immutable 8/255 plans. The baseline GPU queue is held until the full-image reference method evaluation has completed. The remaining formal baseline adapters still require a budget-specific implementation. M-Attack and FOA retain their historical 300 steps on ImageNet and CrossVLAD and 50 on LLaVA.
 
 Persistent checkpoints, logs, and outputs are in `/home/ubuntu/exper-tran/outputs/kdd2027_noise_method_exploration/direct8/`. The active task group uses the established GPU owner lock and caps each of three generation workers at 22 GiB. The local evaluator takes the GPU after all three generation workers exit.
+
+## Completed reference-method outcomes
+
+| Target | ImageNet 16/255 | ImageNet 8/255 | CrossVLAD 16/255 | CrossVLAD 8/255 | LLaVA 8/255 |
+|---|---:|---:|---:|---:|---|
+| InternVL 14B | 92.7% (139/150) | 80.7% (121/150) | 64.7% (55/85) | 54.1% (46/85) | 90 answers |
+| Qwen 27B | 92.0% (138/150) | 70.7% (106/150) | 62.4% (53/85) | 41.2% (35/85) | 90 answers |
+| Gemma 31B | 91.3% (137/150) | 62.7% (94/150) | 67.1% (57/85) | 41.2% (35/85) | 90 answers |
+
+All 975 reference-method evaluations have complete raw output. LLaVA answer quality and target matching are N/A at 8/255 pending a matched judge. [Reference-method summaries](data/direct8_full/ours_summary.json) · [Raw paired outcomes and audits](data/direct8_full/ours_predictions_and_audits.zip)
+
+## Formal baseline expansion
+
+The baseline queue was released after reference-method completion. It now covers all six original rows for each task, with their original cohorts and three target revisions. Initial generation prioritizes PGD, MI-FGSM, M-Attack and FOA where listed. The remaining task-specific adapters use original retrieval packets for M-Attack-V2, original zero-shot vocabularies and update defaults for SSA-CWA, and the pinned format and objectives for Florence CRAFT/TLM-IC and LLaVA APGD. The direct radius is 8/255. Already valid completed cells resume from receipts.
+
+The generation workers share a GPU owner and a 20 GiB per-worker allocator cap. The local evaluation queue consumes only complete frozen cells. Overall results retain N/A for incomplete runs and for unjudged LLaVA scores. Reports retain the archived 16/255 values and write 8/255 ASR only after every planned local result for that cell exists.
+
+[Initial status and archived values](data/direct8_full/status_snapshot.csv)

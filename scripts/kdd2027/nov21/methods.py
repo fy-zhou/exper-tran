@@ -83,7 +83,7 @@ class ZeroShot(nn.Module):
         return self.features.model.logit_scale.float().exp() * (z @ self.texts.T)
 
 
-def make(method, steps):
+def make(method, steps, *, epsilon=16 / 255):
     if method.startswith("attackvlm_"):
         verified(Path("/home/ubuntu/baseline-upstreams/attackvlm"), ATTACKVLM_PIN)
         models = [ClipFeatures("B32", CACHE)]
@@ -125,7 +125,7 @@ def make(method, steps):
             },
         )
         attacker = module.SSA_CommonWeakness(
-            models, total_step=steps, targeted_attack=True, epsilon=16 / 255, random_start=False
+            models, total_step=steps, targeted_attack=True, epsilon=epsilon, random_start=False
         )
         return (features, models, attacker), {
             "upstream": CWA_PIN,
@@ -136,6 +136,7 @@ def make(method, steps):
             "sigma": 16,
             "inner_step_size": 250,
             "outer_ksi": 16 / 255 / 5,
+            "epsilon": epsilon,
             "mu": 1,
             "targeted": True,
             "random_start": False,

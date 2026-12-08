@@ -7,6 +7,7 @@ import sys
 import torch
 
 from direct_baselines import SUPPORTED, CACHE, ROOT, RUN, job
+from direct_extra_baselines import EXTRAS, job as extra_job
 from frozen_pixels import BASE, V8, pixels, read
 from primary_ml_cka.baselines import campaign
 from primary_ml_cka.baselines.clip_features import audit_model
@@ -73,11 +74,12 @@ def caption_outcome(answer,row):
 
 
 def cells(task, family):
-    for method in SUPPORTED[task]:
-        root=RUN/"baseline"/task/method
-        if (root/"lock.json").exists():
-            _,lock,rows=job(task,method)
-            yield method,root,lock,rows,False
+    for methods, setup in ((SUPPORTED,job),(EXTRAS,extra_job)):
+        for method in methods[task]:
+            root=RUN/"baseline"/task/method
+            if (root/"lock.json").exists():
+                _,lock,rows=setup(task,method)
+                yield method,root,lock,rows,False
     root=RUN/"ours"/task
     if task=="imagenet":
         path=root/f"{family}_lock.json"
@@ -163,8 +165,9 @@ def main():
     incomplete=[]
     complete_count=0
     prompt=campaign.canonical_prompt()
+    clean_by_query={}
     for task in SUPPORTED:
-        for method,root,lock,rows,v8 in cells(task,family):
+        for method,root,lock,rows,v8 in sorted(cells(task,family),key=lambda c:c[0]!="ours"):
             if args.ours_only and method!="ours":
                 continue
             ready=inputs(task,family,method,root,lock,rows,v8)
@@ -181,8 +184,15 @@ def main():
                         group=row["source_category"]+"→"+row["target_category"]
                     expected={"target":spec,"receipt_sha256":receipt_sha,"image_id":row["image_id"],"query":q,"group":group}
                     path=cell/(digest(expected)[:18]+".json")
-                    if not path.exists():
-                        pending.append((path,expected,task,method,row,clean,adv,q))
+                    clean_key=(sha(clean),digest(q)) if task!="imagenet" else (digest(pixels(clean).tobytes().hex()),digest(q))
+                    if path.exists():
+                        existing=read(path)
+                        if existing["inputs"]!=expected:
+                            raise ValueError(f"Changed evaluation provenance: {path}")
+                        if method=="ours":
+                            clean_by_query[clean_key]=existing["clean"]
+                    else:
+                        pending.append((path,expected,task,method,row,clean,adv,q,clean_key))
     if args.ours_only and complete_count != 3:
         raise RuntimeError(f"Full evaluation requires all three frozen Ours cells. Incomplete: {incomplete}")
     if not pending:
@@ -202,14 +212,14 @@ def main():
         if not audit.exists():
             freeze(audit,stats)
         generator=TransformersTargetGenerator(model,processor)
-        for path,expected,task,method,row,clean,adv,q in pending:
+        for path,expected,task,method,row,clean,adv,q,clean_key in pending:
             if method=="ours":
                 archived_clean,archived_adv,provenance=paired_archive(task,family,target,spec,row,q,clean)
                 if task=="crossvlad":
                     archived_clean,archived_adv=(caption_outcome(answer,row) for answer in (archived_clean,archived_adv))
                 results={"clean":archived_clean,"archived_16":archived_adv,"archived_evaluation_sha256":provenance}
             else:
-                results={}
+                results={"clean":clean_by_query[clean_key]} if clean_key in clean_by_query else {}
             for role,image in (("clean",clean),("adv",adv)):
                 if role in results:
                     continue
@@ -222,6 +232,7 @@ def main():
                     if task=="crossvlad":
                         answer=caption_outcome(answer,row)
                     results[role]=answer
+            clean_by_query[clean_key]=results["clean"]
             freeze(path,{"inputs":expected,**results})
             print("EVALUATED",task,path.parent.name,row["image_id"],q["id"],flush=True)
     if args.ours_only:

@@ -140,20 +140,20 @@ def v2_core(root):
 class V2Runner:
     """Pinned native multipass/weighted loss; no paper-only patch-momentum invented."""
 
-    def __init__(self, upstream, extractors, *, steps=300, multi_pass=10):
+    def __init__(self, upstream, extractors, *, steps=300, multi_pass=10, epsilon=16 / 255):
         from omegaconf import OmegaConf
         from torchvision import transforms as T
 
         base, loss = v2_core(upstream)
         if steps not in (2, 50, 300) or multi_pass != 10:
             raise ValueError("Only named smoke/matched50/native300, native K10")
-        self.steps, self.multi_pass = steps, multi_pass
+        self.steps, self.multi_pass, self.epsilon = steps, multi_pass, epsilon
         cfg = OmegaConf.create(
             {
                 "optim": {
                     "steps": steps,
                     "alpha": 0.005,
-                    "epsilon": 16,
+                    "epsilon": epsilon * 255,
                     "optimizer": "adam",
                     "momentum": 0.9,
                 }
@@ -193,7 +193,7 @@ class V2Runner:
             disable_tqdm=True,
             multi_pass_num=self.multi_pass,
         )
-        finite_bounded(clean, adv)
+        finite_bounded(clean, adv, self.epsilon)
         return adv.detach()
 
 

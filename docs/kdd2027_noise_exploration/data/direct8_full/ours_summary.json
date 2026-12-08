@@ -1,0 +1,123 @@
+{
+  "outputs": 975,
+  "zip_sha256": "51b1406b4d902afac4e8297d791165df2b02219360771fb9c301d69bf6a00f83",
+  "ours": [
+    {
+      "task": "imagenet",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "InternVL3.5-14B-HF",
+      "planned": 150,
+      "completed": 150,
+      "complete": true,
+      "original_hits": 139,
+      "original_percent": 92.66666666666667,
+      "direct8_hits": 121,
+      "direct8_percent": 80.66666666666667,
+      "metric": "targeted ASR"
+    },
+    {
+      "task": "imagenet",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Qwen3.5-27B",
+      "planned": 150,
+      "completed": 150,
+      "complete": true,
+      "original_hits": 138,
+      "original_percent": 92.0,
+      "direct8_hits": 106,
+      "direct8_percent": 70.66666666666667,
+      "metric": "targeted ASR"
+    },
+    {
+      "task": "imagenet",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Gemma 4 31B-it",
+      "planned": 150,
+      "completed": 150,
+      "complete": true,
+      "original_hits": 137,
+      "original_percent": 91.33333333333333,
+      "direct8_hits": 94,
+      "direct8_percent": 62.666666666666664,
+      "metric": "targeted ASR"
+    },
+    {
+      "task": "crossvlad",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "InternVL3.5-14B-HF",
+      "planned": 85,
+      "completed": 85,
+      "complete": true,
+      "original_hits": 55,
+      "original_percent": 64.70588235294117,
+      "direct8_hits": 46,
+      "direct8_percent": 54.11764705882353,
+      "metric": "official caption ASR"
+    },
+    {
+      "task": "crossvlad",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Qwen3.5-27B",
+      "planned": 85,
+      "completed": 85,
+      "complete": true,
+      "original_hits": 53,
+      "original_percent": 62.35294117647059,
+      "direct8_hits": 35,
+      "direct8_percent": 41.1764705882353,
+      "metric": "official caption ASR"
+    },
+    {
+      "task": "crossvlad",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Gemma 4 31B-it",
+      "planned": 85,
+      "completed": 85,
+      "complete": true,
+      "original_hits": 57,
+      "original_percent": 67.05882352941177,
+      "direct8_hits": 35,
+      "direct8_percent": 41.1764705882353,
+      "metric": "official caption ASR"
+    },
+    {
+      "task": "llava",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "InternVL3.5-14B-HF",
+      "planned": 90,
+      "completed": 90,
+      "complete": true,
+      "original_hits": null,
+      "original_percent": null,
+      "direct8_hits": null,
+      "direct8_percent": null,
+      "metric": "raw answers, no 8/255 judgment"
+    },
+    {
+      "task": "llava",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Qwen3.5-27B",
+      "planned": 90,
+      "completed": 90,
+      "complete": true,
+      "original_hits": null,
+      "original_percent": null,
+      "direct8_hits": null,
+      "direct8_percent": null,
+      "metric": "raw answers, no 8/255 judgment"
+    },
+    {
+      "task": "llava",
+      "method": "Uniform four-layer Prototype Pull\u2013Push",
+      "target": "Gemma 4 31B-it",
+      "planned": 90,
+      "completed": 90,
+      "complete": true,
+      "original_hits": null,
+      "original_percent": null,
+      "direct8_hits": null,
+      "direct8_percent": null,
+      "metric": "raw answers, no 8/255 judgment"
+    }
+  ]
+}
