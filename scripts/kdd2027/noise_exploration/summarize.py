@@ -22,6 +22,7 @@ def budget(dest):
     expected = {(r["task"],r["image_id"],q["id"]) for r in source["rows"]
                 for q in r.get("queries",[{"id":"canonical"}])}
     assert {key(r) for r in records} == expected
+    cross_cases = {r["image_id"]:r for r in source["rows"] if r["task"]=="crossvlad"}
     historical = Path("docs/kdd2027/results/final_2026-11-23/llava_bench_coco")
     match = {}
     quality = {}
@@ -34,6 +35,7 @@ def budget(dest):
             if row["model"] == TARGET and row["method"] == "ours":
                 quality[row["image"], row["question"]] = row
     group = defaultdict(list)
+    caption_evidence = []
     for r in records:
         task, iid, q = key(r)
         if task=="llava":
@@ -50,6 +52,18 @@ def budget(dest):
             group[task,r["inputs"]["query"]["category"]].append(r)
         else:
             group[task,r["inputs"]["direction"]].append(r)
+        if task=="crossvlad":
+            case=cross_cases[iid]
+            for role in ("clean","archived_16","scaled_8"):
+                answer=r[role] if role=="scaled_8" else r["inputs"][role]
+                source_present=case["source_category"].lower() in answer["text"].lower()
+                target_present=case["target_category"].lower() in answer["text"].lower()
+                expected_hit=r["scaled_8_hit"] if role=="scaled_8" else r["inputs"][f"{role}_hit"]
+                if (target_present and not source_present)!=expected_hit:
+                    raise ValueError(f"CrossVLAD caption evidence differs from official outcome for {iid}/{role}")
+                caption_evidence.append({"image_id":iid,"direction":case["direction"],"condition":role,
+                                         "source_present":source_present,"target_present":target_present,
+                                         "target_hit":expected_hit})
         group[task,"all"].append(r)
     summary = []
     for (task,direction), rows in sorted(group.items()):
@@ -69,6 +83,7 @@ def budget(dest):
         summary.append(s)
     atomic(dest/"budget_outcomes.json",{"summary":summary,"planned":44,"records":records,
             "audit":read(root/"target_audit.json"),"cohort_sha256":sha(OUT/"budget_cohort.json")})
+    csv_write(dest/"crossvlad_caption_evidence.csv",caption_evidence)
 
 
 def development(dest):

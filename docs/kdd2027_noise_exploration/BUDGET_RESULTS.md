@@ -26,3 +26,5 @@ Four ImageNet hits were lost, with no new hits. Two CrossVLAD hits were lost and
 Each direction has two samples. These rates describe the predetermined subset. They cannot rank generation methods or establish a dataset-level difference in budget sensitivity. Mean perturbation RMS in 8-bit levels changed from 13.43 to 6.73 on ImageNet, 13.96 to 6.99 on CrossVLAD, and 13.93 to 6.97 on LLaVA. High-band spectral energy fractions changed by under 0.04 percentage points per task.
 
 [Image and method provenance](data/budget_cohort.json) · [Outcomes, answers, judge records and BF16 audit](data/budget_outcomes.json) · [Per-image pixel statistics](data/budget_pixel_data.csv)
+
+CrossVLAD source-category mentions were 9/10 on clean, 1/10 at 16/255, and 2/10 after scaling. The target category appeared in 0/10, 8/10, and 7/10 respectively. No caption mentioned both categories under the official lowercase substring rule. [Per-image source and target evidence](data/crossvlad_caption_evidence.csv)
