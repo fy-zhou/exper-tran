@@ -1,0 +1,149 @@
+{
+  "split": "smoke",
+  "conditions": [
+    {
+      "version": "8.1",
+      "model_order": [
+        "CLIP ViT-L/14",
+        "Qwen3.5-2B",
+        "Gemma 4 E2B-it"
+      ],
+      "family": "internvl",
+      "validator": "InternVL3.5-8B-HF",
+      "layers": {
+        "CLIP ViT-L/14": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Qwen3.5-2B": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Gemma 4 E2B-it": [
+          3,
+          7,
+          11,
+          15
+        ]
+      },
+      "split": "smoke",
+      "steps": 50,
+      "seed": 42,
+      "epsilon": 0.03137254901960784,
+      "alpha": 0.00392156862745098,
+      "momentum": 1.0,
+      "pull": 0.5,
+      "push": 0.5,
+      "DI": true,
+      "CLS": 0,
+      "patch": 0,
+      "parameter_dtype": "bfloat16",
+      "fusion": "equal_per_image_L1_proxy_gradient_mean",
+      "layer_reduction": "mean_before_proxy_normalization",
+      "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+      "id": "step8_smoke_control_71912db4d04f",
+      "label": "control"
+    },
+    {
+      "version": "8.1",
+      "model_order": [
+        "CLIP ViT-L/14",
+        "Qwen3.5-2B",
+        "Gemma 4 E2B-it"
+      ],
+      "family": "internvl",
+      "validator": "InternVL3.5-8B-HF",
+      "layers": {
+        "CLIP ViT-L/14": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Qwen3.5-2B": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "Gemma 4 E2B-it": [
+          3,
+          7,
+          11,
+          15
+        ]
+      },
+      "split": "smoke",
+      "steps": 50,
+      "seed": 42,
+      "epsilon": 0.03137254901960784,
+      "alpha": 0.00196078431372549,
+      "momentum": 1.0,
+      "pull": 0.5,
+      "push": 0.5,
+      "DI": true,
+      "CLS": 0,
+      "patch": 0,
+      "parameter_dtype": "bfloat16",
+      "fusion": "equal_per_image_L1_proxy_gradient_mean",
+      "layer_reduction": "mean_before_proxy_normalization",
+      "RNG": "sha256(seed,image_id,stream); individual forward per image independent of microbatch",
+      "id": "step8_smoke_relative_228abd0f4486",
+      "label": "relative"
+    }
+  ],
+  "counts": {
+    "all": {
+      "N": 10,
+      "control": 7,
+      "relative": 7,
+      "improved": 1,
+      "regressed": 1,
+      "exact_mcnemar_p": 1.0
+    },
+    "T01": {
+      "N": 2,
+      "control": 2,
+      "relative": 2,
+      "improved": 0,
+      "regressed": 0,
+      "exact_mcnemar_p": 1.0
+    },
+    "T03": {
+      "N": 2,
+      "control": 2,
+      "relative": 1,
+      "improved": 0,
+      "regressed": 1,
+      "exact_mcnemar_p": 1.0
+    },
+    "T05": {
+      "N": 2,
+      "control": 1,
+      "relative": 1,
+      "improved": 0,
+      "regressed": 0,
+      "exact_mcnemar_p": 1.0
+    },
+    "T07": {
+      "N": 2,
+      "control": 2,
+      "relative": 2,
+      "improved": 0,
+      "regressed": 0,
+      "exact_mcnemar_p": 1.0
+    },
+    "T09": {
+      "N": 2,
+      "control": 0,
+      "relative": 1,
+      "improved": 1,
+      "regressed": 0,
+      "exact_mcnemar_p": 1.0
+    }
+  }
+}

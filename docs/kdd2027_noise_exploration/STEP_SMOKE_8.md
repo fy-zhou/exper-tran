@@ -7,3 +7,14 @@ Use two ImageNet development images per direction from the historical 30-image e
 Primary measure is unconditional targeted hit rate. Mechanism measurements are the fraction of channels on the pixel limit and the same per-proxy objective before each update. These values can explain optimizer behavior without replacing the target metric.
 
 One background process can use the measured spare VRAM. While baseline sessions are live the smoke yields between optimization steps and calls. Frozen images and inference records are individually resumable on persistent storage. Use `scripts/kdd2027/noise_exploration/run_step_smoke.sh` to resume the corresponding split. Generation must finish before any response is read for scoring. The formal baseline queue takes priority.
+
+## Completed smoke
+
+| 8/255 optimization | Targeted hits | Channels on limit | Mean proxy loss at step 50 |
+| --- | ---: | ---: | ---: |
+| 1/255 step | 7/10 | 76.05% | 0.9824 |
+| 0.5/255 step | 7/10 | 66.20% | 0.9875 |
+
+The half-step gained one hit in T09 and lost one in T03. The net change is zero and paired exact McNemar p = 1.0. The half-step reduced projection saturation by 9.86 percentage points. That change did not improve aggregate transfer in this smoke. The predeclared expansion gate was not met, so no confirmation run was launched.
+
+[Per-image outcomes](data/step_smoke_8/paired.csv) · [Paired statistics and conditions](data/step_smoke_8/smoke_summary.json)

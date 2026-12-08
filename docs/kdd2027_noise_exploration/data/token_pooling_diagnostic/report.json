@@ -1,0 +1,102 @@
+{
+  "model_audit": {
+    "model": {
+      "repo_id": "openai/clip-vit-large-patch14",
+      "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "family": "clip",
+      "expected_vision_depth": 24
+    },
+    "role": "frozen_token_pooling_cpu",
+    "parameter_counts": {
+      "torch.bfloat16": 427616513
+    },
+    "parameter_bytes": {
+      "torch.bfloat16": 855233026
+    },
+    "total_parameters": 427616513,
+    "components": {
+      "logit_scale": [
+        "torch.bfloat16"
+      ],
+      "text_model": [
+        "torch.bfloat16"
+      ],
+      "vision_model": [
+        "torch.bfloat16"
+      ],
+      "visual_projection": [
+        "torch.bfloat16"
+      ],
+      "text_projection": [
+        "torch.bfloat16"
+      ]
+    },
+    "devices": [
+      "cpu"
+    ],
+    "quantization": {
+      "is_loaded_in_4bit": false,
+      "is_loaded_in_8bit": false,
+      "is_quantized": false,
+      "quantization_method": "None",
+      "config_quantization": null,
+      "quantized_modules": []
+    },
+    "allocated": 0,
+    "reserved": 0,
+    "status": "PASS"
+  },
+  "bank_sha256": "9c94cb77e0c185786d5c68a52cf55d20864898cc35b2029c8346c738d0502469",
+  "input_protocol_sha256": "451458c3eaf7164dc618a81c95a0d8d80a8db0b00ba3259d94401fe921e60f24",
+  "images": 10,
+  "rows": 880,
+  "layers": [
+    5,
+    11,
+    17,
+    23
+  ],
+  "means": {
+    "control/full": {
+      "delta_push": 0.1637455053627491,
+      "delta_pull": 0.06498201861977577,
+      "delta_margin": 0.22872752398252488
+    },
+    "control/high_clean_norm": {
+      "delta_push": 0.15659272968769072,
+      "delta_pull": 0.06427490264177323,
+      "delta_margin": 0.22086763232946396
+    },
+    "control/low_clean_norm": {
+      "delta_push": 0.12045445814728736,
+      "delta_pull": 0.08940127417445183,
+      "delta_margin": 0.2098557323217392
+    },
+    "control/random": {
+      "delta_push": 0.15857645068317652,
+      "delta_pull": 0.06714101955294609,
+      "delta_margin": 0.2257174702361226
+    },
+    "relative/full": {
+      "delta_push": 0.15158976167440413,
+      "delta_pull": 0.05633608177304268,
+      "delta_margin": 0.20792584344744683
+    },
+    "relative/high_clean_norm": {
+      "delta_push": 0.15003877282142639,
+      "delta_pull": 0.04989615380764008,
+      "delta_margin": 0.19993492662906648
+    },
+    "relative/low_clean_norm": {
+      "delta_push": 0.10272734612226486,
+      "delta_pull": 0.08733791634440422,
+      "delta_margin": 0.19006526246666908
+    },
+    "relative/random": {
+      "delta_push": 0.14815815761685372,
+      "delta_pull": 0.057034519407898186,
+      "delta_margin": 0.2051926770247519
+    }
+  },
+  "note": "post-encoder pooling intervention, no model attention pruning and no output inference"
+}
