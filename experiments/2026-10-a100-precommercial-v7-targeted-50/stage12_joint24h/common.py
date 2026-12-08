@@ -60,7 +60,8 @@ def valid_receipt(p,c=None):
  if c and d['science']!=digest(scientific(c)):raise RuntimeError('Changed attack condition')
  for path,h in d.get('png_hashes',{}).items():
   if not Path(path).exists() or sha(path)!=h:return False
- return bool(d.get('png_hashes')) and d.get('linf_png',1)<=16/255+1e-7 and not d.get('target_access',True)
+ radius=float(c['epsilon']) if c else 16/255
+ return bool(d.get('png_hashes')) and d.get('linf_png',1)<=radius+1e-7 and not d.get('target_access',True)
 def attack_done(c):return all(valid_receipt(image_receipt(c,r['image_id']),c) for r in cohort(c['split'])['images'])
 def eval_path(c):return ROOT/'validation'/(c['id']+'.json')
 def eval_done(c):

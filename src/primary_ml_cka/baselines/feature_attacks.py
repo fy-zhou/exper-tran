@@ -88,16 +88,18 @@ class TargetImageCosine:
 
 
 def run_feature_attack(
-    method, models, clean, reference, *, steps, seed, upstream_root, clusters=10
+    method, models, clean, reference, *, steps, seed, upstream_root, clusters=10, epsilon=16 / 255
 ):
     validate_method(method)
+    if not 0 < epsilon <= 1:
+        raise ValueError("Expected normalized pixel epsilon in (0, 1]")
     if clean.shape != reference.shape or clean.shape != (1, 3, 224, 224):
         raise ValueError("Baseline runner requires one canonical224 RGB image")
     torch.manual_seed(seed)
     np.random.seed(seed % 2**32)
     if method in {"pgd", "mi_fgsm"}:
         objective = TargetImageCosine(models, reference)
-        cfg = AttackConfig(method, steps, 16 / 255, 1 / 255, random_start=(method == "pgd"))
+        cfg = AttackConfig(method, steps, epsilon, 1 / 255, random_start=(method == "pgd"))
         adv = attack_image(clean, objective, cfg, seed=seed)
         return adv, {
             "loss_trace": objective.trace,
@@ -146,7 +148,7 @@ def run_feature_attack(
                 "gradient_l1": float(gradient.abs().sum()),
             }
         )
-        delta = (delta + gradient.sign()).clamp(-16, 16)
+        delta = (delta + gradient.sign()).clamp(-epsilon * 255, epsilon * 255)
     adv = ((original + delta) / 255).clamp(0, 1).detach()
     return adv, {
         "loss_trace": trace,

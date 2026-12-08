@@ -183,6 +183,7 @@ def attack(run, config, lock, data):
     import torch.nn.functional as F
     from attack_optimizers import differentiable_resize_pad, normalize_pixel_gradients
 
+    epsilon = float(config["epsilon"])
     w = expansion.api()
     import_prefix(w, run, lock, data)
     pending = [
@@ -217,7 +218,7 @@ def attack(run, config, lock, data):
             )
             di = torch.Generator().manual_seed(int(digest([42, row["image_id"], "DI"])[:15], 16))
             adv = (
-                (clean + torch.empty_like(clean).uniform_(-16 / 255, 16 / 255, generator=rng))
+                (clean + torch.empty_like(clean).uniform_(-epsilon, epsilon, generator=rng))
                 .clamp(0, 1)
                 .detach()
             )
@@ -247,7 +248,7 @@ def attack(run, config, lock, data):
                 mom += fused
                 adv = (
                     torch.maximum(
-                        torch.minimum(adv - mom.sign() / 255, clean + 16 / 255), clean - 16 / 255
+                        torch.minimum(adv - mom.sign() / 255, clean + epsilon), clean - epsilon
                     )
                     .clamp(0, 1)
                     .detach()
@@ -256,7 +257,7 @@ def attack(run, config, lock, data):
             dest = w.oldworker.receipt_path(run, row)
             w.legacy.save_png(dest.parent / "adv.png", adv)
             linf = float((w.legacy.load_image(dest.parent / "adv.png") - clean).abs().max())
-            if linf > 16 / 255 + 1e-7:
+            if linf > epsilon + 1e-7:
                 raise ValueError("PNG bound failed")
             atomic(dest.parent / "optimization.json", trace)
             atomic(

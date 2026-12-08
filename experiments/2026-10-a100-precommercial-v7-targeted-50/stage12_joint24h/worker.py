@@ -151,6 +151,7 @@ def attack(c,position,calibrate=False):
  from pp4_objective import objective
  from attack_optimizers import differentiable_resize_pad,normalize_pixel_gradients
  from primary_ml_cka.artifacts.png import save_png_tensor,assert_png_linf
+ radius=float(c['epsilon'])
  loading_start=time.time();models=load_models(c);loading_seconds=time.time()-loading_start;rr=cohort(c['split'])['images']
  if c['split']=='confirm':
   from stage1_methods.early_confirm import ordered_cases
@@ -178,7 +179,7 @@ def attack(c,position,calibrate=False):
    if valid_receipt(dest/'state.json',c):continue
    position.update(image=ix,total=len(rr),image_id=r['image_id'],step=0)
    counts_before=[m.forward_calls for m in models];clean=tensor(r);rng=torch.Generator(device='cuda').manual_seed(seed(r['image_id'],'start'))
-   adv=(clean+torch.empty_like(clean).uniform_(-16/255,16/255,generator=rng)).clamp(0,1).detach().requires_grad_(True)
+   adv=(clean+torch.empty_like(clean).uniform_(-radius,radius,generator=rng)).clamp(0,1).detach().requires_grad_(True)
    mom=torch.zeros_like(adv);di=torch.Generator().manual_seed(seed(r['image_id'],'DI'));traces=[];torch.cuda.reset_peak_memory_stats();t0=time.time()
    for step in range(c['steps']):
     ds=di.get_state();grads=[];losses=[]
@@ -202,13 +203,13 @@ def attack(c,position,calibrate=False):
        config['layers']=m.layers;di.set_state(ds)
        base,_=objective(m,differentiable_resize_pad(adv,generator=di),r['source'],r['target'],config)
        for i,g in enumerate(ng):
-        candidate=torch.maximum(torch.minimum(adv-g.sign()/255,clean+16/255),clean-16/255).clamp(0,1)
+        candidate=torch.maximum(torch.minimum(adv-g.sign()/255,clean+radius),clean-radius).clamp(0,1)
         di.set_state(ds);after,_=objective(m,differentiable_resize_pad(candidate,generator=di),r['source'],r['target'],config)
         directed.append(dict(gradient_model=models[i].name,objective_model=m.name,gain=float((base-after).mean())))
        if not m._v8resident:m.to('cpu');gc.collect();torch.cuda.empty_cache()
      di.set_state(end_di)
     traces.append(dict(step=step+1,losses=losses,pairs=pair,directed_gains=directed,cancellation=float(fused.norm()/ng.flatten(2).norm(dim=2).mean().clamp_min(1e-12))))
-    mom+=fused;adv=torch.maximum(torch.minimum(adv-mom.sign()/255,clean+16/255),clean-16/255).clamp(0,1).detach().requires_grad_(True)
+    mom+=fused;adv=torch.maximum(torch.minimum(adv-mom.sign()/255,clean+radius),clean-radius).clamp(0,1).detach().requires_grad_(True)
     position['step']=step+1
    semantic=[];embedding_values={}
    with torch.no_grad():
@@ -229,7 +230,7 @@ def attack(c,position,calibrate=False):
    dest.mkdir(parents=True,exist_ok=True)
    for name,x in [('clean',clean[0]),('adv',adv[0])]:
     p=dest/(name+'.tmp.png');save_png_tensor(x,p);os.replace(p,dest/(name+'.png'))
-   bound=assert_png_linf(dest/'clean.png',dest/'adv.png')
+   bound=assert_png_linf(dest/'clean.png',dest/'adv.png',epsilon=radius)
    from paper_closeout.measure import array_save
    array_save(dest/'features.npz',**embedding_values)
    atomic(dest/'state.json',dict(status='COMPLETE',execution_strategy='visual_resident_v2',science=digest(scientific(c)),condition=c['id'],image_id=r['image_id'],transition=r['transition'],source=r['source'],target=r['target'],
