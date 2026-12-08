@@ -24,3 +24,9 @@ The follow-up runs the first 25 steps once per image and forks from one stored i
 Both policies hit the same seven images. There were zero paired gains and losses (exact p = 1.0), and the expansion gate did not pass. All 20 PNG receipts passed hash and 8/255 checks. On the complete set, the largest early trajectory difference per image ranged from 0.00134 to 0.00893, while step 1 was a perfect match on all ten. These observations limit attribution in the independently replayed comparison. The shared-prefix replay has its own measured gate.
 
 [Paired outcomes](data/schedule_smoke_8/summary.json) · [Geometry and loss trace comparison](data/schedule_smoke_8/paired_geometry.csv)
+
+## Shared-prefix result
+
+The completed shared-prefix smoke has 10 verified optimizer forks and 20 valid 8/255 PNGs. The fixed and late-half-step paths both hit the same eight inputs (8/10, no paired gains or losses, exact p = 1.0). The earlier separate replay achieved 7/10 in both arms. Interpret the change between replays separately from the within-fork estimate. The within-fork comparison produced no evidence of a gain from late step reduction. The 50-image gate stayed closed.
+
+[Verified paired results](data/shared_prefix_schedule_8/summary.json) · [Checkpoint protocol](data/shared_prefix_schedule_8/protocol.json) · [Decision](data/shared_prefix_schedule_8/decision.json)

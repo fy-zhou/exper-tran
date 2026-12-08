@@ -1,0 +1,38 @@
+{
+  "model": {
+    "repo_id": "OpenGVLab/InternVL3_5-8B-HF",
+    "revision": "741a7d03020411e666c6109218ab71e08151ef86",
+    "family": "internvl",
+    "expected_vision_depth": 24
+  },
+  "role": "step_smoke_development_validation",
+  "parameter_counts": {
+    "torch.bfloat16": 8528318464
+  },
+  "parameter_bytes": {
+    "torch.bfloat16": 17056636928
+  },
+  "total_parameters": 8528318464,
+  "components": {
+    "model": [
+      "torch.bfloat16"
+    ],
+    "lm_head": [
+      "torch.bfloat16"
+    ]
+  },
+  "devices": [
+    "cuda:0"
+  ],
+  "quantization": {
+    "is_loaded_in_4bit": false,
+    "is_loaded_in_8bit": false,
+    "is_quantized": false,
+    "quantization_method": "None",
+    "config_quantization": null,
+    "quantized_modules": []
+  },
+  "allocated": 17057549312,
+  "reserved": 17691574272,
+  "status": "PASS"
+}

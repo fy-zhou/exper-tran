@@ -1,0 +1,9 @@
+{
+  "inputs": "fd2d186b8e13b2cbf439dbd367573e2e95598aafe73374c2eb703a3697869a2b",
+  "original_protocol": "3636d5285458e20821a513e273b976c74743af19a670c27d1413d7691e43cf84",
+  "runner": "55cf255fc18752a36f7063b71be6e4565a86678e89a67a0db649863b8192fcd9",
+  "base_engine": "4bf70903dfc67bc40e74d4c2247ad22111d384a1df28ac6ffe87d7fc66766656",
+  "shared_updates": 25,
+  "split": "smoke",
+  "analysis": "paired exact McNemar; smoke gate >=2 net wins; confirmation p < .05 and positive net gain"
+}

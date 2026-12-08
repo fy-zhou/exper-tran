@@ -1,0 +1,91 @@
+{
+  "N": 10,
+  "control_hits": 8,
+  "schedule_hits": 8,
+  "paired_wins": 0,
+  "paired_losses": 0,
+  "exploratory_p": 1.0,
+  "passes_confirmation_gate": false,
+  "results": [
+    {
+      "image_id": "train/n01443537/n01443537_1062.JPEG",
+      "direction": "T01",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 2,
+      "schedule_label": 2
+    },
+    {
+      "image_id": "train/n01443537/n01443537_522.JPEG",
+      "direction": "T01",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 2,
+      "schedule_label": 2
+    },
+    {
+      "image_id": "train/n07753275/n07753275_15687.JPEG",
+      "direction": "T03",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 4,
+      "schedule_label": 4
+    },
+    {
+      "image_id": "train/n07753275/n07753275_17884.JPEG",
+      "direction": "T03",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 4,
+      "schedule_label": 4
+    },
+    {
+      "image_id": "train/n03642806/n03642806_15476.JPEG",
+      "direction": "T05",
+      "control_hit": false,
+      "schedule_hit": false,
+      "control_label": 10,
+      "schedule_label": 10
+    },
+    {
+      "image_id": "train/n03642806/n03642806_13580.JPEG",
+      "direction": "T05",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 6,
+      "schedule_label": 6
+    },
+    {
+      "image_id": "train/n09472597/n09472597_15102.JPEG",
+      "direction": "T07",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 8,
+      "schedule_label": 8
+    },
+    {
+      "image_id": "train/n09472597/n09472597_12484.JPEG",
+      "direction": "T07",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 8,
+      "schedule_label": 8
+    },
+    {
+      "image_id": "train/n04254680/n04254680_158.JPEG",
+      "direction": "T09",
+      "control_hit": false,
+      "schedule_hit": false,
+      "control_label": 9,
+      "schedule_label": 9
+    },
+    {
+      "image_id": "train/n04254680/n04254680_1511.JPEG",
+      "direction": "T09",
+      "control_hit": true,
+      "schedule_hit": true,
+      "control_label": 10,
+      "schedule_label": 10
+    }
+  ]
+}

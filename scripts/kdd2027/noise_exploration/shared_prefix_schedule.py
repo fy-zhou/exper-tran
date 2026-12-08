@@ -52,7 +52,7 @@ def setup(split):
     return control,candidate,examples
 
 
-def attack(configs, cohort):
+def attack(configs, cohort, *, restart_momentum=False):
     import torch
     from common import image_receipt, legal, scientific, seed, valid_receipt
     import worker
@@ -142,7 +142,8 @@ def attack(configs, cohort):
                         raise ValueError("Paired result was produced from a different fork")
                     continue
                 di.set_state(di_state)
-                final,_,suffix = advance(clean,adv.clone(),momentum.clone(),di,row,c,FORK_STEP,c["steps"])
+                fork_momentum = torch.zeros_like(momentum) if restart_momentum and c is candidate else momentum.clone()
+                final,_,suffix = advance(clean,adv.clone(),fork_momentum,di,row,c,FORK_STEP,c["steps"])
                 path.parent.mkdir(parents=True,exist_ok=True)
                 files = {}
                 for name,image in (("clean",clean),("adv",final)):
