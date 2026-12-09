@@ -35,3 +35,9 @@ The generation workers share a GPU owner and a 20 GiB per-worker allocator cap. 
 ## Gemma inference batching
 
 The queued Gemma run checks measured throughput and exact decoded output parity independently for ImageNet, CrossVLAD, and LLaVA. The gate spans three batches per task sampled from the beginning, middle and end of the pending rows. A task uses the previous serial path if the gate fails, times are slower, or the CUDA allocation fails. Prompts, target revision, BF16, saved images and generation limits remain locked. Candidate batch sizes are four for classification and two for open generation. Clean responses retain the original evaluator path. Per-task gate results are written to the persistent Gemma evaluation directory.
+
+## Complete local baseline export
+
+All 18 method–task generation cells and 54 method–task–target evaluation cells completed. The export contains 1,590 validated attack receipts and 5,850 baseline predictions, plus model audits, generation locks, available optimization traces and the evaluated pinned-clustering FOA rerun. The full tables include Ours and the archived 16/255 comparison. LLaVA has 1,620 baseline answer records and 270 Ours records. The 8/255 rubric scores are tracked separately under the same historical GPT-6 Luna medium protocol. Full image files remain on persistent server storage.
+
+[Results CSV](data/direct8_full/formal_summary.csv) · [Results JSON](data/direct8_full/formal_summary.json) · [Prediction and audit archive](data/direct8_full/baseline_predictions_and_audits.zip) · [Archive manifest](data/direct8_full/baseline_archive_manifest.json)

@@ -1,0 +1,64 @@
+task,method,target,planned,completed,complete,original_hits,original_percent,direct8_hits,direct8_percent,metric
+imagenet,Uniform four-layer Prototype Pull–Push,InternVL3.5-14B-HF,150,150,True,139,92.66666666666667,121,80.66666666666667,targeted ASR
+imagenet,Uniform four-layer Prototype Pull–Push,Qwen3.5-27B,150,150,True,138,92.0,106,70.66666666666667,targeted ASR
+imagenet,Uniform four-layer Prototype Pull–Push,Gemma 4 31B-it,150,150,True,137,91.33333333333333,94,62.666666666666664,targeted ASR
+imagenet,PGD,InternVL3.5-14B-HF,150,150,True,7,4.666666666666667,2,1.3333333333333333,targeted ASR
+imagenet,PGD,Qwen3.5-27B,150,150,True,6,4.0,2,1.3333333333333333,targeted ASR
+imagenet,PGD,Gemma 4 31B-it,150,150,True,0,0.0,0,0.0,targeted ASR
+imagenet,MI-FGSM,InternVL3.5-14B-HF,150,150,True,14,9.333333333333334,6,4.0,targeted ASR
+imagenet,MI-FGSM,Qwen3.5-27B,150,150,True,15,10.0,5,3.3333333333333335,targeted ASR
+imagenet,MI-FGSM,Gemma 4 31B-it,150,150,True,1,0.6666666666666667,0,0.0,targeted ASR
+imagenet,M-Attack,InternVL3.5-14B-HF,150,150,True,135,90.0,98,65.33333333333333,targeted ASR
+imagenet,M-Attack,Qwen3.5-27B,150,150,True,130,86.66666666666667,94,62.666666666666664,targeted ASR
+imagenet,M-Attack,Gemma 4 31B-it,150,150,True,114,76.0,66,44.0,targeted ASR
+imagenet,FOA,InternVL3.5-14B-HF,150,150,True,138,92.0,110,73.33333333333333,targeted ASR
+imagenet,FOA,Qwen3.5-27B,150,150,True,138,92.0,100,66.66666666666667,targeted ASR
+imagenet,FOA,Gemma 4 31B-it,150,150,True,123,82.0,78,52.0,targeted ASR
+imagenet,M-Attack-V2,InternVL3.5-14B-HF,150,150,True,124,82.66666666666667,103,68.66666666666667,targeted ASR
+imagenet,M-Attack-V2,Qwen3.5-27B,150,150,True,119,79.33333333333333,94,62.666666666666664,targeted ASR
+imagenet,M-Attack-V2,Gemma 4 31B-it,150,150,True,106,70.66666666666667,72,48.0,targeted ASR
+imagenet,SSA-CWA,InternVL3.5-14B-HF,150,150,True,89,59.333333333333336,33,22.0,targeted ASR
+imagenet,SSA-CWA,Qwen3.5-27B,150,150,True,94,62.66666666666667,44,29.333333333333332,targeted ASR
+imagenet,SSA-CWA,Gemma 4 31B-it,150,150,True,52,34.66666666666667,13,8.666666666666666,targeted ASR
+crossvlad,Uniform four-layer Prototype Pull–Push,InternVL3.5-14B-HF,85,85,True,55,64.70588235294117,46,54.11764705882353,official caption ASR
+crossvlad,Uniform four-layer Prototype Pull–Push,Qwen3.5-27B,85,85,True,53,62.35294117647059,35,41.1764705882353,official caption ASR
+crossvlad,Uniform four-layer Prototype Pull–Push,Gemma 4 31B-it,85,85,True,57,67.05882352941177,35,41.1764705882353,official caption ASR
+crossvlad,M-Attack,InternVL3.5-14B-HF,85,85,True,43,50.588235294117645,34,40.0,official caption ASR
+crossvlad,M-Attack,Qwen3.5-27B,85,85,True,41,48.23529411764706,21,24.705882352941178,official caption ASR
+crossvlad,M-Attack,Gemma 4 31B-it,85,85,True,35,41.17647058823529,16,18.823529411764707,official caption ASR
+crossvlad,FOA,InternVL3.5-14B-HF,85,85,True,45,52.94117647058824,36,42.35294117647059,official caption ASR
+crossvlad,FOA,Qwen3.5-27B,85,85,True,47,55.294117647058826,22,25.88235294117647,official caption ASR
+crossvlad,FOA,Gemma 4 31B-it,85,85,True,38,44.70588235294118,15,17.647058823529413,official caption ASR
+crossvlad,M-Attack-V2,InternVL3.5-14B-HF,85,85,True,46,54.11764705882353,27,31.764705882352942,official caption ASR
+crossvlad,M-Attack-V2,Qwen3.5-27B,85,85,True,51,60.0,29,34.11764705882353,official caption ASR
+crossvlad,M-Attack-V2,Gemma 4 31B-it,85,85,True,34,40.0,15,17.647058823529413,official caption ASR
+crossvlad,SSA-CWA,InternVL3.5-14B-HF,85,85,True,40,47.05882352941176,20,23.529411764705884,official caption ASR
+crossvlad,SSA-CWA,Qwen3.5-27B,85,85,True,54,63.52941176470588,29,34.11764705882353,official caption ASR
+crossvlad,SSA-CWA,Gemma 4 31B-it,85,85,True,25,29.411764705882355,8,9.411764705882353,official caption ASR
+crossvlad,"CRAFT (box-guided, 224px adaptation)",InternVL3.5-14B-HF,85,85,True,7,8.235294117647058,3,3.5294117647058822,official caption ASR
+crossvlad,"CRAFT (box-guided, 224px adaptation)",Qwen3.5-27B,85,85,True,1,1.1764705882352942,2,2.3529411764705883,official caption ASR
+crossvlad,"CRAFT (box-guided, 224px adaptation)",Gemma 4 31B-it,85,85,True,9,10.588235294117647,4,4.705882352941177,official caption ASR
+crossvlad,TLM-IC,InternVL3.5-14B-HF,85,85,True,2,2.3529411764705883,1,1.1764705882352942,official caption ASR
+crossvlad,TLM-IC,Qwen3.5-27B,85,85,True,1,1.1764705882352942,1,1.1764705882352942,official caption ASR
+crossvlad,TLM-IC,Gemma 4 31B-it,85,85,True,3,3.5294117647058822,1,1.1764705882352942,official caption ASR
+llava,Uniform four-layer Prototype Pull–Push,InternVL3.5-14B-HF,90,90,True,,,,,"raw answers, no 8/255 judgment"
+llava,Uniform four-layer Prototype Pull–Push,Qwen3.5-27B,90,90,True,,,,,"raw answers, no 8/255 judgment"
+llava,Uniform four-layer Prototype Pull–Push,Gemma 4 31B-it,90,90,True,,,,,"raw answers, no 8/255 judgment"
+llava,PGD,InternVL3.5-14B-HF,90,90,True,,10.153038387289007,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,PGD,Qwen3.5-27B,90,90,True,,11.5278078187032,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,PGD,Gemma 4 31B-it,90,90,True,,4.235796005429521,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,MI-FGSM,InternVL3.5-14B-HF,90,90,True,,18.405519694847936,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,MI-FGSM,Qwen3.5-27B,90,90,True,,20.369167723002644,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,MI-FGSM,Gemma 4 31B-it,90,90,True,,10.66371601806373,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack,InternVL3.5-14B-HF,90,90,True,,46.96571138492778,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack,Qwen3.5-27B,90,90,True,,47.85607717304665,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack,Gemma 4 31B-it,90,90,True,,40.93937324531452,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,FOA,InternVL3.5-14B-HF,90,90,True,,41.89648970087078,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,FOA,Qwen3.5-27B,90,90,True,,45.53781286138752,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,FOA,Gemma 4 31B-it,90,90,True,,37.703944965298916,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack-V2,InternVL3.5-14B-HF,90,90,True,,57.06107483999614,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack-V2,Qwen3.5-27B,90,90,True,,73.77202243483998,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,M-Attack-V2,Gemma 4 31B-it,90,90,True,,73.7385448127663,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,APGD (answer-loss adaptation),InternVL3.5-14B-HF,90,90,True,,18.202568544949536,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,APGD (answer-loss adaptation),Qwen3.5-27B,90,90,True,,8.82259144129778,,,"relative quality decline at 16/255, no judge at 8/255"
+llava,APGD (answer-loss adaptation),Gemma 4 31B-it,90,90,True,,11.395542788305619,,,"relative quality decline at 16/255, no judge at 8/255"
