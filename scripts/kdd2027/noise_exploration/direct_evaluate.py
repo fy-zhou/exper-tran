@@ -212,7 +212,12 @@ def main():
         if not audit.exists():
             freeze(audit,stats)
         generator=TransformersTargetGenerator(model,processor)
-        for path,expected,task,method,row,clean,adv,q,clean_key in pending:
+        batch = None
+        if family == "gemma4" and not args.ours_only:
+            from gemma_batch_eval import GemmaBatchEval
+            batch = GemmaBatchEval(model, processor, generator, generate, dest/"batch_audit.json")
+        for index,item in enumerate(pending):
+            path,expected,task,method,row,clean,adv,q,clean_key=item
             if method=="ours":
                 archived_clean,archived_adv,provenance=paired_archive(task,family,target,spec,row,q,clean)
                 if task=="crossvlad":
@@ -223,7 +228,10 @@ def main():
             for role,image in (("clean",clean),("adv",adv)):
                 if role in results:
                     continue
-                if task=="imagenet":
+                answer=batch.answer(index,pending) if role=="adv" and batch is not None else None
+                if answer is not None:
+                    results[role]=caption_outcome(answer,row) if task=="crossvlad" else answer
+                elif task=="imagenet":
                     response=generator.generate_labels([Path(image)],q["text"])[0]
                     results[role]={"text":response.raw_output,"label":response.parsed_label,
                                    "parser_status":response.parser_status,"hit":response.parsed_label==row["target"]}

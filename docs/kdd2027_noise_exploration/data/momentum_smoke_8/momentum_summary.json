@@ -1,0 +1,12 @@
+{
+  "N": 20,
+  "control_hits": 15,
+  "reset_hits": 16,
+  "net_gain": 1,
+  "wins": 1,
+  "losses": 0,
+  "exact_p": 1.0,
+  "statistically_supported": false,
+  "passes_confirmation_gate": false,
+  "paired_result_sha256": "f91c03f9373b37bab2d4a254ac2dedcf303e558e9db94b1a4b4043ea7c56a3f5"
+}

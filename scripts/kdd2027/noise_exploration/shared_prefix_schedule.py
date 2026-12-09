@@ -89,7 +89,8 @@ def attack(configs, cohort, *, restart_momentum=False):
                     model.to("cuda")
                 di.set_state(state)
                 cfg["layers"] = model.layers
-                view = differentiable_resize_pad(adv,generator=di)
+                min_scale = c.get("late_di_min_scale", .8) if step >= FORK_STEP else .8
+                view = differentiable_resize_pad(adv, min_scale=min_scale, generator=di)
                 loss,_ = objective(model,view,row["source"],row["target"],cfg)
                 gradient = torch.autograd.grad(loss.sum(),adv)[0].detach().float()
                 if not torch.isfinite(gradient).all() or not gradient.abs().sum():

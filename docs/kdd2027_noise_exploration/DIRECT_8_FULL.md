@@ -31,3 +31,7 @@ The baseline queue was released after reference-method completion. It now covers
 The generation workers share a GPU owner and a 20 GiB per-worker allocator cap. The local evaluation queue consumes only complete frozen cells. Overall results retain N/A for incomplete runs and for unjudged LLaVA scores. Reports retain the archived 16/255 values and write 8/255 ASR only after every planned local result for that cell exists.
 
 [Initial status and archived values](data/direct8_full/status_snapshot.csv)
+
+## Gemma inference batching
+
+The queued Gemma run checks measured throughput and exact decoded output parity independently for ImageNet, CrossVLAD, and LLaVA. The gate spans three batches per task sampled from the beginning, middle and end of the pending rows. A task uses the previous serial path if the gate fails, times are slower, or the CUDA allocation fails. Prompts, target revision, BF16, saved images and generation limits remain locked. Candidate batch sizes are four for classification and two for open generation. Clean responses retain the original evaluator path. Per-task gate results are written to the persistent Gemma evaluation directory.
