@@ -88,8 +88,8 @@ def run():
     import os
     from pathlib import Path
 
-    tools=Path(__file__).resolve().parents[3]/"docs/kdd2027_next/tools"
-    sys.path.insert(0,str(tools))
+    repo=Path(__file__).resolve().parents[3]
+    sys.path[:0]=[str(repo/p) for p in ("docs/kdd2027_next/tools","scripts/kdd2027/extension","scripts/kdd2027/prepared")]
     from score_closeout_llava import JUDGE, aggregate, accepted
     historical=read(ARCHIVE/"quality/protocol.json")
     if sha(JUDGE)!=historical["source_sha256"]:
