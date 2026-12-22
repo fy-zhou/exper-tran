@@ -53,3 +53,9 @@ The independent commercial table evaluates the frozen Ours variant and six origi
 GPT-6 Luna low evaluates all six baselines in each frozen task. ImageNet has 150 fixed images and CrossVLAD has 85 fixed images. LLaVA-Bench has 30 images and 90 official questions. The runner reuses matched ImageNet Luna responses, submits the native caption or question prompts for the other tasks, and retains clean and perturbed outputs. The existing CrossVLAD substring criterion scores captions. The archived GPT-6 Luna medium rubric scores the Luna-low VQA outputs, so the scoring model and evaluated model share the same model slug at different reasoning efforts. The VQA table records this explicitly. All tasks reuse the immutable 8/255 image assets and the existing subscription route.
 
 The tables, per-cell records, and evaluation logs live under outputs/kdd2027_noise_method_exploration/luna_low_baseline_tables_8/. The raw VQA responses feed the separate quality table when all six VQA cells finish.
+
+### Paired 8/255 and 16/255 Luna comparison
+
+The combined Luna-low table contains Ours and six registered baselines per task at each radius. The 16/255 side reuses archived formal PNGs, including the frozen 300-step ImageNet FOA extension. It checks the image IDs, source-target labels, prompts and saved-pixel bounds before submission. Identical clean requests reuse the same Luna responses by hash. LLaVA applies the archived Luna-medium quality rubric and includes category-level clean scores, adversarial scores and drop. The output directory is outputs/kdd2027_noise_method_exploration/luna_low_budget_comparison/.
+
+The live workers pin Codex CLI 0.174.0 to match the completed 8/255 baseline receipts. Subscription-quota rejections and alternate-client responses remain in separate local attempt directories. Inference and rubric requests are recorded independently so incomplete tables preserve their actual coverage.

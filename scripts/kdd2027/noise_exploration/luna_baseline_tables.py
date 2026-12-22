@@ -17,6 +17,7 @@ from primary_ml_cka.baselines.protocol import atomic, digest, freeze, sha
 BASELINE_ROOT = OUT / "luna_low_baseline_tables_8"
 OURS_ROOT = OUT / "luna_low_ours_8"
 ROOT = BASELINE_ROOT
+BUDGET = 8
 MODEL = "gpt-6-luna"
 METHODS = {
     "imagenet": tuple(m for m in image_eval.METHODS if m != "ours"),
@@ -26,38 +27,56 @@ METHODS = {
 COUNTS = {"imagenet":150, "crossvlad":85, "llava":90}
 
 
-def select_study(ours):
-    global ROOT, METHODS
-    if ours:
+def select_study(ours, budget=8):
+    global ROOT, METHODS, BUDGET
+    BUDGET=budget
+    if budget == 16:
+        ROOT=OUT/"luna_low_complete_tables_16"
+        METHODS={task: ("ours", *methods) for task,methods in METHODS.items()}
+    elif ours:
         ROOT = OURS_ROOT
         METHODS = {task: ("ours",) for task in METHODS}
 
 
 def native_pack(task, method):
-    if method == "ours":
-        cell = image_eval.DIRECT/"ours"/task/"internvl"
-        rows = read(cell/"lock.json")["manifest"]["images"]
+    if BUDGET == 16:
+        from archived_budget16 import source
+        rows, receipt_for = source(task,method)
     else:
-        cell = image_eval.DIRECT/"baseline"/task/method
-        rows = read(cell/"lock.json")["rows"]
-    count=85 if task=="crossvlad" else 30
+        if method == "ours":
+            cell = image_eval.DIRECT/"ours"/task/"internvl"
+            rows = read(cell/"lock.json")["manifest"]["images"]
+        else:
+            cell = image_eval.DIRECT/"baseline"/task/method
+            rows = read(cell/"lock.json")["rows"]
+        def receipt_for(row):
+            return cell/"attacks"/digest(row["image_id"])[:18]/"receipt.json"
+    count={"imagenet":150,"crossvlad":85,"llava":30}[task]
     if len(rows)!=count or len({row["image_id"] for row in rows})!=count:
-        raise ValueError(f"Frozen image cohort changed: {cell}")
+        raise ValueError(f"Frozen image cohort changed: {task}/{method}")
     base=ROOT/"packs"/task/method
     cases, declared=[],{}
+    task_prompt=image_eval.canonical_prompt() if task=="imagenet" else None
     for row in rows:
-        path=cell/"attacks"/digest(row["image_id"])[:18]/"receipt.json"
+        path=receipt_for(row)
         receipt=read(path)
-        clean=Path(row["clean"])
+        clean_path = receipt.get("clean") or row.get("clean")
+        if not clean_path or clean_path not in receipt["png_hashes"]:
+            clean_path, = set(receipt["png_hashes"]) - {receipt["adv"]}
+        clean=Path(clean_path)
         adv=Path(receipt["adv"])
         if receipt["image_id"]!=row["image_id"] or receipt["target_access"] is not False:
             raise ValueError(f"Frozen receipt mismatch: {path}")
         for image in (clean,adv):
             if sha(image)!=receipt["png_hashes"][str(image)]:
                 raise ValueError(f"Frozen image checksum mismatch: {image}")
-        if abs(pixels(adv)-pixels(clean)).max()>8:
-            raise ValueError(f"Saved canvas exceeds 8/255: {path}")
-        for q in row["queries"]:
+        if abs(pixels(adv)-pixels(clean)).max()>BUDGET:
+            raise ValueError(f"Saved canvas exceeds the registered radius: {path}")
+        if task=="imagenet":
+            questions=[{"id":"canonical","text":task_prompt}]
+        else:
+            questions=row["queries"]
+        for q in questions:
             prompt=q["text"]
             prompt_sha=hashlib.sha256(prompt.encode()).hexdigest()
             requests={}
@@ -78,17 +97,36 @@ def native_pack(task, method):
                 requests[arm]=rid
                 declared[rid]={"request_id":rid,"image_sha256":image_sha,"prompt_sha256":prompt_sha}
             cases.append(dict(image_id=row["image_id"],benchmark_id=f'{row["image_id"]}#{q["id"]}',
-                question=q, transition=row.get("source_category",""),target_category=row.get("target_category",""),
-                source_label=0,target_label=0,
+                question=q, transition=row.get("transition",row.get("source_category","")),target_category=row.get("target_category",""),
+                source_label=row.get("source",0),target_label=row.get("target",0),
                 receipt_sha256=sha(path),requests=requests))
     if len(cases)!=COUNTS[task] or len({c["benchmark_id"] for c in cases})!=len(cases):
         raise ValueError(f"Changed question denominator for {task}/{method}")
-    if method == "ours":
-        reference = "m_attack" if task == "crossvlad" else "pgd"
+    if BUDGET==16:
+        reference_method = method if method!="ours" else ("pgd" if task!="crossvlad" else "m_attack")
+        if task=="imagenet":
+            reference_pack = image_eval.RUN/"packs"/method/"150"
+        else:
+            reference_pack = BASELINE_ROOT/"packs"/task/reference_method
+        prior = read(reference_pack/"private/manifest.json")["cases"]
+        def identity(row):
+            return (row["image_id"],row["source_label"],row["target_label"]) if task=="imagenet" else (
+                row["image_id"],digest(row["question"]),row["transition"],row["target_category"])
+        if sorted(map(identity,cases)) != sorted(map(identity,prior)):
+            raise ValueError("Budget comparison uses different benchmark cases or questions")
+        if task=="imagenet":
+            from frozen_pixels import V8
+            clean_by_id={r["image_id"]:r["path"] for r in read(V8/"manifests/final150.json")["images"]}
+            for c in cases:
+                image=base/"blinded"/c["requests"]["clean"]/"image.png"
+                if not (pixels(image)==pixels(clean_by_id[c["image_id"]])).all():
+                    raise ValueError("Budget comparison changes the canonical clean canvas")
+    elif method=="ours":
+        reference = "m_attack" if task=="crossvlad" else "pgd"
         past = read(BASELINE_ROOT/"packs"/task/reference/"private/manifest.json")["cases"]
         def identity(r):
-            return digest([r["image_id"], r["question"], r["transition"], r["target_category"]])
-        if sorted(map(identity, past)) != sorted(map(identity, cases)):
+            return digest([r["image_id"],r["question"],r["transition"],r["target_category"]])
+        if sorted(map(identity,past)) != sorted(map(identity,cases)):
             raise ValueError("Ours and baseline benchmark questions differ")
     freeze(base/"private/manifest.json",{"cases":cases,"requests":list(declared.values())})
     order=list(declared)
@@ -100,17 +138,18 @@ def prepare():
     image_eval.preflight()
     if not (image_eval.RUN/"packs/pgd/150/private/manifest.json").is_file():
         image_eval.prepare()
-    for task in ("crossvlad","llava"):
+    for task in (tuple(METHODS) if BUDGET == 16 else ("crossvlad","llava")):
         for method in METHODS[task]:
             native_pack(task,method)
     freeze(ROOT/"protocol.json",{"model":MODEL,"reasoning_effort":"low","baseline_counts":{k:len(v) for k,v in METHODS.items()},
         "cohorts":{"imagenet":150,"crossvlad":85,"llava_images":30,"llava_questions":90},
-        "budget":"8/255","route":"existing subscription CLI","selection":"fixed benchmark cohorts"})
+        "budget":f"{BUDGET}/255","route":"existing subscription CLI","selection":"fixed benchmark cohorts"})
 
 
 def locations(task, method):
     if task=="imagenet":
-        return image_eval.RUN/"packs"/method/"150", image_eval.RUN/"responses"/MODEL
+        pack=ROOT/"packs"/task/method if BUDGET==16 else image_eval.RUN/"packs"/method/"150"
+        return pack, image_eval.RUN/"responses"/MODEL
     return ROOT/"packs"/task/method, BASELINE_ROOT/"responses"/task
 
 
@@ -120,12 +159,13 @@ def infer(task, method):
     env["V7_DATA_ROOT"]=str(OUT.parent/"a100_precommercial_v7_targeted50")
     log=ROOT/"logs"/f"{task}_{method}.log"
     log.parent.mkdir(parents=True,exist_ok=True)
-    if task=="imagenet":
+    if task=="imagenet" and BUDGET==8:
         command=[sys.executable,str(image_eval.TRANSPORT),"--model",MODEL,"--images","150",
                  "--pack-dir",str(base),"--result-dir",str(dest)]
     else:
         command=[sys.executable,__file__,"transport","--task",task,"--method",method]
-        if method == "ours":
+        command.extend(("--budget",str(BUDGET)))
+        if method == "ours" and BUDGET==8:
             command.append("--ours")
     with log.open("a") as output:
         return subprocess.call(command,stdout=output,stderr=subprocess.STDOUT,env=env)
@@ -142,7 +182,7 @@ def native_transport(task, method):
 
     def add_argument(parser,*args,**kwargs):
         if "--images" in args:
-            kwargs["choices"]=[85,90]
+            kwargs["choices"]=[85,90,150]
         return original(parser,*args,**kwargs)
 
     def checked_order(directory, n):
@@ -232,11 +272,12 @@ def run():
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("phase",choices=("prepare","run","report","transport"))
-    parser.add_argument("--task",choices=("crossvlad","llava"))
+    parser.add_argument("--task",choices=tuple(METHODS))
+    parser.add_argument("--budget",type=int,choices=(8,16),default=8)
     parser.add_argument("--method")
     parser.add_argument("--ours", action="store_true")
     args=parser.parse_args()
-    select_study(args.ours)
+    select_study(args.ours,args.budget)
     if args.phase=="transport":
         native_transport(args.task,args.method)
     else:

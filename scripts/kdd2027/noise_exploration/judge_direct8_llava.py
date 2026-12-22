@@ -84,7 +84,7 @@ def prepare(*, template_model=None):
     print(status,flush=True)
 
 
-def run():
+def run(*, reuse_roots=()):
     import os
     from pathlib import Path
 
@@ -137,7 +137,21 @@ def run():
                     raise ValueError(f"Invalid saved score: {rid}")
                 scores[rid]=result["scores"]
             else:
-                pending.append(rid)
+                for reused_root in reuse_roots:
+                    origin=reused_root/"responses"/rid/"result.json"
+                    if not origin.is_file():
+                        continue
+                    result=read(origin)
+                    if (result["protocol"]!=protocol or result["original_request_id"]!=rid
+                            or result["original_request_sha256"]!=sha(path) or not accepted(result["scores"])):
+                        continue
+                    if sha(origin.parent/"stdout.jsonl")!=result["trace_sha256"]:
+                        raise ValueError(f"Prior judge trace changed: {origin}")
+                    scores[rid]=result["scores"]
+                    freeze(DEST/"reused_luna"/f"{rid}.json",{"source":str(origin),"sha256":sha(origin),"scores":result["scores"]})
+                    break
+                else:
+                    pending.append(rid)
 
         def publish_progress():
             complete=[]
