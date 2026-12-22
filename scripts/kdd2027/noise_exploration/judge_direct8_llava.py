@@ -84,7 +84,7 @@ def prepare(*, template_model=None, expected_questions=90):
     print(status,flush=True)
 
 
-def run(*, reuse_roots=(), expected_questions=90):
+def run(*, reuse_roots=(), expected_questions=90, summary_directory="methods"):
     import os
     from pathlib import Path
 
@@ -156,7 +156,7 @@ def run(*, reuse_roots=(), expected_questions=90):
         def publish_progress():
             complete=[]
             for method,rows in grouped.items():
-                folder=DEST/"methods"/method
+                folder=DEST/summary_directory/method
                 if aggregate(folder,rows,scores,protocol,expected_targets=len(MODELS),
                              expected_questions=expected_questions):
                     complete.append(method)

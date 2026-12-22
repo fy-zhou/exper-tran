@@ -76,7 +76,7 @@ def score_table(split):
     table = []
     for budget in (8, 16):
         for arm in ARMS:
-            path = RUN / "quality" / split / str(budget) / "methods" / arm / "official_quality_summary.json"
+            path = RUN / "quality" / split / str(budget) / "scored_methods" / arm / "official_quality_summary.json"
             result = read(path)
             if not result["complete"] or set(result["targets"]) != set(FAMILY):
                 raise ValueError(f"Incomplete warm-start scores: {path}")
@@ -113,7 +113,7 @@ if __name__ == "__main__":
                 for previous in ("smoke", "full") for budget in (8, 16)
                 if previous != args.split or budget != levels
             )
-            judge.run(reuse_roots=reusable, expected_questions=count)
+            judge.run(reuse_roots=reusable, expected_questions=count, summary_directory="scored_methods")
         else:
             offline_summary(count)
     if args.authorized_luna_medium:
