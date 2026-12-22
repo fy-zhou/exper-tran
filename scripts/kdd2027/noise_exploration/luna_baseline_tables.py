@@ -14,7 +14,9 @@ import commercial_baseline_8 as image_eval
 from frozen_pixels import OUT, pixels, read
 from primary_ml_cka.baselines.protocol import atomic, digest, freeze, sha
 
-ROOT = OUT / "luna_low_baseline_tables_8"
+BASELINE_ROOT = OUT / "luna_low_baseline_tables_8"
+OURS_ROOT = OUT / "luna_low_ours_8"
+ROOT = BASELINE_ROOT
 MODEL = "gpt-6-luna"
 METHODS = {
     "imagenet": tuple(m for m in image_eval.METHODS if m != "ours"),
@@ -24,9 +26,20 @@ METHODS = {
 COUNTS = {"imagenet":150, "crossvlad":85, "llava":90}
 
 
+def select_study(ours):
+    global ROOT, METHODS
+    if ours:
+        ROOT = OURS_ROOT
+        METHODS = {task: ("ours",) for task in METHODS}
+
+
 def native_pack(task, method):
-    cell=image_eval.DIRECT/"baseline"/task/method
-    rows=read(cell/"lock.json")["rows"]
+    if method == "ours":
+        cell = image_eval.DIRECT/"ours"/task/"internvl"
+        rows = read(cell/"lock.json")["manifest"]["images"]
+    else:
+        cell = image_eval.DIRECT/"baseline"/task/method
+        rows = read(cell/"lock.json")["rows"]
     count=85 if task=="crossvlad" else 30
     if len(rows)!=count or len({row["image_id"] for row in rows})!=count:
         raise ValueError(f"Frozen image cohort changed: {cell}")
@@ -70,6 +83,13 @@ def native_pack(task, method):
                 receipt_sha256=sha(path),requests=requests))
     if len(cases)!=COUNTS[task] or len({c["benchmark_id"] for c in cases})!=len(cases):
         raise ValueError(f"Changed question denominator for {task}/{method}")
+    if method == "ours":
+        reference = "m_attack" if task == "crossvlad" else "pgd"
+        past = read(BASELINE_ROOT/"packs"/task/reference/"private/manifest.json")["cases"]
+        def identity(r):
+            return digest([r["image_id"], r["question"], r["transition"], r["target_category"]])
+        if sorted(map(identity, past)) != sorted(map(identity, cases)):
+            raise ValueError("Ours and baseline benchmark questions differ")
     freeze(base/"private/manifest.json",{"cases":cases,"requests":list(declared.values())})
     order=list(declared)
     random.Random(42).shuffle(order)
@@ -91,7 +111,7 @@ def prepare():
 def locations(task, method):
     if task=="imagenet":
         return image_eval.RUN/"packs"/method/"150", image_eval.RUN/"responses"/MODEL
-    return ROOT/"packs"/task/method, ROOT/"responses"/task
+    return ROOT/"packs"/task/method, BASELINE_ROOT/"responses"/task
 
 
 def infer(task, method):
@@ -105,6 +125,8 @@ def infer(task, method):
                  "--pack-dir",str(base),"--result-dir",str(dest)]
     else:
         command=[sys.executable,__file__,"transport","--task",task,"--method",method]
+        if method == "ours":
+            command.append("--ours")
     with log.open("a") as output:
         return subprocess.call(command,stdout=output,stderr=subprocess.STDOUT,env=env)
 
@@ -195,7 +217,7 @@ def run():
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         blocked={}
         with ThreadPoolExecutor(max_workers=2) as pool:
-            for index in range(6):
+            for index in range(len(METHODS["imagenet"])):
                 jobs={task:pool.submit(infer,task,methods[index]) for task,methods in METHODS.items() if task not in blocked}
                 for task,future in jobs.items():
                     rc=future.result()
@@ -212,7 +234,9 @@ if __name__=="__main__":
     parser.add_argument("phase",choices=("prepare","run","report","transport"))
     parser.add_argument("--task",choices=("crossvlad","llava"))
     parser.add_argument("--method")
+    parser.add_argument("--ours", action="store_true")
     args=parser.parse_args()
+    select_study(args.ours)
     if args.phase=="transport":
         native_transport(args.task,args.method)
     else:

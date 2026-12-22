@@ -3,21 +3,22 @@ import argparse
 import csv
 
 import judge_direct8_llava as judge
-from luna_baseline_tables import MODEL, METHODS, ROOT
+import luna_baseline_tables as tables
+from luna_baseline_tables import MODEL
 from frozen_pixels import read
 from primary_ml_cka.baselines.protocol import digest, freeze
 
 
 def configure():
-    judge.RUN=ROOT/"quality_input"
-    judge.DEST=ROOT/"quality"
+    judge.RUN=tables.ROOT/"quality_input"
+    judge.DEST=tables.ROOT/"quality"
     judge.MODELS={"luna":MODEL}
-    judge.METHODS=set(METHODS["llava"])
+    judge.METHODS=set(tables.METHODS["llava"])
 
 
 def prepare():
-    for method in METHODS["llava"]:
-        source=read(ROOT/"cells/llava"/f"{method}.json")
+    for method in tables.METHODS["llava"]:
+        source=read(tables.ROOT/"cells/llava"/f"{method}.json")
         cases=source["records"]
         if len(cases)!=90 or len({c["benchmark_id"] for c in cases})!=90:
             raise ValueError(f"Missing VQA answers: {method}")
@@ -30,9 +31,9 @@ def prepare():
 
 
 def score_table():
-    table=ROOT/"llava_quality.csv"
+    table=tables.ROOT/"llava_quality.csv"
     reports=[]
-    for method in METHODS["llava"]:
+    for method in tables.METHODS["llava"]:
         path=judge.DEST/"methods"/method/"official_quality_summary.json"
         score=read(path)["targets"][MODEL]
         for category, r in score["categories"].items():
@@ -50,7 +51,9 @@ def score_table():
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("phase",choices=("prepare","run"))
+    parser.add_argument("--ours", action="store_true")
     args=parser.parse_args()
+    tables.select_study(args.ours)
     configure()
     prepare()
     if args.phase=="run":
