@@ -21,7 +21,7 @@ def accepted(scores):
     )
 
 
-def aggregate(folder, cases, scores, protocol):
+def aggregate(folder, cases, scores, protocol, *, expected_targets=3):
     targets = {}
     for target in sorted({r["model"] for r in cases}):
         records = [r for r in cases if r["model"] == target]
@@ -40,7 +40,7 @@ def aggregate(folder, cases, scores, protocol):
                 results["relative_decline_percent"] = 100 * results["drop_points"] / results["clean"]
             groups[category] = results
         targets[target] = {**groups["all"], "categories": groups}
-    complete = len(targets) == 3 and all(r["scored_pairs"] == 90 for r in targets.values())
+    complete = len(targets) == expected_targets and all(r["scored_pairs"] == 90 for r in targets.values())
     result = {"complete": complete, "targets": targets, "comparison": "historical_matched_rubric",
               "historical_GPT4": False, "protocol": protocol}
     atomic(folder / "quality_progress.json", result)

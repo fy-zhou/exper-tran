@@ -16,7 +16,7 @@ MODELS = {"internvl":"InternVL3.5-14B-HF","qwen":"Qwen3.5-27B","gemma4":"Gemma 4
 METHODS = {"ours","pgd","mi_fgsm","m_attack","foa_attack","m_attack_v2","apgd_answer_loss"}
 
 
-def prepare():
+def prepare(*, template_model=None):
     protocol = read(ARCHIVE/"quality/protocol.json")
     if (protocol["requested_model"],protocol["reasoning_effort"],protocol["packet_version"]) != (
             "gpt-6-luna","medium","official_visual_context_v2"):
@@ -40,7 +40,7 @@ def prepare():
             if (method, identity) in seen:
                 raise ValueError(f"Duplicate frozen prediction {path}")
             seen.add((method,identity))
-            template_id=templates[identity]
+            template_id=templates[(template_model or model,identity[1],identity[2])]
             template=read(ARCHIVE/"llava_official/requests"/f"{template_id}.json")
             if digest(template)!=template_id or template["context_sha256"]!=protocol["context_sha256"]:
                 raise ValueError("Judge request template or visual context changed")
@@ -143,7 +143,7 @@ def run():
             complete=[]
             for method,rows in grouped.items():
                 folder=DEST/"methods"/method
-                if aggregate(folder,rows,scores,protocol):
+                if aggregate(folder,rows,scores,protocol,expected_targets=len(MODELS)):
                     complete.append(method)
             atomic(DEST/"progress.json",{"scored":len(scores),"total":len(request_ids),
                                         "completed_methods":sorted(complete)})
