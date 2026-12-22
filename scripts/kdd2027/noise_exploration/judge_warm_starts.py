@@ -1,5 +1,6 @@
 """Prepare original-rubric LLaVA score packets, reusing identical judge requests."""
 import argparse
+import csv
 import sys
 
 import judge_direct8_llava as judge
@@ -71,6 +72,28 @@ def offline_summary(count):
     print(f"Archived score reuse: {len(scores)}/{total} unique requests", flush=True)
 
 
+def score_table(split):
+    table = []
+    for budget in (8, 16):
+        for arm in ARMS:
+            path = RUN / "quality" / split / str(budget) / "methods" / arm / "official_quality_summary.json"
+            result = read(path)
+            if not result["complete"] or set(result["targets"]) != set(FAMILY):
+                raise ValueError(f"Incomplete warm-start scores: {path}")
+            for model, scored in result["targets"].items():
+                for category, row in scored["categories"].items():
+                    table.append({"budget": budget, "arm": arm, "target": model, "category": category,
+                                  "judge": result["protocol"]["requested_model"],
+                                  "effort": result["protocol"]["reasoning_effort"], **row})
+    dest = RUN / f"llava_quality_{split}.csv"
+    tmp = dest.with_suffix(".tmp")
+    with tmp.open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, table[0].keys(), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(table)
+    tmp.replace(dest)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("split", choices=("smoke", "full"))
@@ -78,6 +101,20 @@ if __name__ == "__main__":
     args = parser.parse_args()
     for levels in (8, 16):
         count = quality_packets(args.split, levels)
-        offline_summary(count)
         if args.authorized_luna_medium:
-            judge.run(reuse_roots=(OUT / "direct8/llava_luna_medium/judge",), expected_questions=count)
+            reusable = [
+                OUT / "direct8/llava_luna_medium/judge",
+                OUT / "luna_low_baseline_tables_8/quality/judge",
+                OUT / "luna_low_ours_8/quality/judge",
+                OUT / "luna_low_complete_tables_16/quality/judge",
+            ]
+            reusable.extend(
+                RUN / "quality" / previous / str(budget) / "judge"
+                for previous in ("smoke", "full") for budget in (8, 16)
+                if previous != split or budget != levels
+            )
+            judge.run(reuse_roots=reusable, expected_questions=count)
+        else:
+            offline_summary(count)
+    if args.authorized_luna_medium:
+        score_table(args.split)
