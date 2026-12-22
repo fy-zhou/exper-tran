@@ -91,7 +91,7 @@ def use_gpu(cap_gib):
     torch.cuda.set_per_process_memory_fraction(cap_gib * 2**30 / total)
 
 
-def attack(conditions_list, cohort, *, step_size=None):
+def attack(conditions_list, cohort, *, step_size=None, initial_state=None):
     import torch
     from attack_optimizers import differentiable_resize_pad, normalize_pixel_gradients
     from primary_ml_cka.artifacts.png import assert_png_linf, save_png_tensor
@@ -121,7 +121,11 @@ def attack(conditions_list, cohort, *, step_size=None):
             clean = tensor(r)
             rng = torch.Generator(device="cuda").manual_seed(seed(r["image_id"], "start"))
             di = torch.Generator().manual_seed(seed(r["image_id"], "DI"))
-            adv = (clean + torch.empty_like(clean).uniform_(-RADIUS, RADIUS, generator=rng)).clamp(0, 1)
+            if initial_state is None:
+                adv = (clean + torch.empty_like(clean).uniform_(-RADIUS, RADIUS, generator=rng)).clamp(0, 1)
+            else:
+                adv = initial_state(c, r, clean, rng)
+                adv = torch.maximum(torch.minimum(adv, clean + RADIUS), clean - RADIUS).clamp(0, 1)
             momentum = torch.zeros_like(adv)
             backward = 0
             trace = []

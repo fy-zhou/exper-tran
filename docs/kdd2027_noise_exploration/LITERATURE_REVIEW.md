@@ -22,3 +22,20 @@ The reference method combines class or scene reference means, four native vision
 | CKA, DINOv2 and Fourier robustness | Compare representations on paired samples, study spatial evidence in pretrained token grids, or measure model sensitivity by perturbation frequency. Require common image IDs, spatial annotation for the object probe, and frozen pixels for FFT. | Diagnose clean invariance and target-specific change separately. A high CKA is compatible with loss of local evidence. Spectrum summaries describe the perturbation and do not identify a causal mechanism. [CKA](https://proceedings.mlr.press/v97/kornblith19a.html) · [DINOv2](https://arxiv.org/abs/2304.07193) · [Fourier robustness](https://arxiv.org/abs/1906.08988) |
 
 The local official copies of M-Attack, M-Attack-V2, FOA, IAU-FOA, and CWA were checked alongside their published descriptions. Their inspected heads were `9e0cc64`, `8faca6d`, `6aa9ad4`, `749f349`, and `dbac7e7`. Additional cited implementations are references for the hypotheses. Native reproduction is only claimed where the inherited reports record it.
+
+## Contrastive learning and baseline coverage
+
+The loss has the form of prototype contrastive discrimination in a frozen vision representation. At a tapped layer, write the two cosine terms as L = α(1 − cos(z, μ_target)) + (1 − α)(1 + cos(z, μ_source)). The target prototype supplies positive evidence and the source prototype supplies negative evidence. SimCLR and Supervised Contrastive Learning provide precedent for positive and negative representation alignment. Their batch objectives update model weights, whereas this evaluation optimizes the image under a pixel budget with frozen encoders. Refer to this method as contrastive prototype alignment when describing the experiment. [SimCLR](https://proceedings.mlr.press/v119/chen20j.html) · [Supervised Contrastive Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html)
+
+| Baseline axis | 8/255 ImageNet commercial table | Interpretation |
+| --- | --- | --- |
+| Standard projected and momentum optimizers | PGD, MI-FGSM | Both use the archived reference-based transfer adaptation. |
+| Visual target-aware feature alignment | M-Attack, M-Attack-V2 | Preserve their archived task adaptation and frozen generation settings. |
+| Local feature matching | FOA | The frozen ImageNet row uses the audited pinned-clustering rerun. |
+| Frequency augmentation and common weaknesses | SSA-CWA | Uses the archived CLIP adaptation. |
+
+FOA adds local transport to global alignment. It supplies a suitable comparison both as a frozen standalone baseline and as a source of a warm start. The warm-start comparison includes the original FOA result before refinement and records both optimization costs. [FOA paper](https://arxiv.org/abs/2505.21494) · [Baseline compatibility](../kdd2027_next/BASELINE_COMPATIBILITY.md)
+
+### Existing objective ablation
+
+The archived 30-image GPT-6.1 Sol low comparison used 16/255 and 50 steps. Targeted hits for Pull weights 0, .25, .50, .75 and 1 were 3, 3, 19, 17 and 17. Equal Pull–Push versus Push-only gained 17 and lost 1 matched image (exact two-sided McNemar p = 0.000145). Equal Pull–Push versus Pull-only gained 5 and lost 3 (p = 0.727). These results support the target-attraction term in that cohort. Evidence that the source-repulsion term improves on target attraction alone remains limited.
