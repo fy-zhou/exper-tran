@@ -111,7 +111,7 @@ if __name__ == "__main__":
             reusable.extend(
                 RUN / "quality" / previous / str(budget) / "judge"
                 for previous in ("smoke", "full") for budget in (8, 16)
-                if previous != split or budget != levels
+                if previous != args.split or budget != levels
             )
             judge.run(reuse_roots=reusable, expected_questions=count)
         else:
