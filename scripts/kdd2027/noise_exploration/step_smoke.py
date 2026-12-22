@@ -118,14 +118,15 @@ def attack(conditions_list, cohort, *, step_size=None, initial_state=None):
     models = load_models(conditions_list[0])
     try:
         for c, r in remaining:
+            radius = float(c["epsilon"])
             clean = tensor(r)
             rng = torch.Generator(device="cuda").manual_seed(seed(r["image_id"], "start"))
             di = torch.Generator().manual_seed(seed(r["image_id"], "DI"))
             if initial_state is None:
-                adv = (clean + torch.empty_like(clean).uniform_(-RADIUS, RADIUS, generator=rng)).clamp(0, 1)
+                adv = (clean + torch.empty_like(clean).uniform_(-radius, radius, generator=rng)).clamp(0, 1)
             else:
                 adv = initial_state(c, r, clean, rng)
-                adv = torch.maximum(torch.minimum(adv, clean + RADIUS), clean - RADIUS).clamp(0, 1)
+                adv = torch.maximum(torch.minimum(adv, clean + radius), clean - radius).clamp(0, 1)
             momentum = torch.zeros_like(adv)
             backward = 0
             trace = []
@@ -155,7 +156,7 @@ def attack(conditions_list, cohort, *, step_size=None, initial_state=None):
                         model.to("cpu")
                 momentum += normalize_pixel_gradients(torch.stack(gradients)).mean(0)
                 alpha = c["alpha"] if step_size is None else step_size(c, step)
-                adv = torch.maximum(torch.minimum(adv - momentum.sign() * alpha, clean + RADIUS), clean - RADIUS).clamp(0, 1)
+                adv = torch.maximum(torch.minimum(adv - momentum.sign() * alpha, clean + radius), clean - radius).clamp(0, 1)
                 trace.append(losses)
                 if sharing:
                     time.sleep(3 * (time.monotonic() - tick))
@@ -168,11 +169,11 @@ def attack(conditions_list, cohort, *, step_size=None, initial_state=None):
                 save_png_tensor(tensor_value.detach()[0], temporary)
                 os.replace(temporary, path)
                 files[name] = str(path)
-            linf = assert_png_linf(files["clean"], files["adv"], epsilon=RADIUS)
+            linf = assert_png_linf(files["clean"], files["adv"], epsilon=radius)
             delta = abs(pixels(files["adv"]) - pixels(files["clean"]))
             atomic(dest, dict(status="COMPLETE", science=digest(scientific(c)), condition=c["id"], image_id=r["image_id"],
                 steps=c["steps"], alpha=c["alpha"], target_access=False, linf_png=linf, **files,
-                png_hashes={p: sha(p) for p in files.values()}, trace=trace, bound_fraction=float((delta == 8).mean()),
+                png_hashes={p: sha(p) for p in files.values()}, trace=trace, bound_fraction=float((delta == round(radius * 255)).mean()),
                 model_backward_calls=backward, seconds=time.monotonic()-started,
                 peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30))
             print("FROZEN", c["label"], r["image_id"], flush=True)

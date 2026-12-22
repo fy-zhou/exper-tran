@@ -2,17 +2,21 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import fcntl
+import json
 from pathlib import Path
 import shutil
 import sys
 import time
 
 from primary_ml_cka.baselines.protocol import atomic, digest, freeze, sha
-from run_v2_benchmarks import load
 
 PARENT = Path("/home/ubuntu/exper-tran-kdd2027")
 JUDGE = PARENT / "scripts/kdd2027/protocol_smoke10/judge_cli.py"
 ARCHIVE = Path("/home/ubuntu/exper-tran/outputs/kdd2027_baseline_reproduction/llava30_luna_medium")
+
+
+def load(path):
+    return json.loads(path.read_text())
 
 
 def accepted(scores):
@@ -21,12 +25,12 @@ def accepted(scores):
     )
 
 
-def aggregate(folder, cases, scores, protocol, *, expected_targets=3):
+def aggregate(folder, cases, scores, protocol, *, expected_targets=3, expected_questions=90):
     targets = {}
     for target in sorted({r["model"] for r in cases}):
         records = [r for r in cases if r["model"] == target]
-        if len(records) != len({r["question"] for r in records}) or len(records) != 90:
-            raise ValueError("Expected all 90 distinct benchmark questions for every target")
+        if len(records) != len({r["question"] for r in records}) or len(records) != expected_questions:
+            raise ValueError("Expected the declared number of distinct benchmark questions for every target")
         groups = {}
         for category in ["all", *sorted({r["category"] for r in records})]:
             relevant = [r for r in records if category == "all" or r["category"] == category]
@@ -40,7 +44,7 @@ def aggregate(folder, cases, scores, protocol, *, expected_targets=3):
                 results["relative_decline_percent"] = 100 * results["drop_points"] / results["clean"]
             groups[category] = results
         targets[target] = {**groups["all"], "categories": groups}
-    complete = len(targets) == expected_targets and all(r["scored_pairs"] == 90 for r in targets.values())
+    complete = len(targets) == expected_targets and all(r["scored_pairs"] == expected_questions for r in targets.values())
     result = {"complete": complete, "targets": targets, "comparison": "historical_matched_rubric",
               "historical_GPT4": False, "protocol": protocol}
     atomic(folder / "quality_progress.json", result)

@@ -16,7 +16,7 @@ MODELS = {"internvl":"InternVL3.5-14B-HF","qwen":"Qwen3.5-27B","gemma4":"Gemma 4
 METHODS = {"ours","pgd","mi_fgsm","m_attack","foa_attack","m_attack_v2","apgd_answer_loss"}
 
 
-def prepare(*, template_model=None):
+def prepare(*, template_model=None, expected_questions=90):
     protocol = read(ARCHIVE/"quality/protocol.json")
     if (protocol["requested_model"],protocol["reasoning_effort"],protocol["packet_version"]) != (
             "gpt-6-luna","medium","official_visual_context_v2"):
@@ -75,7 +75,7 @@ def prepare(*, template_model=None):
             counts[method,model]+=1
             records.append({"method":method,"model":model,"image":identity[1],"question":q["id"],
                             "category":category,"evaluation_sha256":sha(path),"requests":pair})
-    if counts!={(method,model):90 for method in METHODS for model in MODELS.values()}:
+    if counts!={(method,model):expected_questions for method in METHODS for model in MODELS.values()}:
         raise ValueError(f"Incomplete frozen evaluation: {counts}")
     freeze(DEST/"cases.json",records)
     status={"comparison_pairs":len(records),"distinct_requests":len(request_ids),
@@ -84,7 +84,7 @@ def prepare(*, template_model=None):
     print(status,flush=True)
 
 
-def run(*, reuse_roots=()):
+def run(*, reuse_roots=(), expected_questions=90):
     import os
     from pathlib import Path
 
@@ -157,7 +157,8 @@ def run(*, reuse_roots=()):
             complete=[]
             for method,rows in grouped.items():
                 folder=DEST/"methods"/method
-                if aggregate(folder,rows,scores,protocol,expected_targets=len(MODELS)):
+                if aggregate(folder,rows,scores,protocol,expected_targets=len(MODELS),
+                             expected_questions=expected_questions):
                     complete.append(method)
             atomic(DEST/"progress.json",{"scored":len(scores),"total":len(request_ids),
                                         "completed_methods":sorted(complete)})

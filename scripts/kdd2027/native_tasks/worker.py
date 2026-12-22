@@ -178,14 +178,15 @@ def import_prefix(w, run, lock, data):
             atomic(dest, value)
 
 
-def attack(run, config, lock, data):
+def attack(run, config, lock, data, *, initial_state=None):
     import torch
     import torch.nn.functional as F
     from attack_optimizers import differentiable_resize_pad, normalize_pixel_gradients
 
     epsilon = float(config["epsilon"])
     w = expansion.api()
-    import_prefix(w, run, lock, data)
+    if initial_state is None:
+        import_prefix(w, run, lock, data)
     pending = [
         r
         for r in data["images"]
@@ -217,11 +218,12 @@ def attack(run, config, lock, data):
                 int(digest([42, row["image_id"], "start"])[:15], 16)
             )
             di = torch.Generator().manual_seed(int(digest([42, row["image_id"], "DI"])[:15], 16))
-            adv = (
-                (clean + torch.empty_like(clean).uniform_(-epsilon, epsilon, generator=rng))
-                .clamp(0, 1)
-                .detach()
-            )
+            if initial_state is None:
+                adv = clean + torch.empty_like(clean).uniform_(-epsilon, epsilon, generator=rng)
+            else:
+                adv = initial_state(row, clean)
+                adv = torch.maximum(torch.minimum(adv, clean + epsilon), clean - epsilon)
+            adv = adv.clamp(0, 1).detach()
             mom = torch.zeros_like(adv)
             trace = []
             torch.cuda.reset_peak_memory_stats()
