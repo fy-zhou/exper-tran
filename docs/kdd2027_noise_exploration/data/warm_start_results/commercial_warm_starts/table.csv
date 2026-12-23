@@ -1,0 +1,17 @@
+model,budget,task,method,planned,completed_pairs,targeted_hits,targeted_asr_percent
+gpt-6-luna,8,imagenet,foa_attack_refined,150,150,83,55.333333333333336
+gpt-6-luna,8,imagenet,m_attack_refined,150,150,86,57.333333333333336
+gpt-6.2-sol,8,imagenet,foa_attack_refined,150,150,113,75.33333333333333
+gpt-6.2-sol,8,imagenet,m_attack_refined,150,150,112,74.66666666666667
+gpt-6.1-terra,8,imagenet,foa_attack_refined,150,150,118,78.66666666666667
+gpt-6.1-terra,8,imagenet,m_attack_refined,150,150,110,73.33333333333333
+gpt-6-luna,16,imagenet,foa_attack_refined,150,150,122,81.33333333333333
+gpt-6-luna,16,imagenet,m_attack_refined,150,150,113,75.33333333333333
+gpt-6-luna,8,crossvlad,foa_attack_refined,85,85,30,35.294117647058826
+gpt-6-luna,8,crossvlad,m_attack_refined,85,85,26,30.58823529411765
+gpt-6-luna,16,crossvlad,foa_attack_refined,85,85,41,48.23529411764706
+gpt-6-luna,16,crossvlad,m_attack_refined,85,85,41,48.23529411764706
+gpt-6-luna,8,llava,foa_attack_refined,90,90,,
+gpt-6-luna,8,llava,m_attack_refined,90,90,,
+gpt-6-luna,16,llava,foa_attack_refined,90,90,,
+gpt-6-luna,16,llava,m_attack_refined,90,90,,

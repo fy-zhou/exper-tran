@@ -1,10 +1,13 @@
 {
-  "commercial_warm_start_completed_cells": 0,
+  "commercial_warm_start_completed_cells": 16,
   "commercial_warm_start_planned_cells": 16,
   "sha256": {
     "commercial_baseline_8/protocol.json": "71e27e27c46cc482526b8dfc6e89827ee877ac40e908e3d3791746e0bd5903b7",
     "commercial_baseline_8/table.csv": "87e50d637d585137e18dbbf414130666b2faa3d6b007a262e07b4f6f271eaac8",
+    "commercial_warm_starts/16/llava_quality.csv": "7e1781ae8f534fdd38ca47a6249867638eb40eaa6fc63f92955213b4c405aca5",
+    "commercial_warm_starts/8/llava_quality.csv": "4c94892b467e434fc68f49b4db070bef79d22f543f09f684f6c44de0a7bd69d6",
     "commercial_warm_starts/protocol.json": "b61063f10b75aa703ad86343a01ead01c3db44e466004b9e7c009a89034cbb9b",
+    "commercial_warm_starts/table.csv": "3139418fe4be3a54e3ba6c6e8cea570d228b476aec282d01a9b7b18198399da3",
     "luna_low_baseline_tables_8/protocol.json": "01ac51743770cdc79969d675a4267de6b22f59ba3bf6d22d64a4b6b6922a5181",
     "luna_low_budget_comparison/crossvlad.csv": "2be78ed7d25f910ef64504459e5cc9b46ad64325d0f74e31321b7904436f4563",
     "luna_low_budget_comparison/imagenet.csv": "8e787cb18aa0259d7d6011249b7574699558159ff966d1ee8af3e89fe454d123",
