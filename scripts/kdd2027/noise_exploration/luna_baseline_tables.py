@@ -38,8 +38,10 @@ def select_study(ours, budget=8):
         METHODS = {task: ("ours",) for task in METHODS}
 
 
-def native_pack(task, method):
-    if BUDGET == 16:
+def native_pack(task, method, *, frozen=None):
+    if frozen is not None:
+        rows, receipt_for = frozen
+    elif BUDGET == 16:
         from archived_budget16 import source
         rows, receipt_for = source(task,method)
     else:
@@ -102,7 +104,16 @@ def native_pack(task, method):
                 receipt_sha256=sha(path),requests=requests))
     if len(cases)!=COUNTS[task] or len({c["benchmark_id"] for c in cases})!=len(cases):
         raise ValueError(f"Changed question denominator for {task}/{method}")
-    if BUDGET==16:
+    if frozen is not None:
+        reference_pack = image_eval.RUN/"packs/ours/150" if task=="imagenet" else OURS_ROOT/"packs"/task/"ours"
+        prior = read(reference_pack/"private/manifest.json")["cases"]
+        fields = ("image_id", "transition", "source_label", "target_label") if task == "imagenet" else (
+            "image_id", "question", "transition", "target_category")
+        def matched(case):
+            return digest([case[k] for k in fields])
+        if sorted(map(matched, cases)) != sorted(map(matched, prior)):
+            raise ValueError(f"Warm-start cohort differs: {task}")
+    elif BUDGET==16:
         reference_method = method if method!="ours" else ("pgd" if task!="crossvlad" else "m_attack")
         if task=="imagenet":
             reference_pack = image_eval.RUN/"packs"/method/"150"
@@ -171,13 +182,13 @@ def infer(task, method):
         return subprocess.call(command,stdout=output,stderr=subprocess.STDOUT,env=env)
 
 
-def native_transport(task, method):
+def native_transport(task, method, *, model=None, locations_override=None):
     """Reuse the isolated transport, inference flags, and raw response receipts."""
     sys.path.insert(0,str(image_eval.TRANSPORT.parent))
     from cli_transport import run
     import run_codex_cli_pilot as pilot
 
-    base,dest=locations(task,method)
+    base,dest=locations_override or locations(task,method)
     original=pilot.argparse.ArgumentParser.add_argument
 
     def add_argument(parser,*args,**kwargs):
@@ -201,7 +212,7 @@ def native_transport(task, method):
     pilot.argparse.ArgumentParser.add_argument=add_argument
     pilot.checked_order=checked_order
     pilot.subprocess.run=run
-    sys.argv=[sys.argv[0],"--model",MODEL,"--images",str(COUNTS[task]),"--pack-dir",str(base),"--result-dir",str(dest)]
+    sys.argv=[sys.argv[0],"--model",model or MODEL,"--images",str(COUNTS[task]),"--pack-dir",str(base),"--result-dir",str(dest)]
     pilot.main()
 
 

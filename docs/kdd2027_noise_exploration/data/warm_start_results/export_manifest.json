@@ -1,0 +1,23 @@
+{
+  "commercial_warm_start_completed_cells": 0,
+  "commercial_warm_start_planned_cells": 16,
+  "sha256": {
+    "commercial_baseline_8/protocol.json": "71e27e27c46cc482526b8dfc6e89827ee877ac40e908e3d3791746e0bd5903b7",
+    "commercial_baseline_8/table.csv": "87e50d637d585137e18dbbf414130666b2faa3d6b007a262e07b4f6f271eaac8",
+    "commercial_warm_starts/protocol.json": "b61063f10b75aa703ad86343a01ead01c3db44e466004b9e7c009a89034cbb9b",
+    "luna_low_baseline_tables_8/protocol.json": "01ac51743770cdc79969d675a4267de6b22f59ba3bf6d22d64a4b6b6922a5181",
+    "luna_low_budget_comparison/crossvlad.csv": "2be78ed7d25f910ef64504459e5cc9b46ad64325d0f74e31321b7904436f4563",
+    "luna_low_budget_comparison/imagenet.csv": "8e787cb18aa0259d7d6011249b7574699558159ff966d1ee8af3e89fe454d123",
+    "luna_low_budget_comparison/llava_quality.csv": "127138bc149279230feddd859391ca8ed8a158a057152c58c151e1ed8591ded7",
+    "luna_low_complete_tables_16/protocol.json": "632da616f97b269a8d3e826da260fc7d8fa55a930f3156e0a64697ad99efaefb",
+    "warm_start_budgets/crossvlad_cohort.json": "866d2aac018ebc8bea8f7585eae2bd9cdc3c0cf0ddf4c8f663eec41f91180e3d",
+    "warm_start_budgets/imagenet_cohort.json": "9dfbed75dc3897b53b6cfd81263fcf6c35ea5a7e4d089057ecd2a9a625f92bd1",
+    "warm_start_budgets/llava_cohort.json": "3c818dc95a3b4241d360230b747798982dda0c7632005a840d8adf8f3d41c5ac",
+    "warm_start_budgets/llava_quality_full.csv": "b221966f02dd621ed73f6903a96f136df04bee3e09eb0cafd33d231607792038",
+    "warm_start_budgets/llava_quality_smoke.csv": "ac98ace85aa0311bdbaa253510a3b9603d0a3ebe31b64407323c70d5f7771ff3",
+    "warm_start_budgets/summary_full.csv": "382d40a4ea0ae289ad1d3474bd794c272ed24d1d8aafd0d5c55608909ec1088c",
+    "warm_start_budgets/summary_full.json": "61528e8cae818ac446d2cd8016197dd1d336b0cd8d4da2b8c873ee2a35bcb319",
+    "warm_start_budgets/summary_smoke.csv": "7870b326f61969ecb48106fdef3fe729b84a1587697ba4adff21449488ed330e",
+    "warm_start_budgets/summary_smoke.json": "d859fc6e343b35e33447d6ad65bf708bdd4a343f98e3c30edc96604fc33dcb2d"
+  }
+}

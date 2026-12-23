@@ -1,0 +1,24 @@
+{
+  "models": [
+    "gpt-6.2-sol",
+    "gpt-6.1-terra",
+    "gpt-6-luna"
+  ],
+  "effort": "low",
+  "client": "codex-cli 0.174.0",
+  "source_manifest_sha256": "608f0e2c6ae1767a63623f8cca2f6eddecfa3e0b6791f538c731b85bf3ae5f49",
+  "prompt_sha256": "575870e6b794e01b4a6621a6d5d8fce77bcd70c1314eecbff0ab0ad346d33afe",
+  "budget": "8/255",
+  "ours_variant": "Frozen InternVL-family-disjoint uniform condition across all commercial targets",
+  "selection": "Fixed manifest ordered by direction and salted image hash. 10-image prefix then 150.",
+  "methods": [
+    "ours",
+    "pgd",
+    "mi_fgsm",
+    "m_attack",
+    "foa_attack",
+    "m_attack_v2",
+    "ssa_cwa_clip"
+  ],
+  "runner_sha256": "8f606608baca9af51d02049ee25794016c16d6f898e333f21a36634623ce0934"
+}

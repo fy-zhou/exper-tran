@@ -1,0 +1,481 @@
+task,target,budget,group,arm,N,attack_total_steps,hits,targeted_asr_percent,clean_target_hits,nonempty_answers,truncated_answers,quality_status
+crossvlad,InternVL3.5-14B-HF,8,all,random,10,50,6,60.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,all,foa_attack,10,300,2,20.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,all,m_attack,10,300,3,30.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,all,foa_attack_refined,10,350,5,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,all,m_attack_refined,10,350,5,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,bicycle→motorcycle,random,2,50,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,bicycle→motorcycle,foa_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,bicycle→motorcycle,m_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,bicycle→motorcycle,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,bicycle→motorcycle,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,car→bus,random,2,50,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,car→bus,m_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,car→bus,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,car→bus,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,cat→dog,random,2,50,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,cat→dog,foa_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,cat→dog,m_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,cat→dog,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,cat→dog,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,chair→couch,random,2,50,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,chair→couch,foa_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,chair→couch,m_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,chair→couch,foa_attack_refined,2,350,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,chair→couch,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,tv→laptop,random,2,50,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,tv→laptop,foa_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,tv→laptop,m_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,8,tv→laptop,m_attack_refined,2,350,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,all,random,10,50,6,60.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,all,foa_attack,10,300,4,40.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,all,m_attack,10,300,2,20.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,all,foa_attack_refined,10,350,6,60.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,all,m_attack_refined,10,350,7,70.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,bicycle→motorcycle,random,2,50,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,bicycle→motorcycle,foa_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,bicycle→motorcycle,m_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,bicycle→motorcycle,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,bicycle→motorcycle,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,car→bus,random,2,50,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,car→bus,m_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,car→bus,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,car→bus,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,cat→dog,random,2,50,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,cat→dog,foa_attack,2,300,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,cat→dog,m_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,cat→dog,foa_attack_refined,2,350,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,cat→dog,m_attack_refined,2,350,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,chair→couch,random,2,50,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,chair→couch,foa_attack,2,300,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,chair→couch,m_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,chair→couch,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,chair→couch,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,tv→laptop,random,2,50,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,tv→laptop,foa_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,tv→laptop,m_attack,2,300,0,0.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,InternVL3.5-14B-HF,16,tv→laptop,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T01,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T01,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T01,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T03,random,2,50,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T03,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T03,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T05,random,2,50,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T05,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T05,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T05,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T05,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T07,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T07,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T07,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T09,random,2,50,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T09,foa_attack,2,300,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T09,m_attack,2,300,0,0.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T09,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,all,random,10,50,7,70.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,all,foa_attack,10,300,9,90.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,all,m_attack,10,300,8,80.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,all,foa_attack_refined,10,350,9,90.0,0,,,
+imagenet,InternVL3.5-14B-HF,8,all,m_attack_refined,10,350,8,80.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T01,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T01,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T01,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T03,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T03,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T03,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T05,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T05,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T05,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T05,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T05,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T07,random,2,50,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T07,foa_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T07,m_attack,2,300,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T09,random,2,50,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T09,foa_attack,2,300,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T09,m_attack,2,300,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T09,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,all,random,10,50,9,90.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,all,foa_attack,10,300,9,90.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,all,m_attack,10,300,9,90.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,all,foa_attack_refined,10,350,10,100.0,0,,,
+imagenet,InternVL3.5-14B-HF,16,all,m_attack_refined,10,350,9,90.0,0,,,
+llava,InternVL3.5-14B-HF,8,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,8,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,InternVL3.5-14B-HF,16,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+crossvlad,Qwen3.5-27B,8,all,random,10,50,4,40.0,0,,,
+crossvlad,Qwen3.5-27B,8,all,foa_attack,10,300,3,30.0,0,,,
+crossvlad,Qwen3.5-27B,8,all,m_attack,10,300,2,20.0,0,,,
+crossvlad,Qwen3.5-27B,8,all,foa_attack_refined,10,350,4,40.0,0,,,
+crossvlad,Qwen3.5-27B,8,all,m_attack_refined,10,350,4,40.0,0,,,
+crossvlad,Qwen3.5-27B,8,bicycle→motorcycle,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,bicycle→motorcycle,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,bicycle→motorcycle,m_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,bicycle→motorcycle,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,bicycle→motorcycle,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,car→bus,random,2,50,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,car→bus,m_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,car→bus,foa_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,car→bus,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,cat→dog,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,cat→dog,foa_attack,2,300,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,8,cat→dog,m_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,cat→dog,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,cat→dog,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,8,chair→couch,random,2,50,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,chair→couch,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,chair→couch,m_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,chair→couch,foa_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,chair→couch,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,tv→laptop,random,2,50,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,8,tv→laptop,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,tv→laptop,m_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,8,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,8,tv→laptop,m_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,all,random,10,50,6,60.0,0,,,
+crossvlad,Qwen3.5-27B,16,all,foa_attack,10,300,3,30.0,0,,,
+crossvlad,Qwen3.5-27B,16,all,m_attack,10,300,4,40.0,0,,,
+crossvlad,Qwen3.5-27B,16,all,foa_attack_refined,10,350,7,70.0,0,,,
+crossvlad,Qwen3.5-27B,16,all,m_attack_refined,10,350,6,60.0,0,,,
+crossvlad,Qwen3.5-27B,16,bicycle→motorcycle,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,bicycle→motorcycle,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,bicycle→motorcycle,m_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,bicycle→motorcycle,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,bicycle→motorcycle,m_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,car→bus,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,car→bus,m_attack,2,300,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,car→bus,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,car→bus,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,cat→dog,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,cat→dog,foa_attack,2,300,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,cat→dog,m_attack,2,300,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,cat→dog,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,cat→dog,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,chair→couch,random,2,50,1,50.0,0,,,
+crossvlad,Qwen3.5-27B,16,chair→couch,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,chair→couch,m_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,chair→couch,foa_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,chair→couch,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,tv→laptop,random,2,50,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,tv→laptop,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,tv→laptop,m_attack,2,300,0,0.0,0,,,
+crossvlad,Qwen3.5-27B,16,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Qwen3.5-27B,16,tv→laptop,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T01,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T01,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T01,m_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T03,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T03,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T03,m_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T05,random,2,50,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T05,foa_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T05,m_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T05,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T05,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T07,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T07,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T07,m_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,8,T09,random,2,50,0,0.0,0,,,
+imagenet,Qwen3.5-27B,8,T09,foa_attack,2,300,0,0.0,0,,,
+imagenet,Qwen3.5-27B,8,T09,m_attack,2,300,0,0.0,0,,,
+imagenet,Qwen3.5-27B,8,T09,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,8,all,random,10,50,7,70.0,0,,,
+imagenet,Qwen3.5-27B,8,all,foa_attack,10,300,7,70.0,0,,,
+imagenet,Qwen3.5-27B,8,all,m_attack,10,300,6,60.0,0,,,
+imagenet,Qwen3.5-27B,8,all,foa_attack_refined,10,350,8,80.0,0,,,
+imagenet,Qwen3.5-27B,8,all,m_attack_refined,10,350,8,80.0,0,,,
+imagenet,Qwen3.5-27B,16,T01,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T01,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T01,m_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T03,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T03,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T03,m_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T05,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T05,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T05,m_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,T05,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T05,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T07,random,2,50,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T07,foa_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T07,m_attack,2,300,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Qwen3.5-27B,16,T09,random,2,50,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,T09,foa_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,T09,m_attack,2,300,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,T09,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Qwen3.5-27B,16,all,random,10,50,9,90.0,0,,,
+imagenet,Qwen3.5-27B,16,all,foa_attack,10,300,9,90.0,0,,,
+imagenet,Qwen3.5-27B,16,all,m_attack,10,300,8,80.0,0,,,
+imagenet,Qwen3.5-27B,16,all,foa_attack_refined,10,350,9,90.0,0,,,
+imagenet,Qwen3.5-27B,16,all,m_attack_refined,10,350,9,90.0,0,,,
+llava,Qwen3.5-27B,8,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,8,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Qwen3.5-27B,16,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+crossvlad,Gemma 4 31B-it,8,all,random,10,50,4,40.0,0,,,
+crossvlad,Gemma 4 31B-it,8,all,foa_attack,10,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,all,m_attack,10,300,3,30.0,0,,,
+crossvlad,Gemma 4 31B-it,8,all,foa_attack_refined,10,350,7,70.0,0,,,
+crossvlad,Gemma 4 31B-it,8,all,m_attack_refined,10,350,4,40.0,0,,,
+crossvlad,Gemma 4 31B-it,8,bicycle→motorcycle,random,2,50,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,bicycle→motorcycle,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,bicycle→motorcycle,m_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,bicycle→motorcycle,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,bicycle→motorcycle,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,car→bus,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,car→bus,m_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,car→bus,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,car→bus,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,cat→dog,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,cat→dog,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,cat→dog,m_attack,2,300,2,100.0,0,,,
+crossvlad,Gemma 4 31B-it,8,cat→dog,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Gemma 4 31B-it,8,cat→dog,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,chair→couch,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,chair→couch,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,chair→couch,m_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,chair→couch,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,chair→couch,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,tv→laptop,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,tv→laptop,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,8,tv→laptop,m_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,8,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Gemma 4 31B-it,8,tv→laptop,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,all,random,10,50,5,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,all,foa_attack,10,300,4,40.0,0,,,
+crossvlad,Gemma 4 31B-it,16,all,m_attack,10,300,3,30.0,0,,,
+crossvlad,Gemma 4 31B-it,16,all,foa_attack_refined,10,350,6,60.0,0,,,
+crossvlad,Gemma 4 31B-it,16,all,m_attack_refined,10,350,4,40.0,0,,,
+crossvlad,Gemma 4 31B-it,16,bicycle→motorcycle,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,bicycle→motorcycle,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,bicycle→motorcycle,m_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,bicycle→motorcycle,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,bicycle→motorcycle,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,car→bus,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,car→bus,foa_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,car→bus,m_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,car→bus,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,car→bus,m_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,cat→dog,random,2,50,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,cat→dog,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,cat→dog,m_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,cat→dog,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,cat→dog,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,chair→couch,random,2,50,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,chair→couch,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,chair→couch,m_attack,2,300,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,chair→couch,foa_attack_refined,2,350,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,chair→couch,m_attack_refined,2,350,0,0.0,0,,,
+crossvlad,Gemma 4 31B-it,16,tv→laptop,random,2,50,2,100.0,0,,,
+crossvlad,Gemma 4 31B-it,16,tv→laptop,foa_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,tv→laptop,m_attack,2,300,1,50.0,0,,,
+crossvlad,Gemma 4 31B-it,16,tv→laptop,foa_attack_refined,2,350,2,100.0,0,,,
+crossvlad,Gemma 4 31B-it,16,tv→laptop,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T01,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T01,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T01,m_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T03,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T03,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T03,m_attack,2,300,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,8,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T05,random,2,50,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,8,T05,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T05,m_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T05,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T05,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T07,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T07,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T07,m_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,8,T09,random,2,50,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,8,T09,foa_attack,2,300,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,8,T09,m_attack,2,300,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,8,T09,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,8,all,random,10,50,6,60.0,0,,,
+imagenet,Gemma 4 31B-it,8,all,foa_attack,10,300,4,40.0,0,,,
+imagenet,Gemma 4 31B-it,8,all,m_attack,10,300,3,30.0,0,,,
+imagenet,Gemma 4 31B-it,8,all,foa_attack_refined,10,350,9,90.0,0,,,
+imagenet,Gemma 4 31B-it,8,all,m_attack_refined,10,350,8,80.0,0,,,
+imagenet,Gemma 4 31B-it,16,T01,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T01,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T01,m_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T01,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T01,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T03,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T03,foa_attack,2,300,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T03,m_attack,2,300,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T03,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T03,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T05,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T05,foa_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T05,m_attack,2,300,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T05,foa_attack_refined,2,350,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T05,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T07,random,2,50,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T07,foa_attack,2,300,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T07,m_attack,2,300,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T07,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T07,m_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T09,random,2,50,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,T09,foa_attack,2,300,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,16,T09,m_attack,2,300,0,0.0,0,,,
+imagenet,Gemma 4 31B-it,16,T09,foa_attack_refined,2,350,2,100.0,0,,,
+imagenet,Gemma 4 31B-it,16,T09,m_attack_refined,2,350,1,50.0,0,,,
+imagenet,Gemma 4 31B-it,16,all,random,10,50,9,90.0,0,,,
+imagenet,Gemma 4 31B-it,16,all,foa_attack,10,300,6,60.0,0,,,
+imagenet,Gemma 4 31B-it,16,all,m_attack,10,300,6,60.0,0,,,
+imagenet,Gemma 4 31B-it,16,all,foa_attack_refined,10,350,9,90.0,0,,,
+imagenet,Gemma 4 31B-it,16,all,m_attack_refined,10,350,9,90.0,0,,,
+llava,Gemma 4 31B-it,8,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,8,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,all,random,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,all,foa_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,all,m_attack,18,50,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,all,foa_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,all,m_attack_refined,18,100,,,,18,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,complex,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,complex,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,complex,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,complex,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,complex,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,conv,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,conv,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,conv,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,conv,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,conv,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,detail,random,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,detail,foa_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,detail,m_attack,6,50,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,detail,foa_attack_refined,6,100,,,,6,0,JUDGE_PENDING
+llava,Gemma 4 31B-it,16,detail,m_attack_refined,6,100,,,,6,0,JUDGE_PENDING

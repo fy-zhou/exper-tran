@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "baseline_counts": {
+    "imagenet": 6,
+    "crossvlad": 6,
+    "llava": 6
+  },
+  "cohorts": {
+    "imagenet": 150,
+    "crossvlad": 85,
+    "llava_images": 30,
+    "llava_questions": 90
+  },
+  "budget": "8/255",
+  "route": "existing subscription CLI",
+  "selection": "fixed benchmark cohorts"
+}
